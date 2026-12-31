@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.gms.ads.nativead.NativeAdView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="280dp"
+    android:background="@drawable/bg_card_14">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_marginBottom="12dp"
+            android:layout_weight="1">
+
+            <com.google.android.gms.ads.nativead.MediaView
+                android:id="@+id/ad_media"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:background="@drawable/bg_ad_media" />
+
+            <TextView
+                style="@style/AdBadge"
+                android:layout_gravity="top|start"
+                android:layout_margin="8dp" />
+        </FrameLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="12dp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <ImageView
+                android:id="@+id/ad_icon"
+                android:layout_width="56dp"
+                android:layout_height="56dp"
+                android:layout_marginEnd="10dp"
+                android:background="@drawable/bg_ad_icon"
+                android:importantForAccessibility="no"
+                android:scaleType="centerCrop" />
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <TextView
+                    android:id="@+id/ad_headline"
+                    style="@style/AdHeadline"
+                    android:layout_width="match_parent"
+                    android:layout_weight="0"
+                    android:maxLines="1"
+                    android:textSize="16sp"
+                    tools:text="Native Ads 25 characters" />
+
+                <TextView
+                    android:id="@+id/ad_body"
+                    style="@style/AdBody"
+                    android:maxLines="2"
+                    android:textSize="13sp"
+                    tools:text="This is a native ad subtitle. Rules said that this text character limit is min 90 characters." />
+            </LinearLayout>
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/ad_call_to_action"
+            style="@style/AdButton"
+            android:layout_height="46dp"
+            android:layout_marginTop="12dp"
+            android:textSize="16sp"
+            tools:text="Install Now" />
+    </LinearLayout>
+</com.google.android.gms.ads.nativead.NativeAdView>

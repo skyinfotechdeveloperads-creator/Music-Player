@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FF1C1C1C</color>
+
+    <color name="background_dark">#FFF7F7F8</color>
+    <color name="background_gradient_top">#FFE4E4E8</color>
+    <color name="accent_pink">#FFF48EB2</color>
+    <color name="accent_pink_shadow">#FFFF6299</color>
+    <color name="title_yellow">#FFF7D947</color>
+    <color name="shadow_top">#FFEDEDF1</color>
+    <color name="shadow_bottom">#FFDADAE0</color>
+
+    <color name="greeting_pink">#FFFBABC7</color>
+    <color name="surface_dark">#FFE9E9ED</color>
+    <color name="hint_gray">#FF7A7A80</color>
+    <color name="text_secondary">#FF3A3A3F</color>
+    <color name="song_artist">#FF6E6E75</color>
+    <color name="album_overlay">#99333333</color>
+    <color name="bottom_nav_background">#F2FFFFFF</color>
+    <color name="bottom_nav_inactive">#FF5E6166</color>
+    <color name="shimmer_base">#FFE3E3E7</color>
+    <color name="shimmer_highlight">#FFF4F4F6</color>
+
+    <color name="glass_surface">#FAF0F0F3</color>
+    <color name="divider_gray">#FFC9C9CF</color>
+    <color name="handle_gray">#FFA0A0A6</color>
+    <color name="icon_muted">#FF8A8A90</color>
+    <color name="favourite_yellow">#FFE0A800</color>
+    <color name="player_button">#FFFFFFFF</color>
+    <color name="player_track">#FFC8C8CE</color>
+    <color name="playing_row">#FFEDEDF1</color>
+    <color name="card_footer">#FFDCDCE2</color>
+    <color name="card_footer_light">#FFCFCFD6</color>
+    <color name="input_hint">#A66E6E75</color>
+    <color name="player_surface">#FFFFFFFF</color>
+    <color name="player_tab">#FFE6E6EB</color>
+    <color name="player_divider">#FFC4C4CA</color>
+    <color name="seek_track">#FFD0D0D6</color>
+    <color name="player_label">#FF5E6166</color>
+    <color name="drawer_header">#FFDCDCE2</color>
+    <color name="on_accent">#FFFFFFFF</color>
+    <color name="on_overlay_secondary">#FFEFEFEF</color>
+    <color name="on_overlay_muted">#FF9A9A9A</color>
+    <color name="player_backdrop">#FFEDEDF1</color>
+    <color name="drawer_player_start">#08000000</color>
+    <color name="drawer_player_end">#18000000</color>
+    <color name="setting_divider">#FFDDDDE2</color>
+    <color name="control_muted">#FFC2C2C9</color>
+    <color name="knob_start">#FFFFFFFF</color>
+    <color name="knob_end">#FFDADAE0</color>
+    <color name="knob_track">#FFD6D6DC</color>
+</resources>

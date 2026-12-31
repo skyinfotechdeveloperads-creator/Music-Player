@@ -1,0 +1,16 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.MusicPlayer" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="appAccent">@color/accent_pink</item>
+        <item name="appAccentDark">@color/accent_pink_shadow</item>
+        <item name="appAccentLight">@color/greeting_pink</item>
+        <item name="colorPrimary">?attr/appAccent</item>
+        <item name="colorOnPrimary">@color/on_accent</item>
+        <item name="android:colorBackground">@color/background_dark</item>
+        <item name="android:windowBackground">@color/background_dark</item>
+        <item name="colorSurface">@color/background_dark</item>
+        <item name="android:windowSplashScreenBackground" tools:targetApi="31">@color/background_dark</item>
+    </style>
+
+    <style name="Theme.MusicPlayer" parent="Base.Theme.MusicPlayer" />
+</resources>

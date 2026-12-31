@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="HomeText" parent="Widget.AppCompat.TextView">
+        <item name="android:fontFamily">@font/jost_medium</item>
+        <item name="android:includeFontPadding">false</item>
+        <item name="android:textColor">@color/white</item>
+    </style>
+
+    <style name="HomeSectionTitle" parent="HomeText">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:textSize">14.5sp</item>
+    </style>
+
+    <style name="ShimmerBlock">
+        <item name="android:background">@drawable/bg_shimmer_block</item>
+    </style>
+
+    <style name="ShimmerLine">
+        <item name="android:background">@drawable/bg_shimmer_line</item>
+    </style>
+
+    <style name="SongText" parent="HomeText">
+        <item name="android:fontFamily">@font/jost_regular</item>
+        <item name="android:maxLines">1</item>
+        <item name="android:ellipsize">end</item>
+    </style>
+
+    <style name="SongSheetItem" parent="SongText">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">35dp</item>
+        <item name="android:background">?attr/selectableItemBackground</item>
+        <item name="android:clickable">true</item>
+        <item name="android:focusable">true</item>
+        <item name="android:gravity">center_vertical</item>
+        <item name="android:paddingStart">14.5dp</item>
+        <item name="android:paddingEnd">14.5dp</item>
+        <item name="android:textSize">13.5sp</item>
+    </style>
+
+    <style name="DialogTitle" parent="HomeText">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:gravity">center</item>
+        <item name="android:textColor">?attr/appAccent</item>
+        <item name="android:textSize">14sp</item>
+    </style>
+
+    <style name="DialogButton" parent="HomeText">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">31dp</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:clickable">true</item>
+        <item name="android:focusable">true</item>
+        <item name="android:fontFamily">@font/jost_regular</item>
+        <item name="android:gravity">center</item>
+        <item name="android:textSize">13sp</item>
+    </style>
+
+    <style name="PlayerControl">
+        <item name="android:background">?attr/selectableItemBackgroundBorderless</item>
+        <item name="android:clickable">true</item>
+        <item name="android:focusable">true</item>
+        <item name="android:scaleType">center</item>
+    </style>
+
+    <style name="MusicPopupAnimation" parent="@android:style/Animation">
+        <item name="android:windowEnterAnimation">@anim/popup_enter</item>
+        <item name="android:windowExitAnimation">@anim/popup_exit</item>
+    </style>
+</resources>

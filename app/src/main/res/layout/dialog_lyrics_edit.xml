@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="300dp"
+    android:layout_height="wrap_content"
+    android:background="@drawable/bg_panel"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <TextView style="@style/DialogTitle" android:text="@string/tab_lyrics" />
+
+    <EditText
+        android:id="@+id/lyrics_input"
+        android:layout_width="match_parent"
+        android:layout_height="160dp"
+        android:layout_marginTop="12dp"
+        android:background="@drawable/bg_input"
+        android:fontFamily="@font/jost_regular"
+        android:gravity="top|start"
+        android:hint="@string/lyrics_hint"
+        android:importantForAutofill="no"
+        android:inputType="textMultiLine"
+        android:padding="10dp"
+        android:textColor="@color/white"
+        android:textColorHint="@color/input_hint"
+        android:textSize="12sp" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:orientation="horizontal">
+
+        <TextView
+            android:id="@+id/lyrics_cancel"
+            style="@style/DialogButton"
+            android:layout_marginEnd="5dp"
+            android:background="@drawable/bg_button_dark"
+            android:text="@string/playlist_cancel" />
+
+        <TextView
+            android:id="@+id/lyrics_save"
+            style="@style/DialogButton"
+            android:layout_marginStart="5dp"
+            android:textColor="@color/on_accent"
+            android:background="@drawable/bg_button_pink"
+            android:text="@string/lyrics_save" />
+    </LinearLayout>
+</LinearLayout>

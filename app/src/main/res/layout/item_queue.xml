@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="52dp"
+    android:background="?attr/selectableItemBackground"
+    android:clickable="true"
+    android:focusable="true"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:paddingStart="16dp"
+    android:paddingEnd="8dp">
+
+    <com.musicplayre.audiocutter.ui.components.SongArtworkView
+        android:id="@+id/queue_image"
+        android:layout_width="34dp"
+        android:layout_height="34dp"
+        android:importantForAccessibility="no" />
+
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="12dp"
+        android:layout_weight="1"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/queue_title"
+            style="@style/SongText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textSize="13.5sp"
+            tools:text="Song" />
+
+        <TextView
+            android:id="@+id/queue_artist"
+            style="@style/SongText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="2dp"
+            android:textColor="@color/song_artist"
+            android:textSize="11.5sp"
+            tools:text="Artist" />
+    </LinearLayout>
+
+    <ImageView
+        android:id="@+id/queue_remove"
+        style="@style/PlayerControl"
+        android:layout_width="36dp"
+        android:layout_height="match_parent"
+        android:contentDescription="@string/queue_remove"
+        android:src="@drawable/ic_close" />
+</LinearLayout>

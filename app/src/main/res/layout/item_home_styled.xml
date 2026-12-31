@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="96dp"
+    android:layout_height="wrap_content"
+    android:layout_marginEnd="9dp">
+
+    <FrameLayout
+        android:id="@+id/item_content"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <com.musicplayre.audiocutter.ui.components.SongArtworkView
+            android:id="@+id/styled_image"
+            android:layout_width="match_parent"
+            android:layout_height="96dp"
+            android:importantForAccessibility="no" />
+
+        <View
+            android:id="@+id/styled_gradient"
+            android:layout_width="match_parent"
+            android:layout_height="96dp"
+            android:background="@drawable/bg_gradient_image"
+            android:visibility="gone" />
+
+        <LinearLayout
+            android:id="@+id/styled_text"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <TextView
+                    android:id="@+id/styled_title"
+                    style="@style/SongText"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/jost_medium"
+                    android:textSize="11sp"
+                    tools:text="Title" />
+
+                <TextView
+                    android:id="@+id/styled_subtitle"
+                    style="@style/SongText"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="1dp"
+                    android:textColor="@color/song_artist"
+                    android:textSize="9.5sp"
+                    tools:text="Subtitle" />
+            </LinearLayout>
+
+            <ImageView
+                android:id="@+id/styled_play"
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:clickable="true"
+                android:contentDescription="@string/home_play"
+                android:focusable="true"
+                android:scaleType="center"
+                android:src="@drawable/ic_play_circle"
+                android:visibility="gone" />
+        </LinearLayout>
+    </FrameLayout>
+
+    <com.musicplayre.audiocutter.ui.components.ShimmerLayout
+        android:id="@+id/item_shimmer"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:visibility="gone">
+
+        <View
+            android:id="@+id/styled_shimmer"
+            style="@style/ShimmerBlock"
+            android:layout_width="match_parent"
+            android:layout_height="96dp" />
+    </com.musicplayre.audiocutter.ui.components.ShimmerLayout>
+</FrameLayout>

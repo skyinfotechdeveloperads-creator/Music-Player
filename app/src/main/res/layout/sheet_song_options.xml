@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/bg_sheet"
+    android:orientation="vertical"
+    android:paddingTop="12dp">
+
+    <TextView android:id="@+id/option_queue" style="@style/SongSheetItem" android:text="@string/song_add_queue" />
+    <TextView android:id="@+id/option_playlist" style="@style/SongSheetItem" android:text="@string/song_add_playlist" />
+    <TextView android:id="@+id/option_album" style="@style/SongSheetItem" android:text="@string/song_go_album" />
+    <TextView android:id="@+id/option_artist" style="@style/SongSheetItem" android:text="@string/song_go_artist" />
+    <TextView android:id="@+id/option_favourite" style="@style/SongSheetItem" android:text="@string/song_add_favourite" />
+    <TextView android:id="@+id/option_share" style="@style/SongSheetItem" android:text="@string/song_share" />
+    <TextView android:id="@+id/option_details" style="@style/SongSheetItem" android:text="@string/song_details" />
+    <TextView
+        android:id="@+id/option_remove"
+        style="@style/SongSheetItem"
+        android:text="@string/playlist_remove_song"
+        android:textColor="?attr/appAccent"
+        android:visibility="gone" />
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="0.5dp"
+        android:layout_marginStart="18dp"
+        android:layout_marginTop="6dp"
+        android:layout_marginEnd="22dp"
+        android:background="@color/divider_gray" />
+
+    <TextView
+        android:id="@+id/option_dismiss"
+        style="@style/HomeText"
+        android:layout_width="match_parent"
+        android:layout_height="39dp"
+        android:background="?attr/selectableItemBackground"
+        android:clickable="true"
+        android:focusable="true"
+        android:gravity="center"
+        android:text="@string/dismiss"
+        android:textColor="?attr/appAccent"
+        android:textSize="15sp" />
+</LinearLayout>

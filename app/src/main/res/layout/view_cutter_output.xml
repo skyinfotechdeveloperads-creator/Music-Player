@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="88dp"
+    android:layout_height="31dp"
+    android:background="@drawable/bg_pill_dark"
+    android:clickable="true"
+    android:focusable="true"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:paddingStart="4dp"
+    android:paddingEnd="6dp">
+
+    <ImageView
+        android:id="@+id/output_icon"
+        android:layout_width="24dp"
+        android:layout_height="24dp"
+        android:background="@drawable/bg_chip_icon"
+        android:importantForAccessibility="no"
+        android:scaleType="center"
+        tools:src="@drawable/ic_music_note" />
+
+    <TextView
+        android:id="@+id/output_label"
+        style="@style/SongText"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:gravity="center"
+        android:textSize="11.5sp"
+        tools:text="Music" />
+</LinearLayout>

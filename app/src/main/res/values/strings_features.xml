@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ok">Ok</string>
+    <string name="cancel">Cancel</string>
+    <string name="reset">Reset</string>
+    <string name="set">Set</string>
+    <string name="done">Done</string>
+    <string name="save">Save</string>
+    <string name="delete">Delete</string>
+
+    <string name="eq_classical">Classical</string>
+    <string name="eq_dance">Dance</string>
+    <string name="eq_pop">Pop</string>
+    <string name="eq_flat">Flat</string>
+    <string name="eq_rock">Rock</string>
+    <string name="eq_jazz">Jazz</string>
+    <string name="eq_custom">Custom</string>
+    <string name="eq_bass">Bass</string>
+    <string name="eq_virtualizer">Virtualizer</string>
+
+    <string name="cutter_my_creation">Go to my creation</string>
+    <string name="cutter_creations">My Creation</string>
+    <string name="cutter_select_song">Select song</string>
+    <string name="cutter_select_album">Select album</string>
+    <string name="cutter_select_playlist">Select playlist</string>
+    <string name="cutter_select_artist">Select artist</string>
+    <string name="cutter_subtitle">%1$s, %2$s</string>
+    <string name="cutter_start_label">Start</string>
+    <string name="cutter_end_label">End</string>
+    <string name="cutter_decrease">Decrease</string>
+    <string name="cutter_increase">Increase</string>
+    <string name="cutter_music">Music</string>
+    <string name="cutter_ringtone">Ringtone</string>
+    <string name="cutter_save_file">Save File</string>
+    <string name="cutter_file_name">Enter file name</string>
+    <string name="cutter_saved_ringtone">Saved to Ringtones/Music Player</string>
+    <string name="cutter_no_creations">You have not created any clips yet</string>
+    <string name="cutter_no_playlists">No playlists with songs yet</string>
+    <string name="cutter_deleted">Clip deleted</string>
+    <string name="cutter_delete_failed">Could not delete this clip</string>
+
+    <string name="section_theme">THEME</string>
+    <string name="section_colors">COLORS</string>
+    <string name="section_home">HOME</string>
+    <string name="section_library">LIBRARY</string>
+    <string name="app_theme">App Theme</string>
+    <string name="theme_light">Clearly white</string>
+    <string name="theme_dark">Kinda dark</string>
+    <string name="theme_system">Follow system</string>
+    <string name="accent_color">Accent color</string>
+    <string name="accent_color_desc">The theme accent colour, defaults to pink</string>
+
+    <string name="player_theme">Now playing theme</string>
+    <string name="player_theme_normal">Normal</string>
+    <string name="player_theme_circular">Circular</string>
+    <string name="player_theme_full">Full</string>
+    <string name="player_theme_blur">Blur</string>
+    <string name="player_theme_card">Card</string>
+    <string name="player_volume">Volume</string>
+
+    <string name="auto_play">Auto-play</string>
+    <string name="auto_play_desc">Start playing immediately after headphones are connected</string>
+    <string name="shuffle_mode">Shuffle mode</string>
+    <string name="shuffle_mode_desc">Shuffle mode will turn off when playing a new list of songs</string>
+
+    <string name="personalize">Personalize</string>
+    <string name="artist_grid">Artist grid</string>
+    <string name="album_grid">Album grid</string>
+    <string name="artist_grid_title">Artist Grid</string>
+    <string name="album_grid_title">Album Grid</string>
+    <string name="library_categories">Library Categories</string>
+    <string name="library_categories_title">Library categories</string>
+    <string name="library_categories_desc">Configure visibility and order of library categories.</string>
+    <string name="library_categories_home">Home stays visible so you can reach Settings</string>
+
+    <string name="nav_radio">Radio</string>
+    <string name="nav_import">Import</string>
+    <string name="radio_live">Live radio</string>
+    <string name="radio_unfavourite">Remove favourite</string>
+    <string name="import_title">Import music</string>
+    <string name="import_desc">Copy audio files from your phone into your music library.</string>
+    <string name="import_choose">Choose audio files</string>
+    <string name="import_empty">No imported songs yet</string>
+
+    <string name="notification_channel">Music playback</string>
+    <string name="notification_channel_desc">Shows the current song and playback controls</string>
+
+    <string name="no_internet_title">No Internet Connection</string>
+    <string name="no_internet_message">Please check your Wi-Fi or mobile data and try again.</string>
+    <string name="no_internet_retry">Try Again</string>
+    <string name="no_internet_settings">Open Settings</string>
+    <string name="no_internet_still">Still no internet connection</string>
+</resources>
+

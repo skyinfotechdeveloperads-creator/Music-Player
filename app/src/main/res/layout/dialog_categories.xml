@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="240dp"
+    android:layout_height="wrap_content"
+    android:background="@drawable/bg_dialog_round"
+    android:orientation="vertical">
+
+    <TextView
+        style="@style/DialogTitle"
+        android:layout_marginTop="20dp"
+        android:text="@string/library_categories_title"
+        android:textSize="15sp" />
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/categories_list"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:overScrollMode="never" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="36.5dp"
+        android:layout_marginStart="2.5dp"
+        android:layout_marginTop="14dp"
+        android:layout_marginEnd="2.5dp"
+        android:layout_marginBottom="2.5dp"
+        android:orientation="horizontal">
+
+        <TextView
+            android:id="@+id/categories_reset"
+            style="@style/DialogButton"
+            android:layout_height="match_parent"
+            android:background="@drawable/bg_dialog_btn_start"
+            android:text="@string/reset"
+            android:textColor="?attr/appAccent"
+            android:textSize="14sp" />
+
+        <TextView
+            android:id="@+id/categories_cancel"
+            style="@style/DialogButton"
+            android:layout_height="match_parent"
+            android:layout_marginStart="2.5dp"
+            android:layout_marginEnd="2.5dp"
+            android:background="@color/card_footer"
+            android:text="@string/cancel"
+            android:textColor="?attr/appAccent"
+            android:textSize="14sp" />
+
+        <TextView
+            android:id="@+id/categories_ok"
+            style="@style/DialogButton"
+            android:layout_height="match_parent"
+            android:background="@drawable/bg_dialog_btn_end"
+            android:fontFamily="@font/jost_medium"
+            android:text="@string/ok"
+            android:textColor="@color/on_accent"
+            android:textSize="14sp" />
+    </LinearLayout>
+</LinearLayout>

@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <LinearLayout
+        android:id="@+id/item_content"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:clickable="true"
+        android:focusable="true"
+        android:orientation="vertical">
+
+        <com.musicplayre.audiocutter.ui.components.SongArtworkView
+            android:id="@+id/song_image"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:importantForAccessibility="no" />
+
+        <LinearLayout
+            android:id="@+id/song_text"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/song_title"
+                style="@style/SongText"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                tools:text="Song title" />
+
+            <TextView
+                android:id="@+id/song_artist"
+                style="@style/SongText"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="1.5dp"
+                android:textColor="@color/song_artist"
+                tools:text="Artist" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <com.musicplayre.audiocutter.ui.components.ShimmerLayout
+        android:id="@+id/item_shimmer"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:visibility="gone">
+
+        <View
+            android:id="@+id/song_shimmer_block"
+            style="@style/ShimmerBlock"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent" />
+    </com.musicplayre.audiocutter.ui.components.ShimmerLayout>
+</FrameLayout>

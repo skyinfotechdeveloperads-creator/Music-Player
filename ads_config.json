@@ -1,0 +1,12 @@
+{
+  "ads_enabled": true,
+  "app_open_timeout_ms": 10000,
+  "app_open_expiry_ms": 14400000,
+  "interstitial_gap_ms": 180000,
+  "intro_native_size": "medium",
+  "admob_app_id": "ca-app-pub-3940256099942544~3347511713",
+  "admob_app_open_id": "ca-app-pub-3940256099942544/9257395921",
+  "admob_native_id": "ca-app-pub-3940256099942544/2247696110",
+  "admob_banner_id": "ca-app-pub-3940256099942544/6300978111",
+  "admob_interstitial_id": "ca-app-pub-3940256099942544/1033173712"
+}

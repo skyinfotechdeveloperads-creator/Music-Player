@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "83410141041",
+    "project_id": "music-player-mv-apps",
+    "storage_bucket": "music-player-mv-apps.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:83410141041:android:df543a06c3a3b487b140d0",
+        "android_client_info": {
+          "package_name": "com.musicplayre.audiocutter"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCsPsxXvXCHNoaG-CaUbnsV1kYZ8zOMGZc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

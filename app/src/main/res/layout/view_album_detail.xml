@@ -1,0 +1,263 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background_dark"
+    android:clickable="true"
+    android:focusable="false"
+    android:orientation="vertical">
+
+    <FrameLayout
+        android:id="@+id/album_header"
+        android:layout_width="match_parent"
+        android:layout_height="299.5dp"
+        android:layout_marginStart="9dp"
+        android:layout_marginTop="6dp"
+        android:layout_marginEnd="9.5dp">
+
+        <com.musicplayre.audiocutter.ui.components.SongArtworkView
+            android:id="@+id/album_art"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:importantForAccessibility="no" />
+
+        <FrameLayout
+            android:id="@+id/album_info_bar"
+            android:layout_width="match_parent"
+            android:layout_height="66.5dp"
+            android:layout_gravity="bottom"
+            android:background="@drawable/bg_album_info_empty">
+
+            <ImageView
+                android:id="@+id/album_blur"
+                android:layout_width="match_parent"
+                android:layout_height="299.5dp"
+                android:layout_gravity="bottom"
+                android:importantForAccessibility="no"
+                android:scaleType="centerCrop"
+                android:visibility="gone" />
+
+            <View
+                android:id="@+id/album_info_tint"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:background="@drawable/bg_album_info"
+                android:visibility="gone" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_vertical"
+                android:orientation="vertical"
+                android:paddingStart="14dp"
+                android:paddingEnd="62dp">
+
+                <TextView
+                    android:id="@+id/album_title"
+                    android:textColor="@color/on_accent"
+                    style="@style/SongText"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/jost_medium"
+                    android:textSize="13sp"
+                    tools:text="Album" />
+
+                <TextView
+                    android:id="@+id/album_artist"
+                    style="@style/SongText"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="1.5dp"
+                    android:fontFamily="@font/jost_medium"
+                    android:textColor="@color/on_overlay_secondary"
+                    android:textSize="10sp"
+                    tools:text="Artist" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="2dp"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        android:id="@+id/album_count"
+                        style="@style/SongText"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="@font/jost_medium"
+                        android:textColor="?attr/appAccent"
+                        android:textSize="9.5sp"
+                        tools:text="5 Songs" />
+
+                    <View
+                        android:layout_width="2dp"
+                        android:layout_height="2dp"
+                        android:layout_marginStart="4dp"
+                        android:layout_marginEnd="4dp"
+                        android:background="@drawable/bg_fab" />
+
+                    <TextView
+                        android:id="@+id/album_time"
+                        style="@style/SongText"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="@font/jost_medium"
+                        android:textColor="?attr/appAccent"
+                        android:textSize="9.5sp"
+                        tools:text="Time 17:57" />
+                </LinearLayout>
+            </LinearLayout>
+        </FrameLayout>
+
+        <FrameLayout
+            android:id="@+id/album_play"
+            android:layout_width="35.5dp"
+            android:layout_height="35.5dp"
+            android:layout_gravity="bottom|end"
+            android:layout_marginBottom="49dp"
+            android:layout_marginEnd="18.5dp"
+            android:background="@drawable/bg_fab"
+            android:clickable="true"
+            android:contentDescription="@string/player_play"
+            android:elevation="3dp"
+            android:focusable="true">
+
+            <ImageView
+                android:id="@+id/album_play_icon"
+                android:layout_width="9dp"
+                android:layout_height="10.5dp"
+                android:layout_gravity="center"
+                android:importantForAccessibility="no"
+                android:scaleType="fitCenter"
+                android:src="@drawable/ic_play" />
+        </FrameLayout>
+
+        <ImageView
+            android:id="@+id/album_back"
+            style="@style/PlayerControl"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:layout_gravity="top|start"
+            android:paddingEnd="14dp"
+            android:paddingBottom="9dp"
+            android:contentDescription="@string/album_back"
+            android:src="@drawable/ic_back" />
+
+        <ImageView
+            android:id="@+id/album_more"
+            style="@style/PlayerControl"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:layout_gravity="top|end"
+            android:paddingStart="16dp"
+            android:paddingBottom="6dp"
+            android:contentDescription="@string/songs_more"
+            android:src="@drawable/ic_more_dots"
+            app:tint="?attr/appAccent" />
+    </FrameLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="29dp"
+        android:layout_marginTop="12.5dp"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingStart="14.5dp"
+        android:paddingEnd="16dp">
+
+        <TextView
+            style="@style/HomeText"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="@string/nav_songs"
+            android:textColor="?attr/appAccent"
+            android:textSize="14sp" />
+
+        <LinearLayout
+            android:id="@+id/album_shuffle"
+            android:layout_width="86.5dp"
+            android:layout_height="match_parent"
+            android:background="@drawable/bg_button_pink"
+            android:clickable="true"
+            android:focusable="true"
+            android:gravity="center"
+            android:orientation="horizontal">
+
+            <ImageView
+                android:id="@+id/album_shuffle_icon"
+                android:layout_width="10dp"
+                android:layout_height="10dp"
+                android:importantForAccessibility="no"
+                android:src="@drawable/ic_shuffle" />
+
+            <TextView
+                style="@style/HomeText"
+                android:textColor="@color/on_accent"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="7dp"
+                android:text="@string/album_shuffle"
+                android:textSize="11sp" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/album_play_all"
+            android:layout_width="82.5dp"
+            android:layout_height="match_parent"
+            android:layout_marginStart="7dp"
+            android:background="@drawable/bg_button_pink"
+            android:clickable="true"
+            android:focusable="true"
+            android:gravity="center"
+            android:orientation="horizontal">
+
+            <ImageView
+                android:layout_width="16dp"
+                android:layout_height="16dp"
+                android:importantForAccessibility="no"
+                android:src="@drawable/ic_play_outline" />
+
+            <TextView
+                style="@style/HomeText"
+                android:textColor="@color/on_accent"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="5dp"
+                android:text="@string/album_play_all"
+                android:textSize="11sp" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="0.5dp"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="8.5dp"
+        android:layout_marginEnd="21dp"
+        android:background="@color/divider_gray" />
+
+    <FrameLayout
+        android:id="@+id/album_ad"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="12dp"
+        android:layout_marginTop="10dp"
+        android:layout_marginEnd="12dp"
+        android:layout_marginBottom="6dp"
+        android:visibility="gone" />
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/album_songs"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:clipToPadding="false"
+        android:overScrollMode="never"
+        android:paddingTop="2dp"
+        android:paddingBottom="16dp"
+        tools:listitem="@layout/item_album_song" />
+</LinearLayout>

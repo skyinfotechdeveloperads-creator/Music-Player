@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="62.5dp"
+    android:background="@color/background_dark">
+
+    <FrameLayout
+        android:id="@+id/song_playing"
+        android:layout_width="match_parent"
+        android:layout_height="51.5dp"
+        android:layout_gravity="center_vertical"
+        android:background="@color/playing_row"
+        android:visibility="gone">
+
+        <com.musicplayre.audiocutter.ui.components.WaveformView
+            android:id="@+id/song_waveform"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent" />
+
+        <View
+            android:layout_width="2.5dp"
+            android:layout_height="match_parent"
+            android:background="?attr/appAccent" />
+    </FrameLayout>
+
+    <LinearLayout
+        android:id="@+id/item_content"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="?attr/selectableItemBackground"
+        android:clickable="true"
+        android:focusable="true"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingEnd="2dp">
+
+        <ImageView
+            android:id="@+id/song_drag"
+            android:layout_width="42dp"
+            android:layout_height="match_parent"
+            android:contentDescription="@string/playlist_reorder"
+            android:scaleType="center"
+            android:src="@drawable/ic_drag_handle" />
+
+        <com.musicplayre.audiocutter.ui.components.SongArtworkView
+            android:id="@+id/song_image"
+            android:layout_width="37dp"
+            android:layout_height="37dp"
+            android:importantForAccessibility="no" />
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="14.5dp"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/song_title"
+                style="@style/SongText"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textSize="14.5sp"
+                tools:text="Song title" />
+
+            <TextView
+                android:id="@+id/song_artist"
+                style="@style/SongText"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="2dp"
+                android:textColor="@color/song_artist"
+                android:textSize="13sp"
+                tools:text="Artist" />
+        </LinearLayout>
+
+        <ImageView
+            android:id="@+id/song_more"
+            style="@style/PlayerControl"
+            android:layout_width="32dp"
+            android:layout_height="match_parent"
+            android:contentDescription="@string/songs_more"
+            android:src="@drawable/ic_more_dots" />
+    </LinearLayout>
+</FrameLayout>

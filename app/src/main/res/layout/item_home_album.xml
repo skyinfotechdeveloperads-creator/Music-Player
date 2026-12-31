@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="166dp"
+    android:layout_height="106.5dp"
+    android:layout_marginEnd="7dp">
+
+    <FrameLayout
+        android:id="@+id/item_content"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <com.musicplayre.audiocutter.ui.components.SongArtworkView
+            android:id="@+id/album_image"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:importantForAccessibility="no" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="28.5dp"
+            android:layout_gravity="bottom"
+            android:layout_marginStart="3.5dp"
+            android:layout_marginEnd="3.5dp"
+            android:layout_marginBottom="5dp"
+            android:background="@drawable/bg_album_overlay"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingStart="10.5dp"
+            android:paddingEnd="0dp">
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <TextView
+                    android:id="@+id/album_title"
+                    android:textColor="@color/on_accent"
+                    style="@style/HomeText"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:ellipsize="end"
+                    android:maxLines="1"
+                    android:textSize="9.5sp"
+                    tools:text="Kesari" />
+
+                <TextView
+                    android:id="@+id/album_subtitle"
+                    style="@style/HomeText"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="1dp"
+                    android:ellipsize="end"
+                    android:maxLines="1"
+                    android:textColor="@color/on_overlay_secondary"
+                    android:textSize="7.5sp"
+                    tools:text="Arjit singh, Asees kaur" />
+            </LinearLayout>
+
+            <ImageView
+                android:id="@+id/album_play"
+                android:layout_width="27.5dp"
+                android:layout_height="match_parent"
+                android:clickable="true"
+                android:contentDescription="@string/home_play"
+                android:focusable="true"
+                android:paddingStart="4dp"
+                android:paddingEnd="5.5dp"
+                android:scaleType="center"
+                android:src="@drawable/ic_play_circle" />
+        </LinearLayout>
+    </FrameLayout>
+
+    <com.musicplayre.audiocutter.ui.components.ShimmerLayout
+        android:id="@+id/item_shimmer"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:visibility="gone">
+
+        <View
+            style="@style/ShimmerBlock"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent" />
+    </com.musicplayre.audiocutter.ui.components.ShimmerLayout>
+</FrameLayout>

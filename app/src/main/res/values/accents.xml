@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <attr name="appAccent" format="color" />
+    <attr name="appAccentDark" format="color" />
+    <attr name="appAccentLight" format="color" />
+    <style name="Accent_0_0" parent=""><item name="appAccent">#F48EB2</item><item name="appAccentDark">#FF6299</item><item name="appAccentLight">#FBABC7</item></style>
+    <style name="Accent_0_1" parent=""><item name="appAccent">#F86E9F</item><item name="appAccentDark">#CB5A82</item><item name="appAccentLight">#FA97BA</item></style>
+    <style name="Accent_0_2" parent=""><item name="appAccent">#FF5591</item><item name="appAccentDark">#D14677</item><item name="appAccentLight">#FF85B0</item></style>
+    <style name="Accent_0_3" parent=""><item name="appAccent">#F83679</item><item name="appAccentDark">#CB2C63</item><item name="appAccentLight">#FA6E9F</item></style>
+    <style name="Accent_1_0" parent=""><item name="appAccent">#FFD06D</item><item name="appAccentDark">#D1AB59</item><item name="appAccentLight">#FFDD96</item></style>
+    <style name="Accent_1_1" parent=""><item name="appAccent">#F8BE45</item><item name="appAccentDark">#CB9C39</item><item name="appAccentLight">#FAD079</item></style>
+    <style name="Accent_1_2" parent=""><item name="appAccent">#F2AA22</item><item name="appAccentDark">#C68B1C</item><item name="appAccentLight">#F6C260</item></style>
+    <style name="Accent_1_3" parent=""><item name="appAccent">#E5960C</item><item name="appAccentDark">#BC7B0A</item><item name="appAccentLight">#ECB350</item></style>
+    <style name="Accent_2_0" parent=""><item name="appAccent">#7764D8</item><item name="appAccentDark">#6252B1</item><item name="appAccentLight">#9D8FE3</item></style>
+    <style name="Accent_2_1" parent=""><item name="appAccent">#6A52D0</item><item name="appAccentDark">#5743AB</item><item name="appAccentLight">#9482DD</item></style>
+    <style name="Accent_2_2" parent=""><item name="appAccent">#5D42C6</item><item name="appAccentDark">#4C36A2</item><item name="appAccentLight">#8A77D6</item></style>
+    <style name="Accent_2_3" parent=""><item name="appAccent">#4F33B8</item><item name="appAccentDark">#412A97</item><item name="appAccentLight">#806CCC</item></style>
+    <style name="Accent_3_0" parent=""><item name="appAccent">#89C085</item><item name="appAccentDark">#709D6D</item><item name="appAccentLight">#AAD2A7</item></style>
+    <style name="Accent_3_1" parent=""><item name="appAccent">#6FB56A</item><item name="appAccentDark">#5B9457</item><item name="appAccentLight">#97CA94</item></style>
+    <style name="Accent_3_2" parent=""><item name="appAccent">#58A852</item><item name="appAccentDark">#488A43</item><item name="appAccentLight">#87C082</item></style>
+    <style name="Accent_3_3" parent=""><item name="appAccent">#43963D</item><item name="appAccentDark">#377B32</item><item name="appAccentLight">#78B373</item></style>
+    <style name="Accent_4_0" parent=""><item name="appAccent">#FD7777</item><item name="appAccentDark">#CF6262</item><item name="appAccentLight">#FE9D9D</item></style>
+    <style name="Accent_4_1" parent=""><item name="appAccent">#F85F5F</item><item name="appAccentDark">#CB4E4E</item><item name="appAccentLight">#FA8C8C</item></style>
+    <style name="Accent_4_2" parent=""><item name="appAccent">#F04A4A</item><item name="appAccentDark">#C53D3D</item><item name="appAccentLight">#F47D7D</item></style>
+    <style name="Accent_4_3" parent=""><item name="appAccent">#E03636</item><item name="appAccentDark">#B82C2C</item><item name="appAccentLight">#E96E6E</item></style>
+    <style name="Accent_5_0" parent=""><item name="appAccent">#84B9F5</item><item name="appAccentDark">#6C98C9</item><item name="appAccentLight">#A6CDF8</item></style>
+    <style name="Accent_5_1" parent=""><item name="appAccent">#68A8F2</item><item name="appAccentDark">#558AC6</item><item name="appAccentLight">#92C0F6</item></style>
+    <style name="Accent_5_2" parent=""><item name="appAccent">#4D97EC</item><item name="appAccentDark">#3F7CC2</item><item name="appAccentLight">#7FB4F1</item></style>
+    <style name="Accent_5_3" parent=""><item name="appAccent">#3585E0</item><item name="appAccentDark">#2B6DB8</item><item name="appAccentLight">#6EA7E9</item></style>
+    <style name="Accent_6_0" parent=""><item name="appAccent">#D66DF7</item><item name="appAccentDark">#AF59CB</item><item name="appAccentLight">#E196F9</item></style>
+    <style name="Accent_6_1" parent=""><item name="appAccent">#CC55F3</item><item name="appAccentDark">#A746C7</item><item name="appAccentLight">#DA85F6</item></style>
+    <style name="Accent_6_2" parent=""><item name="appAccent">#C03FEC</item><item name="appAccentDark">#9D34C2</item><item name="appAccentLight">#D275F1</item></style>
+    <style name="Accent_6_3" parent=""><item name="appAccent">#AE2BDD</item><item name="appAccentDark">#8F23B5</item><item name="appAccentLight">#C566E7</item></style>
+    <style name="Accent_7_0" parent=""><item name="appAccent">#FF9F58</item><item name="appAccentDark">#D18248</item><item name="appAccentLight">#FFBA87</item></style>
+    <style name="Accent_7_1" parent=""><item name="appAccent">#FB8D3E</item><item name="appAccentDark">#CE7433</item><item name="appAccentLight">#FCAD74</item></style>
+    <style name="Accent_7_2" parent=""><item name="appAccent">#F57B26</item><item name="appAccentDark">#C9651F</item><item name="appAccentLight">#F8A063</item></style>
+    <style name="Accent_7_3" parent=""><item name="appAccent">#E86A12</item><item name="appAccentDark">#BE570F</item><item name="appAccentLight">#EE9454</item></style>
+    <array name="accent_styles">
+        <item>@style/Accent_0_0</item>
+        <item>@style/Accent_0_1</item>
+        <item>@style/Accent_0_2</item>
+        <item>@style/Accent_0_3</item>
+        <item>@style/Accent_1_0</item>
+        <item>@style/Accent_1_1</item>
+        <item>@style/Accent_1_2</item>
+        <item>@style/Accent_1_3</item>
+        <item>@style/Accent_2_0</item>
+        <item>@style/Accent_2_1</item>
+        <item>@style/Accent_2_2</item>
+        <item>@style/Accent_2_3</item>
+        <item>@style/Accent_3_0</item>
+        <item>@style/Accent_3_1</item>
+        <item>@style/Accent_3_2</item>
+        <item>@style/Accent_3_3</item>
+        <item>@style/Accent_4_0</item>
+        <item>@style/Accent_4_1</item>
+        <item>@style/Accent_4_2</item>
+        <item>@style/Accent_4_3</item>
+        <item>@style/Accent_5_0</item>
+        <item>@style/Accent_5_1</item>
+        <item>@style/Accent_5_2</item>
+        <item>@style/Accent_5_3</item>
+        <item>@style/Accent_6_0</item>
+        <item>@style/Accent_6_1</item>
+        <item>@style/Accent_6_2</item>
+        <item>@style/Accent_6_3</item>
+        <item>@style/Accent_7_0</item>
+        <item>@style/Accent_7_1</item>
+        <item>@style/Accent_7_2</item>
+        <item>@style/Accent_7_3</item>
+    </array>
+    <array name="accent_colors">
+        <item>#F48EB2</item>
+        <item>#F86E9F</item>
+        <item>#FF5591</item>
+        <item>#F83679</item>
+        <item>#FFD06D</item>
+        <item>#F8BE45</item>
+        <item>#F2AA22</item>
+        <item>#E5960C</item>
+        <item>#7764D8</item>
+        <item>#6A52D0</item>
+        <item>#5D42C6</item>
+        <item>#4F33B8</item>
+        <item>#89C085</item>
+        <item>#6FB56A</item>
+        <item>#58A852</item>
+        <item>#43963D</item>
+        <item>#FD7777</item>
+        <item>#F85F5F</item>
+        <item>#F04A4A</item>
+        <item>#E03636</item>
+        <item>#84B9F5</item>
+        <item>#68A8F2</item>
+        <item>#4D97EC</item>
+        <item>#3585E0</item>
+        <item>#D66DF7</item>
+        <item>#CC55F3</item>
+        <item>#C03FEC</item>
+        <item>#AE2BDD</item>
+        <item>#FF9F58</item>
+        <item>#FB8D3E</item>
+        <item>#F57B26</item>
+        <item>#E86A12</item>
+    </array>
+</resources>

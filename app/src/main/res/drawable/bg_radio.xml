@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:enterFadeDuration="180"
+    android:exitFadeDuration="180">
+    <item android:state_selected="true">
+        <shape android:shape="oval">
+            <solid android:color="@color/surface_dark" />
+            <stroke android:width="3dp" android:color="?attr/appAccent" />
+        </shape>
+    </item>
+    <item>
+        <shape android:shape="oval">
+            <solid android:color="@android:color/transparent" />
+            <stroke android:width="0.75dp" android:color="@color/song_artist" />
+        </shape>
+    </item>
+</selector>

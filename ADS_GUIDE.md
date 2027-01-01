@@ -77,12 +77,15 @@ Status:
 | Screen | File | Ad | Size / type | When | Status |
 |---|---|---|---|---|---|
 | Splash | `SplashActivity` | **App Open** | Full screen | After splash, wait until the ad is ready (max 10 s). If it fails, go next. | **Done** |
+| Language | `LanguageActivity` | **Native** | Big | Bottom of the language screen | **Done** |
+| Permission | `PermissionActivity` | **Native** | Medium | Bottom of the first-run screen | **Done** |
+| Theme | `ThemeSetupActivity` | **Native** | Medium | Bottom of the first-run screen | **Done** |
 | Intro 1 | `IntroActivity` page 0 | **Native** | Medium | Bottom of the page | **Done** |
 | Intro 2 | `IntroActivity` page 1 | **Native** | Medium | Bottom of the page | **Done** |
 | Intro 3 | `IntroActivity` page 2 | **Native** | Medium | Bottom of the page | **Done** |
 | Skip / Next on last intro | `IntroActivity.openHome()` | **None** | — | App Open already ran. An interstitial here would stack two full-screen ads. | **Skipped** |
 
-App Open: `SplashActivity` waits for load → show → on close or fail → `IntroActivity` or `MainActivity`.
+App Open: `SplashActivity` waits for load → show → on close or fail → Language / Permission / Theme on first run, otherwise `IntroActivity` or `MainActivity`.
 
 Intro Native: `IntroActivity` via `NativeAdSlot`. Each intro page loads its own ad.
 

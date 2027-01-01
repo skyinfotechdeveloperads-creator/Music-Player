@@ -2,7 +2,7 @@
 <com.google.android.gms.ads.nativead.NativeAdView xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
-    android:layout_height="280dp"
+    android:layout_height="284dp"
     android:background="@drawable/bg_card_14">
 
     <LinearLayout
@@ -21,6 +21,7 @@
                 android:id="@+id/ad_media"
                 android:layout_width="match_parent"
                 android:layout_height="match_parent"
+                android:minHeight="120dp"
                 android:background="@drawable/bg_ad_media" />
 
             <TextView

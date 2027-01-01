@@ -12,6 +12,26 @@
     <string name="intro_next">Next</string>
     <string name="intro_skip">Skip</string>
 
+    <string name="onboard_continue">Continue</string>
+    <string name="language_title">Choose language</string>
+    <string name="language_desc">Select the language you want to use in the app.</string>
+    <string name="permission_title">Allow music access</string>
+    <string name="permission_desc">Music Player needs access to the songs on this phone so it can show and play your library.</string>
+    <string name="permission_allow">Allow access</string>
+    <string name="permission_later">Not now</string>
+    <string name="permission_benefit_library">Your full library</string>
+    <string name="permission_benefit_library_desc">See every song, album and artist on this phone</string>
+    <string name="permission_benefit_play">Play without limits</string>
+    <string name="permission_benefit_play_desc">Start music, playlists and the mini player right away</string>
+    <string name="permission_benefit_privacy">Stays on this phone</string>
+    <string name="permission_benefit_privacy_desc">Songs are read only to show and play your music</string>
+    <string name="theme_setup_title">Choose your look</string>
+    <string name="theme_setup_desc">Pick a theme and accent color. You can change this later in Settings.</string>
+    <string name="theme_preview_label">PREVIEW</string>
+    <string name="theme_preview_hint">This is how the app will look</string>
+    <string name="settings_language">Language</string>
+    <string name="settings_language_desc">Change the app language</string>
+
     <string name="home_greeting">Hi there!</string>
     <string name="home_title_line_1">Music to</string>
     <string name="home_title_line_2">feel your soul</string>

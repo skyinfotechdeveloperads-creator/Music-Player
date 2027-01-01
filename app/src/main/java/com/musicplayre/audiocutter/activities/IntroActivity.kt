@@ -21,6 +21,7 @@ import com.musicplayre.audiocutter.ads.AdsConfig
 import com.musicplayre.audiocutter.ads.NativeAdSlot
 import com.musicplayre.audiocutter.models.IntroPage
 import com.musicplayre.audiocutter.R
+import com.musicplayre.audiocutter.utils.AppLocale
 import com.musicplayre.audiocutter.utils.AppTheme
 
 class IntroActivity : AppCompatActivity() {
@@ -33,7 +34,7 @@ class IntroActivity : AppCompatActivity() {
 
     override fun attachBaseContext(newBase: Context) {
         delegate.localNightMode = AppCompatDelegate.MODE_NIGHT_YES
-        super.attachBaseContext(AppTheme.darkContext(newBase))
+        super.attachBaseContext(AppTheme.darkContext(AppLocale.wrap(newBase)))
     }
 
     override fun onCreate(savedInstanceState: Bundle?) {

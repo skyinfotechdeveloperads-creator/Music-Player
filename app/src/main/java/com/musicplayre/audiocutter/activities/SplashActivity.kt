@@ -12,8 +12,9 @@ import androidx.appcompat.app.AppCompatDelegate
 import com.musicplayre.audiocutter.R
 import com.musicplayre.audiocutter.ads.AppOpenAdManager
 import com.musicplayre.audiocutter.network.NetworkMonitor
+import com.musicplayre.audiocutter.utils.AppLocale
 import com.musicplayre.audiocutter.utils.AppTheme
-import com.musicplayre.audiocutter.utils.MusicPlayer
+import com.musicplayre.audiocutter.utils.Onboarding
 
 class SplashActivity : AppCompatActivity() {
 
@@ -26,7 +27,7 @@ class SplashActivity : AppCompatActivity() {
 
     override fun attachBaseContext(newBase: Context) {
         delegate.localNightMode = AppCompatDelegate.MODE_NIGHT_YES
-        super.attachBaseContext(AppTheme.darkContext(newBase))
+        super.attachBaseContext(AppTheme.darkContext(AppLocale.wrap(newBase)))
     }
 
     override fun onCreate(savedInstanceState: Bundle?) {
@@ -108,8 +109,7 @@ class SplashActivity : AppCompatActivity() {
 
     private fun openNext() {
         state = State.LEFT
-        val next = if (MusicPlayer.current != null) MainActivity::class.java else IntroActivity::class.java
-        startActivity(Intent(this, next))
+        startActivity(Intent(this, Onboarding.nextAfterSplash(this)))
         finish()
     }
 }

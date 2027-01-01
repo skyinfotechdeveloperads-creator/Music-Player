@@ -2,17 +2,23 @@ package com.musicplayre.audiocutter
 
 import android.app.Activity
 import android.app.Application
+import android.content.Context
 import android.os.Bundle
 import com.musicplayre.audiocutter.ads.AdsManager
 import com.musicplayre.audiocutter.ads.InterstitialAdManager
 import com.musicplayre.audiocutter.firebase.FirebaseServices
 import com.musicplayre.audiocutter.network.NetworkMonitor
 import com.musicplayre.audiocutter.ui.dialogs.NoInternetDialog
+import com.musicplayre.audiocutter.utils.AppLocale
 
 class MusicPlayerApp : Application(), Application.ActivityLifecycleCallbacks {
 
     private val dialogs = mutableMapOf<Activity, NoInternetDialog>()
     private var current: Activity? = null
+
+    override fun attachBaseContext(base: Context) {
+        super.attachBaseContext(AppLocale.wrap(base))
+    }
 
     override fun onCreate() {
         super.onCreate()

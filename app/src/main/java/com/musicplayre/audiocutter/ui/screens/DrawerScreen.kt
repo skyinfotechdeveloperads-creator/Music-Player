@@ -41,6 +41,7 @@ class DrawerScreen(
         val onCutter: () -> Unit,
         val onEqualizer: () -> Unit,
         val onFavourite: () -> Unit,
+        val onLanguage: () -> Unit,
         val onSettings: () -> Unit,
         val onStartPlaying: () -> Unit
     )
@@ -130,6 +131,7 @@ class DrawerScreen(
         add(R.drawable.ic_drawer_cutter, R.string.drawer_cutter, actions.onCutter)
         add(R.drawable.ic_drawer_equalizer, R.string.action_equalizer, actions.onEqualizer)
         add(R.drawable.ic_drawer_favourite, R.string.action_favourite, actions.onFavourite)
+        add(R.drawable.ic_drawer_language, R.string.settings_language, actions.onLanguage)
         add(R.drawable.ic_drawer_privacy, R.string.drawer_privacy) { AppActions.showPrivacy(activity) }
         add(R.drawable.ic_drawer_rate, R.string.drawer_rate) { AppActions.rate(activity) }
         add(R.drawable.ic_drawer_share, R.string.drawer_share) { AppActions.share(activity) }

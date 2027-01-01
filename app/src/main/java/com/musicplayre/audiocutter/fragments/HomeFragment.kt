@@ -32,6 +32,7 @@ import androidx.recyclerview.widget.RecyclerView
 import android.widget.FrameLayout
 import com.musicplayre.audiocutter.activities.CutterActivity
 import com.musicplayre.audiocutter.activities.EqualizerActivity
+import com.musicplayre.audiocutter.activities.LanguageActivity
 import com.musicplayre.audiocutter.activities.MainActivity
 import com.musicplayre.audiocutter.ads.NativeAdSize
 import com.musicplayre.audiocutter.ads.NativeAdSlot
@@ -484,6 +485,9 @@ class HomeFragment : Fragment(R.layout.fragment_home), PlaybackListener {
                 onCutter = ::showCutter,
                 onEqualizer = { EqualizerActivity.open(requireContext()) },
                 onFavourite = ::showFavourites,
+                onLanguage = {
+                    startActivity(LanguageActivity.fromSettings(requireContext()))
+                },
                 onSettings = { main.openSettings() },
                 onStartPlaying = {
                     val all = content?.songs.orEmpty()

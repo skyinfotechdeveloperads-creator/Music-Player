@@ -239,6 +239,22 @@ class LibraryRepository(context: Context) {
         get() = prefs.getBoolean(KEY_NOTIFICATIONS_ASKED, false)
         set(value) = prefs.edit { putBoolean(KEY_NOTIFICATIONS_ASKED, value) }
 
+    var appLanguage: String
+        get() = prefs.getString(KEY_APP_LANGUAGE, "").orEmpty()
+        set(value) = prefs.edit { putString(KEY_APP_LANGUAGE, value) }
+
+    var languageChosen: Boolean
+        get() = prefs.getBoolean(KEY_LANGUAGE_CHOSEN, false)
+        set(value) = prefs.edit { putBoolean(KEY_LANGUAGE_CHOSEN, value) }
+
+    var permissionStepDone: Boolean
+        get() = prefs.getBoolean(KEY_PERMISSION_STEP, false)
+        set(value) = prefs.edit { putBoolean(KEY_PERMISSION_STEP, value) }
+
+    var themeStepDone: Boolean
+        get() = prefs.getBoolean(KEY_THEME_STEP, false)
+        set(value) = prefs.edit { putBoolean(KEY_THEME_STEP, value) }
+
     var artworkEnabled: Boolean
         get() = prefs.getBoolean(KEY_ARTWORK, true)
         set(value) = prefs.edit { putBoolean(KEY_ARTWORK, value) }
@@ -300,9 +316,10 @@ class LibraryRepository(context: Context) {
 
     private fun favouriteKey(id: Long) = "$FAVOURITE_PREFIX$id"
 
-    private companion object {
+    companion object {
         const val FAVOURITE_PREFIX = "fav_"
         const val PREFS = "music_library"
+        const val KEY_APP_LANGUAGE = "app_language"
         const val KEY_PLAYLISTS = "playlists"
         const val KEY_GRID_SIZE = "grid_size"
         const val KEY_GRID_STYLE = "grid_style"
@@ -334,6 +351,15 @@ class LibraryRepository(context: Context) {
         const val KEY_VIRTUALIZER = "virtualizer"
         const val KEY_CREATIONS = "creations"
         const val KEY_NOTIFICATIONS_ASKED = "notifications_asked"
+        const val KEY_LANGUAGE_CHOSEN = "language_chosen"
+        const val KEY_PERMISSION_STEP = "permission_step"
+        const val KEY_THEME_STEP = "theme_step"
         const val BACKUP_ID = "music_player_backup"
+
+        fun savedLanguage(context: Context): String {
+            val prefs = (context.applicationContext ?: context)
+                .getSharedPreferences(PREFS, Context.MODE_PRIVATE)
+            return prefs.getString(KEY_APP_LANGUAGE, "").orEmpty()
+        }
     }
 }

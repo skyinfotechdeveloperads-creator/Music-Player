@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="68dp"
+    android:layout_marginBottom="10dp"
+    android:background="@drawable/bg_onboard_row"
+    android:clickable="true"
+    android:focusable="true"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:paddingStart="12dp"
+    android:paddingEnd="14dp">
+
+    <TextView
+        android:id="@+id/language_badge"
+        android:layout_width="46dp"
+        android:layout_height="46dp"
+        android:background="@drawable/bg_onboard_badge"
+        android:fontFamily="@font/jost_medium"
+        android:gravity="center"
+        android:includeFontPadding="false"
+        android:textColor="@color/white"
+        android:textSize="12sp"
+        tools:text="GU" />
+
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="12dp"
+        android:layout_weight="1"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/language_native"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/jost_medium"
+            android:includeFontPadding="false"
+            android:textColor="@color/white"
+            android:textSize="16sp"
+            tools:text="ગુજરાતી" />
+
+        <TextView
+            android:id="@+id/language_english"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="3dp"
+            android:fontFamily="@font/jost_regular"
+            android:includeFontPadding="false"
+            android:textColor="@color/song_artist"
+            android:textSize="12sp"
+            tools:text="Gujarati" />
+    </LinearLayout>
+
+    <ImageView
+        android:id="@+id/language_check"
+        android:layout_width="24dp"
+        android:layout_height="24dp"
+        android:background="@drawable/bg_language_check"
+        android:importantForAccessibility="no"
+        android:padding="6dp"
+        android:src="@drawable/ic_check"
+        android:visibility="gone"
+        tools:visibility="visible" />
+</LinearLayout>

@@ -102,7 +102,7 @@ class AlbumFragment : Fragment(R.layout.fragment_album), PlaybackListener {
 
         search = view.findViewById(R.id.albums_search)
         search.doAfterTextChanged { if (albums != null) showAlbums() }
-        nativeAd = NativeAds.show(view.findViewById<FrameLayout>(R.id.albums_ad), NativeAdSize.MEDIUM)
+        nativeAd = NativeAds.bind(nativeAd, view.findViewById(R.id.albums_ad), NativeAdSize.MEDIUM, false)
 
         messageContainer = view.findViewById(R.id.albums_message_container)
         message = view.findViewById(R.id.albums_message)
@@ -273,6 +273,7 @@ class AlbumFragment : Fragment(R.layout.fragment_album), PlaybackListener {
             showMessage(if (all.isEmpty()) R.string.albums_empty else R.string.home_no_results, false)
             return
         }
+        nativeAd = NativeAds.bind(nativeAd, view?.findViewById(R.id.albums_ad), NativeAdSize.MEDIUM, true)
         messageContainer.isVisible = false
         list.isVisible = true
         if (!shuffleButton.isVisible) {
@@ -289,6 +290,7 @@ class AlbumFragment : Fragment(R.layout.fragment_album), PlaybackListener {
     }
 
     private fun showMessage(@StringRes text: Int, showButton: Boolean) {
+        nativeAd = NativeAds.bind(nativeAd, view?.findViewById(R.id.albums_ad), NativeAdSize.MEDIUM, false)
         list.isVisible = false
         shuffleButton.isVisible = false
         if (!messageContainer.isVisible) Animations.fadeIn(messageContainer)

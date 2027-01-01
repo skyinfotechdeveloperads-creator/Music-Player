@@ -1,0 +1,331 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="splash_tagline">感受灵魂的音乐</string>
+
+    <string name="intro_title_1">欢迎来到\n音乐的世界</string>
+    <string name="intro_desc_1">聆听最快乐的旋律\n根据您此刻的心情。</string>
+    <string name="intro_title_2">最佳音频</string>
+    <string name="intro_desc_2">希望您能找到美丽而鼓舞人心的\n文字，滋养您的灵魂。尽情享受！\n音乐改变世界</string>
+    <string name="intro_title_3">所有广播电台</string>
+    <string name="intro_desc_3">通过广播电台，您可以收听\n最佳 FM 广播电台，并免费关注\n您喜爱的节目和播客</string>
+
+    <string name="intro_next">下一步</string>
+    <string name="intro_skip">跳过</string>
+
+    <string name="onboard_continue">继续</string>
+    <string name="language_title">选择语言</string>
+    <string name="language_desc">选择您想在应用中使用的语言。</string>
+    <string name="permission_title">允许访问音乐</string>
+    <string name="permission_desc">音乐播放器需要访问此手机上的歌曲，以便显示和播放您的音乐库。</string>
+    <string name="permission_allow">允许访问</string>
+    <string name="permission_later">暂不</string>
+    <string name="permission_benefit_library">完整的音乐库</string>
+    <string name="permission_benefit_library_desc">查看此手机上的每首歌曲、专辑和艺术家</string>
+    <string name="permission_benefit_play">无限播放</string>
+    <string name="permission_benefit_play_desc">立即开始播放音乐、播放列表和迷你播放器</string>
+    <string name="permission_benefit_privacy">仅保留在此手机上</string>
+    <string name="permission_benefit_privacy_desc">歌曲仅被读取以显示和播放您的音乐</string>
+    <string name="theme_setup_title">选择您的外观</string>
+    <string name="theme_setup_desc">选择一个主题和强调色。您稍后可以在设置中更改。</string>
+    <string name="theme_preview_label">预览</string>
+    <string name="theme_preview_hint">应用将呈现此效果</string>
+    <string name="settings_language">语言</string>
+    <string name="settings_language_desc">更改应用语言</string>
+
+    <string name="home_greeting">你好！</string>
+    <string name="home_title_line_1">感受灵魂的</string>
+    <string name="home_title_line_2">音乐</string>
+    <string name="home_search">搜索</string>
+    <string name="home_menu">菜单</string>
+    <string name="home_settings">设置</string>
+    <string name="home_top_artists">热门艺术家</string>
+    <string name="home_top_album">热门专辑</string>
+    <string name="home_favourites">收藏</string>
+    <string name="home_play">播放</string>
+    <string name="home_recently_added">最近添加</string>
+    <string name="home_all_songs">所有歌曲</string>
+    <string name="home_search_results">搜索结果</string>
+    <string name="home_see_all">查看全部</string>
+    <string name="home_search_clear">清除搜索</string>
+    <string name="home_import">导入歌曲</string>
+    <string name="home_permission_message">允许访问您的音乐以查看此手机上的歌曲。</string>
+    <string name="home_permission_allow">允许访问</string>
+    <string name="home_no_songs">此手机上未找到歌曲。</string>
+    <string name="home_no_results">没有歌曲与您的搜索匹配。</string>
+
+    <string name="songs_more">更多选项</string>
+    <string name="songs_sort">歌曲视图选项</string>
+    <string name="songs_shuffle">随机播放歌曲</string>
+    <string name="sort_title">标题 (A–Z)</string>
+    <string name="sort_artist">艺术家 (A–Z)</string>
+    <string name="sort_recent">最近添加</string>
+    <string name="song_details">详细信息</string>
+    <string name="song_share">分享</string>
+    <string name="song_details_format">艺术家：%1$s\n专辑：%2$s\n时长：%3$s</string>
+    <string name="close">关闭</string>
+
+    <string name="song_add_queue">添加到播放队列</string>
+    <string name="song_add_playlist">添加到播放列表</string>
+    <string name="song_go_album">前往专辑</string>
+    <string name="song_go_artist">前往艺术家</string>
+    <string name="song_add_favourite">添加到收藏</string>
+    <string name="song_remove_favourite">从收藏中移除</string>
+    <string name="dismiss">忽略</string>
+    <string name="song_queued">已添加到播放队列</string>
+    <string name="song_favourited">已添加到收藏</string>
+    <string name="song_unfavourited">已从收藏中移除</string>
+    <string name="song_play_error">无法播放此歌曲</string>
+    <string name="filter_clear">清除筛选</string>
+
+    <string name="playlist_add_title">添加播放列表</string>
+    <string name="playlist_create_new">创建新播放列表</string>
+    <string name="playlist_create_title">创建播放列表</string>
+    <string name="playlist_name_hint">输入播放列表名称</string>
+    <string name="playlist_create">创建</string>
+    <string name="playlist_cancel">取消</string>
+    <string name="playlist_added">已添加到 %1$s</string>
+    <string name="playlist_exists">已存在同名播放列表</string>
+    <string name="playlist_already">已在 %1$s 中</string>
+
+    <string name="menu_grid_size">网格大小</string>
+    <string name="menu_grid_style">网格样式</string>
+    <string name="menu_sort_order">排序顺序</string>
+    <string name="menu_setting">设置</string>
+    <string name="style_normal">普通</string>
+    <string name="style_card">卡片</string>
+    <string name="style_colored_card">彩色卡片</string>
+    <string name="style_circular">圆形</string>
+    <string name="style_gradient">渐变图像</string>
+
+    <string name="setting_waveform">动画波形</string>
+    <string name="setting_repeat">重复队列</string>
+    <string name="setting_reset">重置视图</string>
+
+    <string name="player_play">播放</string>
+    <string name="player_pause">暂停</string>
+    <string name="player_previous">上一首</string>
+    <string name="player_next">下一首</string>
+    <string name="player_favourite">收藏</string>
+
+    <string name="action_favourite">收藏</string>
+    <string name="action_add_playlist">添加播放列表</string>
+    <string name="action_equalizer">均衡器</string>
+    <string name="action_timer">定时器</string>
+    <string name="action_queue">队列</string>
+    <string name="player_shuffle">随机播放</string>
+    <string name="player_repeat">重复</string>
+    <string name="shuffle_on">随机播放开</string>
+    <string name="shuffle_off">随机播放关</string>
+    <string name="repeat_off">重复关闭</string>
+    <string name="repeat_all">全部重复</string>
+    <string name="repeat_one">单曲重复</string>
+    <string name="tab_now_playing">正在播放</string>
+    <string name="tab_lyrics">歌词</string>
+    <string name="volume_down">音量减</string>
+    <string name="volume_up">音量加</string>
+    <string name="setting_circular_player">圆形播放器</string>
+
+    <string name="equalizer_enable">启用均衡器</string>
+    <string name="equalizer_unavailable">此设备不支持均衡器</string>
+    <string name="equalizer_reset">重置</string>
+    <string name="timer_off">关闭</string>
+    <string name="timer_minutes">%1$d 分钟</string>
+    <string name="timer_end_of_song">歌曲结束时</string>
+    <string name="timer_set">音乐将在 %1$d 分钟后停止</string>
+    <string name="timer_set_song">音乐将在此歌曲结束后停止</string>
+    <string name="timer_cleared">睡眠定时器已关闭</string>
+    <string name="timer_remaining">剩余 %1$d 分钟</string>
+    <string name="queue_remove">从队列中移除</string>
+    <string name="queue_empty">队列中没有歌曲</string>
+
+    <string name="lyrics_empty">未找到此歌曲的歌词</string>
+    <string name="lyrics_add">添加歌词</string>
+    <string name="lyrics_edit">编辑歌词</string>
+    <string name="lyrics_hint">粘贴歌词或 LRC 文本</string>
+    <string name="lyrics_save">保存</string>
+    <string name="lyrics_language">语言</string>
+    <string name="lyrics_translate_error">无法翻译歌词</string>
+    <string name="lyrics_loading">正在加载歌词…</string>
+
+    <string name="import_done">已导入 %1$d 首歌曲</string>
+    <string name="import_failed">无法导入所选文件</string>
+    <string name="no_favourites">还没有收藏的歌曲</string>
+    <string name="cutter_title">Mp3 剪辑器</string>
+    <string name="cutter_saving">正在保存…</string>
+    <string name="cutter_saved">已保存到 Music/Music Player/Creations</string>
+    <string name="cutter_failed">无法剪辑此歌曲</string>
+    <string name="cutter_too_short">至少选择 1 秒</string>
+    <string name="menu_now_playing">正在播放</string>
+    <string name="drawer_cutter">Mp3 剪辑器</string>
+    <string name="drawer_remove_ads">移除广告</string>
+    <string name="drawer_no_ads">此应用没有广告</string>
+    <string name="drawer_privacy">隐私政策</string>
+    <string name="drawer_rate">给我们评分</string>
+    <string name="drawer_share">分享应用</string>
+    <string name="drawer_share_text">使用 %1$s 聆听您的音乐：%2$s</string>
+    <string name="drawer_store_unavailable">无法打开应用商店</string>
+    <string name="drawer_nothing_playing">没有正在播放的内容</string>
+    <string name="drawer_tap_to_play">点击播放</string>
+    <string name="privacy_body">音乐播放器仅读取此手机上的音频文件以显示和播放它们。\n\n您的收藏、播放列表和设置存储在此设备上。\n\n当您翻译歌词时，歌词文本会发送到在线翻译服务。\n\n此应用显示广告。在需要同意的国家/地区，启动画面上的隐私表单会在广告使用设备或广告标识符之前进行询问。</string>
+    <string name="settings_title">设置</string>
+
+    <string name="settings_look">外观和感觉</string>
+    <string name="settings_look_desc">更改应用的主题和颜色</string>
+    <string name="settings_now_playing_desc">自定义正在播放屏幕</string>
+    <string name="settings_audio">音频</string>
+    <string name="settings_audio_desc">更改声音设置并调整均衡器控制</string>
+    <string name="settings_personalizer">个性化</string>
+    <string name="settings_personalizer_desc">自定义正在播放和 UI 控件</string>
+    <string name="settings_images">图片</string>
+    <string name="settings_images_desc">更改艺术家图片下载设置</string>
+    <string name="settings_notification">通知</string>
+    <string name="settings_notification_desc">自定义通知样式</string>
+    <string name="settings_backup">备份与恢复</string>
+    <string name="settings_backup_desc">备份和恢复您的设置、播放列表</string>
+    <string name="settings_about">关于</string>
+    <string name="settings_about_desc">社交链接</string>
+    <string name="settings_show_artwork">显示封面</string>
+    <string name="settings_backup_create">创建备份</string>
+    <string name="settings_backup_restore">恢复备份</string>
+    <string name="settings_backup_saved">备份已保存</string>
+    <string name="settings_backup_failed">无法保存备份</string>
+    <string name="settings_restored">备份已恢复</string>
+    <string name="settings_restore_failed">这不是有效的备份文件</string>
+
+    <string name="albums_empty">此设备上未找到专辑</string>
+    <string name="albums_shuffle">随机播放专辑</string>
+    <string name="album_back">返回</string>
+    <string name="album_shuffle">随机播放</string>
+    <string name="album_play_all">播放全部</string>
+    <string name="album_play_next">下一首播放</string>
+    <string name="album_add_queue">添加到播放队列</string>
+    <string name="album_add_playlist">添加到播放列表</string>
+    <string name="album_next_added">专辑将接下来播放</string>
+    <string name="album_songs_count">%1$d 首歌曲</string>
+    <string name="album_song_count">1 首歌曲</string>
+    <string name="album_time">时间 %1$s</string>
+    <string name="album_track_number">%1$d.</string>
+
+    <string name="sort_name">名称 (A–Z)</string>
+    <string name="sort_song_count">歌曲数量</string>
+    <string name="playlist_new">新建播放列表</string>
+    <string name="playlist_settings">设置</string>
+    <string name="playlist_empty">创建您的第一个播放列表</string>
+    <string name="playlist_created">%1$s 已创建</string>
+    <string name="playlist_add_songs">添加歌曲</string>
+    <string name="playlist_rename">重命名</string>
+    <string name="playlist_rename_title">重命名播放列表</string>
+    <string name="playlist_save">保存</string>
+    <string name="playlist_delete">删除播放列表</string>
+    <string name="playlist_delete_confirm">删除 %1$s？</string>
+    <string name="playlist_delete_action">删除</string>
+    <string name="playlist_deleted">播放列表已删除</string>
+    <string name="playlist_no_songs">此播放列表中没有歌曲</string>
+    <string name="playlist_remove_song">从播放列表中移除</string>
+    <string name="playlist_song_removed">已从播放列表中移除</string>
+    <string name="playlist_songs_added">已添加 %1$d 首歌曲</string>
+    <string name="playlist_add_count">添加 (%1$d)</string>
+    <string name="playlist_all_added">所有歌曲已在此播放列表中</string>
+    <string name="playlist_reorder">重新排序歌曲</string>
+
+    <string name="artists_empty">此设备上未找到艺术家</string>
+    <string name="artists_shuffle">随机播放艺术家</string>
+    <string name="artist_next_added">艺术家的歌曲将接下来播放</string>
+
+    <string name="nav_home">首页</string>
+    <string name="nav_songs">歌曲</string>
+    <string name="nav_album">专辑</string>
+    <string name="nav_playlist">播放列表</string>
+    <string name="nav_artist">艺术家</string>
+
+    <string name="ok">确定</string>
+    <string name="cancel">取消</string>
+    <string name="reset">重置</string>
+    <string name="set">设置</string>
+    <string name="done">完成</string>
+    <string name="save">保存</string>
+    <string name="delete">删除</string>
+
+    <string name="eq_classical">古典</string>
+    <string name="eq_dance">舞曲</string>
+    <string name="eq_pop">流行</string>
+    <string name="eq_flat">平坦</string>
+    <string name="eq_rock">摇滚</string>
+    <string name="eq_jazz">爵士</string>
+    <string name="eq_custom">自定义</string>
+    <string name="eq_bass">低音</string>
+    <string name="eq_virtualizer">虚拟化</string>
+
+    <string name="cutter_my_creation">前往我的创作</string>
+    <string name="cutter_creations">我的创作</string>
+    <string name="cutter_select_song">选择歌曲</string>
+    <string name="cutter_select_album">选择专辑</string>
+    <string name="cutter_select_playlist">选择播放列表</string>
+    <string name="cutter_select_artist">选择艺术家</string>
+    <string name="cutter_subtitle">%1$s, %2$s</string>
+    <string name="cutter_start_label">开始</string>
+    <string name="cutter_end_label">结束</string>
+    <string name="cutter_decrease">减少</string>
+    <string name="cutter_increase">增加</string>
+    <string name="cutter_music">音乐</string>
+    <string name="cutter_ringtone">铃声</string>
+    <string name="cutter_save_file">保存文件</string>
+    <string name="cutter_file_name">输入文件名</string>
+    <string name="cutter_saved_ringtone">已保存到 Ringtones/Music Player</string>
+    <string name="cutter_no_creations">您还没有创建任何剪辑</string>
+    <string name="cutter_no_playlists">没有包含歌曲的播放列表</string>
+    <string name="cutter_deleted">剪辑已删除</string>
+    <string name="cutter_delete_failed">无法删除此剪辑</string>
+
+    <string name="section_theme">主题</string>
+    <string name="section_colors">颜色</string>
+    <string name="section_home">首页</string>
+    <string name="section_library">资料库</string>
+    <string name="app_theme">应用主题</string>
+    <string name="theme_light">明亮白色</string>
+    <string name="theme_dark">偏暗</string>
+    <string name="theme_system">跟随系统</string>
+    <string name="accent_color">强调色</string>
+    <string name="accent_color_desc">主题强调色，默认为粉色</string>
+
+    <string name="player_theme">正在播放主题</string>
+    <string name="player_theme_normal">普通</string>
+    <string name="player_theme_circular">圆形</string>
+    <string name="player_theme_full">全屏</string>
+    <string name="player_theme_blur">模糊</string>
+    <string name="player_theme_card">卡片</string>
+    <string name="player_volume">音量</string>
+
+    <string name="auto_play">自动播放</string>
+    <string name="auto_play_desc">连接耳机后立即开始播放</string>
+    <string name="shuffle_mode">随机模式</string>
+    <string name="shuffle_mode_desc">播放新歌曲列表时随机模式将关闭</string>
+
+    <string name="personalize">个性化</string>
+    <string name="artist_grid">艺术家网格</string>
+    <string name="album_grid">专辑网格</string>
+    <string name="artist_grid_title">艺术家网格</string>
+    <string name="album_grid_title">专辑网格</string>
+    <string name="library_categories">资料库分类</string>
+    <string name="library_categories_title">资料库分类</string>
+    <string name="library_categories_desc">配置资料库分类的可见性和顺序。</string>
+    <string name="library_categories_home">首页保持可见，以便您进入设置</string>
+
+    <string name="nav_radio">电台</string>
+    <string name="nav_import">导入</string>
+    <string name="radio_live">直播电台</string>
+    <string name="radio_unfavourite">取消收藏</string>
+    <string name="import_title">导入音乐</string>
+    <string name="import_desc">将手机中的音频文件复制到您的音乐库中。</string>
+    <string name="import_choose">选择音频文件</string>
+    <string name="import_empty">还没有导入的歌曲</string>
+
+    <string name="notification_channel">音乐播放</string>
+    <string name="notification_channel_desc">显示当前歌曲和播放控制</string>
+
+    <string name="no_internet_title">无互联网连接</string>
+    <string name="no_internet_message">请检查您的 Wi-Fi 或移动数据，然后重试。</string>
+    <string name="no_internet_retry">重试</string>
+    <string name="no_internet_settings">打开设置</string>
+    <string name="no_internet_still">仍然没有互联网连接</string>
+</resources>

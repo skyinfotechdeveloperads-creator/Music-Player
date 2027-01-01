@@ -1,0 +1,331 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="splash_tagline">Ruhunu hissetmek için müzik</string>
+
+    <string name="intro_title_1">Müziğin dünyasına\nhoş geldiniz</string>
+    <string name="intro_desc_1">En mutlu sesleri dinleyin\nanın arzularına göre.</string>
+    <string name="intro_title_2">En iyi ses</string>
+    <string name="intro_desc_2">Umarız ruhunuza gıda olacak güzel ve ilham verici\nkelimeler bulursunuz. İyi eğlenceler!\nMüzik ve dünyayı değiştir</string>
+    <string name="intro_title_3">Tüm radyo istasyonları</string>
+    <string name="intro_desc_3">Radio Station ile en iyi FM radyo\nistasyonlarını dinleyebilir ve favori\nprogramlarınızı ve podcast\'lerinizi ücretsiz takip edebilirsiniz</string>
+
+    <string name="intro_next">İleri</string>
+    <string name="intro_skip">Atla</string>
+
+    <string name="onboard_continue">Devam et</string>
+    <string name="language_title">Dil seç</string>
+    <string name="language_desc">Uygulamada kullanmak istediğiniz dili seçin.</string>
+    <string name="permission_title">Müzik erişimine izin ver</string>
+    <string name="permission_desc">Music Player\'ın kitaplığınızı göstermek ve oynatmak için bu telefondaki şarkılara erişmesi gerekir.</string>
+    <string name="permission_allow">Erişime izin ver</string>
+    <string name="permission_later">Şimdi değil</string>
+    <string name="permission_benefit_library">Tam kitaplığınız</string>
+    <string name="permission_benefit_library_desc">Bu telefondaki her şarkıyı, albümü ve sanatçıyı görün</string>
+    <string name="permission_benefit_play">Sınırsız oynat</string>
+    <string name="permission_benefit_play_desc">Müzik, çalma listeleri ve mini oynatıcıyı hemen başlatın</string>
+    <string name="permission_benefit_privacy">Bu telefonda kalır</string>
+    <string name="permission_benefit_privacy_desc">Şarkılar yalnızca müziğinizi göstermek ve oynatmak için okunur</string>
+    <string name="theme_setup_title">Görünümünüzü seçin</string>
+    <string name="theme_setup_desc">Bir tema ve vurgu rengi seçin. Bunu daha sonra Ayarlar\'dan değiştirebilirsiniz.</string>
+    <string name="theme_preview_label">ÖNİZLEME</string>
+    <string name="theme_preview_hint">Uygulama böyle görünecek</string>
+    <string name="settings_language">Dil</string>
+    <string name="settings_language_desc">Uygulama dilini değiştir</string>
+
+    <string name="home_greeting">Merhaba!</string>
+    <string name="home_title_line_1">Ruhunu</string>
+    <string name="home_title_line_2">hissetmek için müzik</string>
+    <string name="home_search">Ara</string>
+    <string name="home_menu">Menü</string>
+    <string name="home_settings">Ayarlar</string>
+    <string name="home_top_artists">En iyi sanatçılar</string>
+    <string name="home_top_album">En iyi albüm</string>
+    <string name="home_favourites">Favoriler</string>
+    <string name="home_play">Çal</string>
+    <string name="home_recently_added">Son eklenenler</string>
+    <string name="home_all_songs">Tüm şarkılar</string>
+    <string name="home_search_results">Arama sonuçları</string>
+    <string name="home_see_all">Tümünü gör</string>
+    <string name="home_search_clear">Aramayı temizle</string>
+    <string name="home_import">Şarkıları içe aktar</string>
+    <string name="home_permission_message">Bu telefondaki şarkıları görmek için müziğinize erişime izin verin.</string>
+    <string name="home_permission_allow">Erişime izin ver</string>
+    <string name="home_no_songs">Bu telefonda şarkı bulunamadı.</string>
+    <string name="home_no_results">Aramanızla eşleşen şarkı yok.</string>
+
+    <string name="songs_more">Daha fazla seçenek</string>
+    <string name="songs_sort">Şarkı görünüm seçenekleri</string>
+    <string name="songs_shuffle">Şarkıları karıştır</string>
+    <string name="sort_title">Başlık (A–Z)</string>
+    <string name="sort_artist">Sanatçı (A–Z)</string>
+    <string name="sort_recent">Son eklenenler</string>
+    <string name="song_details">Ayrıntılar</string>
+    <string name="song_share">Paylaş</string>
+    <string name="song_details_format">Sanatçı: %1$s\nAlbüm: %2$s\nSüre: %3$s</string>
+    <string name="close">Kapat</string>
+
+    <string name="song_add_queue">Çalma kuyruğuna ekle</string>
+    <string name="song_add_playlist">Çalma listesine ekle</string>
+    <string name="song_go_album">Albüme git</string>
+    <string name="song_go_artist">Sanatçıya git</string>
+    <string name="song_add_favourite">Favorilere ekle</string>
+    <string name="song_remove_favourite">Favorilerden kaldır</string>
+    <string name="dismiss">Kapat</string>
+    <string name="song_queued">Çalma kuyruğuna eklendi</string>
+    <string name="song_favourited">Favorilere eklendi</string>
+    <string name="song_unfavourited">Favorilerden kaldırıldı</string>
+    <string name="song_play_error">Bu şarkı çalınamıyor</string>
+    <string name="filter_clear">Filtreyi temizle</string>
+
+    <string name="playlist_add_title">Çalma listesi ekle</string>
+    <string name="playlist_create_new">Yeni çalma listesi oluştur</string>
+    <string name="playlist_create_title">Çalma listesi oluştur</string>
+    <string name="playlist_name_hint">Çalma listesi adını girin</string>
+    <string name="playlist_create">Oluştur</string>
+    <string name="playlist_cancel">İptal</string>
+    <string name="playlist_added">%1$s listesine eklendi</string>
+    <string name="playlist_exists">Bu adda bir çalma listesi zaten var</string>
+    <string name="playlist_already">Zaten %1$s içinde</string>
+
+    <string name="menu_grid_size">Izgara boyutu</string>
+    <string name="menu_grid_style">Izgara stili</string>
+    <string name="menu_sort_order">Sıralama düzeni</string>
+    <string name="menu_setting">Ayar</string>
+    <string name="style_normal">Normal</string>
+    <string name="style_card">Kart</string>
+    <string name="style_colored_card">Renkli kart</string>
+    <string name="style_circular">Dairesel</string>
+    <string name="style_gradient">Gradyan görüntü</string>
+
+    <string name="setting_waveform">Animasyonlu dalga formu</string>
+    <string name="setting_repeat">Kuyruğu tekrarla</string>
+    <string name="setting_reset">Görünümü sıfırla</string>
+
+    <string name="player_play">Çal</string>
+    <string name="player_pause">Duraklat</string>
+    <string name="player_previous">Önceki şarkı</string>
+    <string name="player_next">Sonraki şarkı</string>
+    <string name="player_favourite">Favori</string>
+
+    <string name="action_favourite">Favori</string>
+    <string name="action_add_playlist">Çalma listesi ekle</string>
+    <string name="action_equalizer">Ekolayzer</string>
+    <string name="action_timer">Zamanlayıcı</string>
+    <string name="action_queue">Kuyruk</string>
+    <string name="player_shuffle">Karıştır</string>
+    <string name="player_repeat">Tekrarla</string>
+    <string name="shuffle_on">Karıştırma açık</string>
+    <string name="shuffle_off">Karıştırma kapalı</string>
+    <string name="repeat_off">Tekrar kapalı</string>
+    <string name="repeat_all">Tümünü tekrarla</string>
+    <string name="repeat_one">Birini tekrarla</string>
+    <string name="tab_now_playing">Şimdi çalıyor</string>
+    <string name="tab_lyrics">Şarkı sözleri</string>
+    <string name="volume_down">Sesi azalt</string>
+    <string name="volume_up">Sesi artır</string>
+    <string name="setting_circular_player">Dairesel oynatıcı</string>
+
+    <string name="equalizer_enable">Ekolayzeri etkinleştir</string>
+    <string name="equalizer_unavailable">Ekolayzer bu cihazda desteklenmiyor</string>
+    <string name="equalizer_reset">Sıfırla</string>
+    <string name="timer_off">Kapalı</string>
+    <string name="timer_minutes">%1$d dakika</string>
+    <string name="timer_end_of_song">Şarkının sonu</string>
+    <string name="timer_set">Müzik %1$d dakika içinde duracak</string>
+    <string name="timer_set_song">Müzik bu şarkıdan sonra duracak</string>
+    <string name="timer_cleared">Uyku zamanlayıcısı kapatıldı</string>
+    <string name="timer_remaining">%1$ddk kaldı</string>
+    <string name="queue_remove">Kuyruktan kaldır</string>
+    <string name="queue_empty">Kuyrukta şarkı yok</string>
+
+    <string name="lyrics_empty">Bu şarkı için şarkı sözü bulunamadı</string>
+    <string name="lyrics_add">Şarkı sözü ekle</string>
+    <string name="lyrics_edit">Şarkı sözlerini düzenle</string>
+    <string name="lyrics_hint">Şarkı sözlerini veya LRC metnini yapıştırın</string>
+    <string name="lyrics_save">Kaydet</string>
+    <string name="lyrics_language">Dil</string>
+    <string name="lyrics_translate_error">Şarkı sözleri çevrilemedi</string>
+    <string name="lyrics_loading">Şarkı sözleri yükleniyor…</string>
+
+    <string name="import_done">%1$d şarkı içe aktarıldı</string>
+    <string name="import_failed">Seçilen dosyalar içe aktarılamadı</string>
+    <string name="no_favourites">Henüz favori şarkı yok</string>
+    <string name="cutter_title">Mp3 kesici</string>
+    <string name="cutter_saving">Kaydediliyor…</string>
+    <string name="cutter_saved">Music/Music Player/Creations konumuna kaydedildi</string>
+    <string name="cutter_failed">Bu şarkı kesilemedi</string>
+    <string name="cutter_too_short">En az 1 saniye seçin</string>
+    <string name="menu_now_playing">Şimdi çalıyor</string>
+    <string name="drawer_cutter">Mp3 Kesici</string>
+    <string name="drawer_remove_ads">Reklamları kaldır</string>
+    <string name="drawer_no_ads">Bu uygulamada reklam yok</string>
+    <string name="drawer_privacy">Gizlilik politikası</string>
+    <string name="drawer_rate">Bizi değerlendirin</string>
+    <string name="drawer_share">Uygulamayı paylaş</string>
+    <string name="drawer_share_text">%1$s ile müziğinizi dinleyin: %2$s</string>
+    <string name="drawer_store_unavailable">Mağaza açılamıyor</string>
+    <string name="drawer_nothing_playing">Çalan bir şey yok</string>
+    <string name="drawer_tap_to_play">Çalmak için dokunun</string>
+    <string name="privacy_body">Music Player bu telefondaki ses dosyalarını yalnızca göstermek ve oynatmak için okur.\n\nFavorileriniz, çalma listeleriniz ve ayarlarınız bu cihazda saklanır.\n\nŞarkı sözlerini çevirdiğinizde, şarkı sözü metni çevrimiçi bir çeviri hizmetine gönderilir.\n\nBu uygulama reklam gösterir. Onayın gerekli olduğu ülkelerde, reklamlar cihaz veya reklam tanımlayıcılarını kullanmadan önce açılış ekranında bir gizlilik formu sorar.</string>
+    <string name="settings_title">Ayarlar</string>
+
+    <string name="settings_look">Görünüm ve his</string>
+    <string name="settings_look_desc">Uygulamanın temasını ve renklerini değiştir</string>
+    <string name="settings_now_playing_desc">Şimdi çalan ekranını özelleştir</string>
+    <string name="settings_audio">Ses</string>
+    <string name="settings_audio_desc">Ses ayarlarını değiştir ve ekolayzer kontrollerini ayarla</string>
+    <string name="settings_personalizer">Kişiselleştirici</string>
+    <string name="settings_personalizer_desc">Şimdi çalan ve UI kontrollerini özelleştirin</string>
+    <string name="settings_images">Görüntüler</string>
+    <string name="settings_images_desc">Sanatçı görüntüsü indirme ayarlarını değiştir</string>
+    <string name="settings_notification">Bildirim</string>
+    <string name="settings_notification_desc">Bildirim stilini özelleştir</string>
+    <string name="settings_backup">Yedekleme &amp; Geri Yükleme</string>
+    <string name="settings_backup_desc">Ayarlarınızı, çalma listelerinizi yedekleyin ve geri yükleyin</string>
+    <string name="settings_about">Hakkında</string>
+    <string name="settings_about_desc">Sosyal bağlantılar</string>
+    <string name="settings_show_artwork">Albüm kapağını göster</string>
+    <string name="settings_backup_create">Yedek oluştur</string>
+    <string name="settings_backup_restore">Yedeği geri yükle</string>
+    <string name="settings_backup_saved">Yedek kaydedildi</string>
+    <string name="settings_backup_failed">Yedek kaydedilemedi</string>
+    <string name="settings_restored">Yedek geri yüklendi</string>
+    <string name="settings_restore_failed">Bu geçerli bir yedek dosyası değil</string>
+
+    <string name="albums_empty">Bu cihazda albüm bulunamadı</string>
+    <string name="albums_shuffle">Albümleri karıştır</string>
+    <string name="album_back">Geri</string>
+    <string name="album_shuffle">Karıştır</string>
+    <string name="album_play_all">Tümünü çal</string>
+    <string name="album_play_next">Sonra çal</string>
+    <string name="album_add_queue">Çalma kuyruğuna ekle</string>
+    <string name="album_add_playlist">Çalma listesine ekle</string>
+    <string name="album_next_added">Albüm sonra çalınacak</string>
+    <string name="album_songs_count">%1$d şarkı</string>
+    <string name="album_song_count">1 şarkı</string>
+    <string name="album_time">Süre %1$s</string>
+    <string name="album_track_number">%1$d.</string>
+
+    <string name="sort_name">Ad (A–Z)</string>
+    <string name="sort_song_count">Şarkı sayısı</string>
+    <string name="playlist_new">Yeni çalma listesi</string>
+    <string name="playlist_settings">Ayarlar</string>
+    <string name="playlist_empty">İlk çalma listenizi oluşturun</string>
+    <string name="playlist_created">%1$s oluşturuldu</string>
+    <string name="playlist_add_songs">Şarkı ekle</string>
+    <string name="playlist_rename">Yeniden adlandır</string>
+    <string name="playlist_rename_title">Çalma listesini yeniden adlandır</string>
+    <string name="playlist_save">Kaydet</string>
+    <string name="playlist_delete">Çalma listesini sil</string>
+    <string name="playlist_delete_confirm">%1$s silinsin mi?</string>
+    <string name="playlist_delete_action">Sil</string>
+    <string name="playlist_deleted">Çalma listesi silindi</string>
+    <string name="playlist_no_songs">Bu çalma listesinde şarkı yok</string>
+    <string name="playlist_remove_song">Çalma listesinden kaldır</string>
+    <string name="playlist_song_removed">Çalma listesinden kaldırıldı</string>
+    <string name="playlist_songs_added">%1$d şarkı eklendi</string>
+    <string name="playlist_add_count">Ekle (%1$d)</string>
+    <string name="playlist_all_added">Tüm şarkılar zaten bu çalma listesinde</string>
+    <string name="playlist_reorder">Şarkıyı yeniden sırala</string>
+
+    <string name="artists_empty">Bu cihazda sanatçı bulunamadı</string>
+    <string name="artists_shuffle">Sanatçıları karıştır</string>
+    <string name="artist_next_added">Sanatçının şarkıları sonra çalınacak</string>
+
+    <string name="nav_home">Ana sayfa</string>
+    <string name="nav_songs">Şarkılar</string>
+    <string name="nav_album">Albümler</string>
+    <string name="nav_playlist">Çalma listesi</string>
+    <string name="nav_artist">Sanatçılar</string>
+
+    <string name="ok">Tamam</string>
+    <string name="cancel">İptal</string>
+    <string name="reset">Sıfırla</string>
+    <string name="set">Ayarla</string>
+    <string name="done">Bitti</string>
+    <string name="save">Kaydet</string>
+    <string name="delete">Sil</string>
+
+    <string name="eq_classical">Klasik</string>
+    <string name="eq_dance">Dans</string>
+    <string name="eq_pop">Pop</string>
+    <string name="eq_flat">Düz</string>
+    <string name="eq_rock">Rock</string>
+    <string name="eq_jazz">Caz</string>
+    <string name="eq_custom">Özel</string>
+    <string name="eq_bass">Bas</string>
+    <string name="eq_virtualizer">Sanal\u015ft\u0131r\u0131c\u0131</string>
+
+    <string name="cutter_my_creation">Oluşturduklarım\'a git</string>
+    <string name="cutter_creations">Oluşturduklarım</string>
+    <string name="cutter_select_song">Şarkı seç</string>
+    <string name="cutter_select_album">Albüm seç</string>
+    <string name="cutter_select_playlist">Çalma listesi seç</string>
+    <string name="cutter_select_artist">Sanatçı seç</string>
+    <string name="cutter_subtitle">%1$s, %2$s</string>
+    <string name="cutter_start_label">Başlangıç</string>
+    <string name="cutter_end_label">Bitiş</string>
+    <string name="cutter_decrease">Azalt</string>
+    <string name="cutter_increase">Artır</string>
+    <string name="cutter_music">Müzik</string>
+    <string name="cutter_ringtone">Zil sesi</string>
+    <string name="cutter_save_file">Dosyayı kaydet</string>
+    <string name="cutter_file_name">Dosya adını girin</string>
+    <string name="cutter_saved_ringtone">Ringtones/Music Player konumuna kaydedildi</string>
+    <string name="cutter_no_creations">Henüz klip oluşturmadınız</string>
+    <string name="cutter_no_playlists">Şarkı içeren çalma listesi yok</string>
+    <string name="cutter_deleted">Klip silindi</string>
+    <string name="cutter_delete_failed">Bu klip silinemedi</string>
+
+    <string name="section_theme">TEMA</string>
+    <string name="section_colors">RENKLER</string>
+    <string name="section_home">ANA SAYFA</string>
+    <string name="section_library">KÜTÜPHANE</string>
+    <string name="app_theme">Uygulama teması</string>
+    <string name="theme_light">Parlak beyaz</string>
+    <string name="theme_dark">Oldukça koyu</string>
+    <string name="theme_system">Sistemi takip et</string>
+    <string name="accent_color">Vurgu rengi</string>
+    <string name="accent_color_desc">Tema vurgu rengi, varsayılan pembe</string>
+
+    <string name="player_theme">Çalma teması</string>
+    <string name="player_theme_normal">Normal</string>
+    <string name="player_theme_circular">Dairesel</string>
+    <string name="player_theme_full">Tam</string>
+    <string name="player_theme_blur">Bulanık</string>
+    <string name="player_theme_card">Kart</string>
+    <string name="player_volume">Ses düzeyi</string>
+
+    <string name="auto_play">Otomatik çal</string>
+    <string name="auto_play_desc">Kulaklık bağlandıktan hemen sonra çalmaya başla</string>
+    <string name="shuffle_mode">Karıştırma modu</string>
+    <string name="shuffle_mode_desc">Yeni bir şarkı listesi çalındığında karıştırma modu kapanır</string>
+
+    <string name="personalize">Kişiselleştir</string>
+    <string name="artist_grid">Sanatçı ızgarası</string>
+    <string name="album_grid">Albüm ızgarası</string>
+    <string name="artist_grid_title">Sanatçı Izgarası</string>
+    <string name="album_grid_title">Albüm Izgarası</string>
+    <string name="library_categories">Kütüphane kategorileri</string>
+    <string name="library_categories_title">Kütüphane kategorileri</string>
+    <string name="library_categories_desc">Kütüphane kategorilerinin görünürlüğünü ve sırasını yapılandırın.</string>
+    <string name="library_categories_home">Ayarlar\'a ulaşabilmeniz için Ana sayfa görünür kalır</string>
+
+    <string name="nav_radio">Radyo</string>
+    <string name="nav_import">İçe aktar</string>
+    <string name="radio_live">Canlı radyo</string>
+    <string name="radio_unfavourite">Favoriden kaldır</string>
+    <string name="import_title">Müzik içe aktar</string>
+    <string name="import_desc">Telefonunuzdaki ses dosyalarını müzik kitaplığınıza kopyalayın.</string>
+    <string name="import_choose">Ses dosyalarını seç</string>
+    <string name="import_empty">Henüz içe aktarılmış şarkı yok</string>
+
+    <string name="notification_channel">Müzik çalma</string>
+    <string name="notification_channel_desc">Geçerli şarkıyı ve çalma kontrollerini gösterir</string>
+
+    <string name="no_internet_title">İnternet bağlantısı yok</string>
+    <string name="no_internet_message">Lütfen Wi-Fi veya mobil verinizi kontrol edip tekrar deneyin.</string>
+    <string name="no_internet_retry">Tekrar dene</string>
+    <string name="no_internet_settings">Ayarları aç</string>
+    <string name="no_internet_still">Hâlâ internet bağlantısı yok</string>
+</resources>

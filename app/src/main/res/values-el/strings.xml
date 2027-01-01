@@ -1,0 +1,331 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="splash_tagline">Μουσική για να νιώσεις την ψυχή σου</string>
+
+    <string name="intro_title_1">Καλώς ήρθες στον κόσμο\nτης μουσικής</string>
+    <string name="intro_desc_1">Άκου τους πιο ευτυχισμένους ήχους\nσύμφωνα με τις επιθυμίες σου της στιγμής.</string>
+    <string name="intro_title_2">Ο καλύτερος ήχος</string>
+    <string name="intro_desc_2">Ελπίζουμε να βρεις όμορφα και εμπνευσμένα\nλόγια που θα θρέψουν την ψυχή σου. Απόλαυσε!\nΜουσική και άλλαξε τον κόσμο</string>
+    <string name="intro_title_3">Όλοι οι ραδιοφωνικοί σταθμοί</string>
+    <string name="intro_desc_3">Με το Radio Station μπορείς να ακούσεις τους\nκαλύτερους σταθμούς FM και να ακολουθήσεις τις\nαγαπημένες σου εκπομπές και podcast δωρεάν</string>
+
+    <string name="intro_next">Επόμενο</string>
+    <string name="intro_skip">Παράλειψη</string>
+
+    <string name="onboard_continue">Συνέχεια</string>
+    <string name="language_title">Επιλογή γλώσσας</string>
+    <string name="language_desc">Επιλέξτε τη γλώσσα που θέλετε να χρησιμοποιείτε στην εφαρμογή.</string>
+    <string name="permission_title">Να επιτραπεί η πρόσβαση στη μουσική</string>
+    <string name="permission_desc">Το Music Player χρειάζεται πρόσβαση στα τραγούδια σε αυτό το τηλέφωνο για να εμφανίζει και να αναπαράγει τη βιβλιοθήκη σας.</string>
+    <string name="permission_allow">Να επιτραπεί η πρόσβαση</string>
+    <string name="permission_later">Όχι τώρα</string>
+    <string name="permission_benefit_library">Ολόκληρη η βιβλιοθήκη σας</string>
+    <string name="permission_benefit_library_desc">Δείτε κάθε τραγούδι, άλμπουμ και καλλιτέχνη σε αυτό το τηλέφωνο</string>
+    <string name="permission_benefit_play">Αναπαραγωγή χωρίς όρια</string>
+    <string name="permission_benefit_play_desc">Ξεκινήστε μουσική, λίστες αναπαραγωγής και το mini player αμέσως</string>
+    <string name="permission_benefit_privacy">Παραμένει σε αυτό το τηλέφωνο</string>
+    <string name="permission_benefit_privacy_desc">Τα τραγούδια διαβάζονται μόνο για την εμφάνιση και την αναπαραγωγή της μουσικής σας</string>
+    <string name="theme_setup_title">Επιλέξτε την εμφάνισή σας</string>
+    <string name="theme_setup_desc">Επιλέξτε ένα θέμα και χρώμα τονισμού. Μπορείτε να το αλλάξετε αργότερα στις Ρυθμίσεις.</string>
+    <string name="theme_preview_label">ΠΡΟΕΠΙΣΚΟΠΗΣΗ</string>
+    <string name="theme_preview_hint">Έτσι θα φαίνεται η εφαρμογή</string>
+    <string name="settings_language">Γλώσσα</string>
+    <string name="settings_language_desc">Αλλαγή γλώσσας εφαρμογής</string>
+
+    <string name="home_greeting">Γεια σου!</string>
+    <string name="home_title_line_1">Μουσική για</string>
+    <string name="home_title_line_2">να νιώσεις την ψυχή</string>
+    <string name="home_search">Αναζήτηση</string>
+    <string name="home_menu">Μενού</string>
+    <string name="home_settings">Ρυθμίσεις</string>
+    <string name="home_top_artists">Κορυφαίοι καλλιτέχνες</string>
+    <string name="home_top_album">Κορυφαίο άλμπουμ</string>
+    <string name="home_favourites">Αγαπημένα</string>
+    <string name="home_play">Αναπαραγωγή</string>
+    <string name="home_recently_added">Πρόσφατα προστέθηκαν</string>
+    <string name="home_all_songs">Όλα τα τραγούδια</string>
+    <string name="home_search_results">Αποτελέσματα αναζήτησης</string>
+    <string name="home_see_all">Δείτε όλα</string>
+    <string name="home_search_clear">Καθαρισμός αναζήτησης</string>
+    <string name="home_import">Εισαγωγή τραγουδιών</string>
+    <string name="home_permission_message">Επιτρέψτε την πρόσβαση στη μουσική σας για να δείτε τα τραγούδια σε αυτό το τηλέφωνο.</string>
+    <string name="home_permission_allow">Να επιτραπεί η πρόσβαση</string>
+    <string name="home_no_songs">Δεν βρέθηκαν τραγούδια σε αυτό το τηλέφωνο.</string>
+    <string name="home_no_results">Κανένα τραγούδι δεν ταιριάζει με την αναζήτησή σας.</string>
+
+    <string name="songs_more">Περισσότερες επιλογές</string>
+    <string name="songs_sort">Επιλογές προβολής τραγουδιών</string>
+    <string name="songs_shuffle">Τυχαία αναπαραγωγή τραγουδιών</string>
+    <string name="sort_title">Τίτλος (A–Z)</string>
+    <string name="sort_artist">Καλλιτέχνης (A–Z)</string>
+    <string name="sort_recent">Πρόσφατα προστέθηκαν</string>
+    <string name="song_details">Λεπτομέρειες</string>
+    <string name="song_share">Κοινοποίηση</string>
+    <string name="song_details_format">Καλλιτέχνης: %1$s\nΆλμπουμ: %2$s\nΔιάρκεια: %3$s</string>
+    <string name="close">Κλείσιμο</string>
+
+    <string name="song_add_queue">Προσθήκη στην ουρά αναπαραγωγής</string>
+    <string name="song_add_playlist">Προσθήκη στη λίστα αναπαραγωγής</string>
+    <string name="song_go_album">Μετάβαση στο άλμπουμ</string>
+    <string name="song_go_artist">Μετάβαση στον καλλιτέχνη</string>
+    <string name="song_add_favourite">Προσθήκη στα αγαπημένα</string>
+    <string name="song_remove_favourite">Αφαίρεση από τα αγαπημένα</string>
+    <string name="dismiss">Απόρριψη</string>
+    <string name="song_queued">Προστέθηκε στην ουρά αναπαραγωγής</string>
+    <string name="song_favourited">Προστέθηκε στα αγαπημένα</string>
+    <string name="song_unfavourited">Αφαιρέθηκε από τα αγαπημένα</string>
+    <string name="song_play_error">Δεν είναι δυνατή η αναπαραγωγή αυτού του τραγουδιού</string>
+    <string name="filter_clear">Καθαρισμός φίλτρου</string>
+
+    <string name="playlist_add_title">Προσθήκη λίστας αναπαραγωγής</string>
+    <string name="playlist_create_new">Δημιουργία νέας λίστας αναπαραγωγής</string>
+    <string name="playlist_create_title">Δημιουργία λίστας αναπαραγωγής</string>
+    <string name="playlist_name_hint">Εισάγετε όνομα λίστας αναπαραγωγής</string>
+    <string name="playlist_create">Δημιουργία</string>
+    <string name="playlist_cancel">Ακύρωση</string>
+    <string name="playlist_added">Προστέθηκε στο %1$s</string>
+    <string name="playlist_exists">Υπάρχει ήδη λίστα αναπαραγωγής με αυτό το όνομα</string>
+    <string name="playlist_already">Ήδη στο %1$s</string>
+
+    <string name="menu_grid_size">Μέγεθος πλέγματος</string>
+    <string name="menu_grid_style">Στυλ πλέγματος</string>
+    <string name="menu_sort_order">Σειρά ταξινόμησης</string>
+    <string name="menu_setting">Ρύθμιση</string>
+    <string name="style_normal">Κανονικό</string>
+    <string name="style_card">Κάρτα</string>
+    <string name="style_colored_card">Χρωματιστή κάρτα</string>
+    <string name="style_circular">Κυκλικό</string>
+    <string name="style_gradient">Εικόνα με διαβάθμιση</string>
+
+    <string name="setting_waveform">Κινούμενη κυματομορφή</string>
+    <string name="setting_repeat">Επανάληψη ουράς</string>
+    <string name="setting_reset">Επαναφορά προβολής</string>
+
+    <string name="player_play">Αναπαραγωγή</string>
+    <string name="player_pause">Παύση</string>
+    <string name="player_previous">Προηγούμενο τραγούδι</string>
+    <string name="player_next">Επόμενο τραγούδι</string>
+    <string name="player_favourite">Αγαπημένο</string>
+
+    <string name="action_favourite">Αγαπημένο</string>
+    <string name="action_add_playlist">Προσθήκη λίστας</string>
+    <string name="action_equalizer">Ισοσταθμιστής</string>
+    <string name="action_timer">Χρονόμετρο</string>
+    <string name="action_queue">Ουρά</string>
+    <string name="player_shuffle">Τυχαία σειρά</string>
+    <string name="player_repeat">Επανάληψη</string>
+    <string name="shuffle_on">Τυχαία σειρά ενεργή</string>
+    <string name="shuffle_off">Τυχαία σειρά ανενεργή</string>
+    <string name="repeat_off">Επανάληψη ανενεργή</string>
+    <string name="repeat_all">Επανάληψη όλων</string>
+    <string name="repeat_one">Επανάληψη ενός</string>
+    <string name="tab_now_playing">Τώρα παίζει</string>
+    <string name="tab_lyrics">Στίχοι</string>
+    <string name="volume_down">Μείωση έντασης</string>
+    <string name="volume_up">Αύξηση έντασης</string>
+    <string name="setting_circular_player">Κυκλικός player</string>
+
+    <string name="equalizer_enable">Ενεργοποίηση ισοσταθμιστή</string>
+    <string name="equalizer_unavailable">Ο ισοσταθμιστής δεν υποστηρίζεται σε αυτή τη συσκευή</string>
+    <string name="equalizer_reset">Επαναφορά</string>
+    <string name="timer_off">Ανενεργό</string>
+    <string name="timer_minutes">%1$d λεπτά</string>
+    <string name="timer_end_of_song">Τέλος τραγουδιού</string>
+    <string name="timer_set">Η μουσική θα σταματήσει σε %1$d λεπτά</string>
+    <string name="timer_set_song">Η μουσική θα σταματήσει μετά από αυτό το τραγούδι</string>
+    <string name="timer_cleared">Το χρονόμετρο ύπνου απενεργοποιήθηκε</string>
+    <string name="timer_remaining">%1$dλ απομένουν</string>
+    <string name="queue_remove">Αφαίρεση από την ουρά</string>
+    <string name="queue_empty">Δεν υπάρχουν τραγούδια στην ουρά</string>
+
+    <string name="lyrics_empty">Δεν βρέθηκαν στίχοι για αυτό το τραγούδι</string>
+    <string name="lyrics_add">Προσθήκη στίχων</string>
+    <string name="lyrics_edit">Επεξεργασία στίχων</string>
+    <string name="lyrics_hint">Επικολλήστε στίχους ή κείμενο LRC</string>
+    <string name="lyrics_save">Αποθήκευση</string>
+    <string name="lyrics_language">Γλώσσα</string>
+    <string name="lyrics_translate_error">Δεν ήταν δυνατή η μετάφραση των στίχων</string>
+    <string name="lyrics_loading">Φόρτωση στίχων…</string>
+
+    <string name="import_done">Εισήχθησαν %1$d τραγούδια</string>
+    <string name="import_failed">Δεν ήταν δυνατή η εισαγωγή των επιλεγμένων αρχείων</string>
+    <string name="no_favourites">Δεν υπάρχουν αγαπημένα τραγούδια ακόμα</string>
+    <string name="cutter_title">Κόφτης Mp3</string>
+    <string name="cutter_saving">Αποθήκευση…</string>
+    <string name="cutter_saved">Αποθηκεύτηκε στο Music/Music Player/Creations</string>
+    <string name="cutter_failed">Δεν ήταν δυνατή η κοπή αυτού του τραγουδιού</string>
+    <string name="cutter_too_short">Επιλέξτε τουλάχιστον 1 δευτερόλεπτο</string>
+    <string name="menu_now_playing">Τώρα παίζει</string>
+    <string name="drawer_cutter">Κόφτης Mp3</string>
+    <string name="drawer_remove_ads">Αφαίρεση διαφημίσεων</string>
+    <string name="drawer_no_ads">Αυτή η εφαρμογή δεν έχει διαφημίσεις</string>
+    <string name="drawer_privacy">Πολιτική απορρήτου</string>
+    <string name="drawer_rate">Αξιολογήστε μας</string>
+    <string name="drawer_share">Κοινοποίηση εφαρμογής</string>
+    <string name="drawer_share_text">Ακούστε τη μουσική σας με το %1$s: %2$s</string>
+    <string name="drawer_store_unavailable">Δεν είναι δυνατό το άνοιγμα του καταστήματος</string>
+    <string name="drawer_nothing_playing">Τίποτα δεν παίζει</string>
+    <string name="drawer_tap_to_play">Πατήστε για αναπαραγωγή</string>
+    <string name="privacy_body">Το Music Player διαβάζει τα αρχεία ήχου σε αυτό το τηλέφωνο μόνο για να τα εμφανίζει και να τα αναπαράγει.\n\nΤα αγαπημένα σας, οι λίστες αναπαραγωγής και οι ρυθμίσεις αποθηκεύονται σε αυτή τη συσκευή.\n\nΌταν μεταφράζετε στίχους, το κείμενο των στίχων αποστέλλεται σε διαδικτυακή υπηρεσία μετάφρασης.\n\nΑυτή η εφαρμογή εμφανίζει διαφημίσεις. Σε χώρες όπου απαιτείται συγκατάθεση, μια φόρμα απορρήτου εμφανίζεται στην οθόνη εκκίνησης πριν οι διαφημίσεις χρησιμοποιήσουν αναγνωριστικά συσκευής ή διαφημίσεων.</string>
+    <string name="settings_title">Ρυθμίσεις</string>
+
+    <string name="settings_look">Εμφάνιση και αίσθηση</string>
+    <string name="settings_look_desc">Αλλαγή θέματος και χρωμάτων της εφαρμογής</string>
+    <string name="settings_now_playing_desc">Προσαρμογή της οθόνης αναπαραγωγής</string>
+    <string name="settings_audio">Ήχος</string>
+    <string name="settings_audio_desc">Αλλαγή ρυθμίσεων ήχου και προσαρμογή ισοσταθμιστή</string>
+    <string name="settings_personalizer">Εξατομίκευση</string>
+    <string name="settings_personalizer_desc">Προσαρμόστε την αναπαραγωγή και τα στοιχεία ελέγχου UI</string>
+    <string name="settings_images">Εικόνες</string>
+    <string name="settings_images_desc">Αλλαγή ρυθμίσεων λήψης εικόνων καλλιτεχνών</string>
+    <string name="settings_notification">Ειδοποίηση</string>
+    <string name="settings_notification_desc">Προσαρμογή στυλ ειδοποιήσεων</string>
+    <string name="settings_backup">Αντίγραφο ασφαλείας &amp; Επαναφορά</string>
+    <string name="settings_backup_desc">Δημιουργία αντιγράφου ασφαλείας και επαναφορά ρυθμίσεων, λιστών αναπαραγωγής</string>
+    <string name="settings_about">Σχετικά</string>
+    <string name="settings_about_desc">Σύνδεσμοι κοινωνικών δικτύων</string>
+    <string name="settings_show_artwork">Εμφάνιση εξωφύλλου</string>
+    <string name="settings_backup_create">Δημιουργία αντιγράφου ασφαλείας</string>
+    <string name="settings_backup_restore">Επαναφορά αντιγράφου ασφαλείας</string>
+    <string name="settings_backup_saved">Το αντίγραφο ασφαλείας αποθηκεύτηκε</string>
+    <string name="settings_backup_failed">Δεν ήταν δυνατή η αποθήκευση του αντιγράφου ασφαλείας</string>
+    <string name="settings_restored">Το αντίγραφο ασφαλείας επαναφέρθηκε</string>
+    <string name="settings_restore_failed">Αυτό δεν είναι έγκυρο αρχείο αντιγράφου ασφαλείας</string>
+
+    <string name="albums_empty">Δεν βρέθηκαν άλμπουμ σε αυτή τη συσκευή</string>
+    <string name="albums_shuffle">Τυχαία σειρά άλμπουμ</string>
+    <string name="album_back">Πίσω</string>
+    <string name="album_shuffle">Τυχαία σειρά</string>
+    <string name="album_play_all">Αναπαραγωγή όλων</string>
+    <string name="album_play_next">Αναπαραγωγή επόμενου</string>
+    <string name="album_add_queue">Προσθήκη στην ουρά αναπαραγωγής</string>
+    <string name="album_add_playlist">Προσθήκη στη λίστα αναπαραγωγής</string>
+    <string name="album_next_added">Το άλμπουμ θα παίξει επόμενο</string>
+    <string name="album_songs_count">%1$d τραγούδια</string>
+    <string name="album_song_count">1 τραγούδι</string>
+    <string name="album_time">Χρόνος %1$s</string>
+    <string name="album_track_number">%1$d.</string>
+
+    <string name="sort_name">Όνομα (A–Z)</string>
+    <string name="sort_song_count">Αριθμός τραγουδιών</string>
+    <string name="playlist_new">Νέα λίστα αναπαραγωγής</string>
+    <string name="playlist_settings">Ρυθμίσεις</string>
+    <string name="playlist_empty">Δημιουργήστε την πρώτη σας λίστα αναπαραγωγής</string>
+    <string name="playlist_created">Η %1$s δημιουργήθηκε</string>
+    <string name="playlist_add_songs">Προσθήκη τραγουδιών</string>
+    <string name="playlist_rename">Μετονομασία</string>
+    <string name="playlist_rename_title">Μετονομασία λίστας αναπαραγωγής</string>
+    <string name="playlist_save">Αποθήκευση</string>
+    <string name="playlist_delete">Διαγραφή λίστας αναπαραγωγής</string>
+    <string name="playlist_delete_confirm">Διαγραφή %1$s;</string>
+    <string name="playlist_delete_action">Διαγραφή</string>
+    <string name="playlist_deleted">Η λίστα αναπαραγωγής διαγράφηκε</string>
+    <string name="playlist_no_songs">Δεν υπάρχουν τραγούδια σε αυτή τη λίστα</string>
+    <string name="playlist_remove_song">Αφαίρεση από τη λίστα</string>
+    <string name="playlist_song_removed">Αφαιρέθηκε από τη λίστα</string>
+    <string name="playlist_songs_added">Προστέθηκαν %1$d τραγούδια</string>
+    <string name="playlist_add_count">Προσθήκη (%1$d)</string>
+    <string name="playlist_all_added">Όλα τα τραγούδια είναι ήδη σε αυτή τη λίστα</string>
+    <string name="playlist_reorder">Αναδιάταξη τραγουδιού</string>
+
+    <string name="artists_empty">Δεν βρέθηκαν καλλιτέχνες σε αυτή τη συσκευή</string>
+    <string name="artists_shuffle">Τυχαία σειρά καλλιτεχνών</string>
+    <string name="artist_next_added">Τα τραγούδια του καλλιτέχνη θα παίξουν επόμενα</string>
+
+    <string name="nav_home">Αρχική</string>
+    <string name="nav_songs">Τραγούδια</string>
+    <string name="nav_album">Άλμπουμ</string>
+    <string name="nav_playlist">Λίστα</string>
+    <string name="nav_artist">Καλλιτέχνες</string>
+
+    <string name="ok">Εντάξει</string>
+    <string name="cancel">Ακύρωση</string>
+    <string name="reset">Επαναφορά</string>
+    <string name="set">Ορισμός</string>
+    <string name="done">Έτοιμο</string>
+    <string name="save">Αποθήκευση</string>
+    <string name="delete">Διαγραφή</string>
+
+    <string name="eq_classical">Κλασική</string>
+    <string name="eq_dance">Χορευτική</string>
+    <string name="eq_pop">Ποπ</string>
+    <string name="eq_flat">Επίπεδος</string>
+    <string name="eq_rock">Ροκ</string>
+    <string name="eq_jazz">Τζαζ</string>
+    <string name="eq_custom">Προσαρμοσμένος</string>
+    <string name="eq_bass">Μπάσα</string>
+    <string name="eq_virtualizer">Virtualizer</string>
+
+    <string name="cutter_my_creation">Μετάβαση στις δημιουργίες μου</string>
+    <string name="cutter_creations">Οι δημιουργίες μου</string>
+    <string name="cutter_select_song">Επιλογή τραγουδιού</string>
+    <string name="cutter_select_album">Επιλογή άλμπουμ</string>
+    <string name="cutter_select_playlist">Επιλογή λίστας</string>
+    <string name="cutter_select_artist">Επιλογή καλλιτέχνη</string>
+    <string name="cutter_subtitle">%1$s, %2$s</string>
+    <string name="cutter_start_label">Αρχή</string>
+    <string name="cutter_end_label">Τέλος</string>
+    <string name="cutter_decrease">Μείωση</string>
+    <string name="cutter_increase">Αύξηση</string>
+    <string name="cutter_music">Μουσική</string>
+    <string name="cutter_ringtone">Ήχος κλήσης</string>
+    <string name="cutter_save_file">Αποθήκευση αρχείου</string>
+    <string name="cutter_file_name">Εισάγετε όνομα αρχείου</string>
+    <string name="cutter_saved_ringtone">Αποθηκεύτηκε στο Ringtones/Music Player</string>
+    <string name="cutter_no_creations">Δεν έχετε δημιουργήσει ακόμα κανένα κλιπ</string>
+    <string name="cutter_no_playlists">Δεν υπάρχουν λίστες με τραγούδια</string>
+    <string name="cutter_deleted">Το κλιπ διαγράφηκε</string>
+    <string name="cutter_delete_failed">Δεν ήταν δυνατή η διαγραφή αυτού του κλιπ</string>
+
+    <string name="section_theme">ΘΕΜΑ</string>
+    <string name="section_colors">ΧΡΩΜΑΤΑ</string>
+    <string name="section_home">ΑΡΧΙΚΗ</string>
+    <string name="section_library">ΒΙΒΛΙΟΘΗΚΗ</string>
+    <string name="app_theme">Θέμα εφαρμογής</string>
+    <string name="theme_light">Λευκό φωτεινό</string>
+    <string name="theme_dark">Κάπως σκοτεινό</string>
+    <string name="theme_system">Ακολούθηση συστήματος</string>
+    <string name="accent_color">Χρώμα τονισμού</string>
+    <string name="accent_color_desc">Το χρώμα τονισμού του θέματος, προεπιλογή ροζ</string>
+
+    <string name="player_theme">Θέμα αναπαραγωγής</string>
+    <string name="player_theme_normal">Κανονικό</string>
+    <string name="player_theme_circular">Κυκλικό</string>
+    <string name="player_theme_full">Πλήρες</string>
+    <string name="player_theme_blur">Θόλωση</string>
+    <string name="player_theme_card">Κάρτα</string>
+    <string name="player_volume">Ένταση</string>
+
+    <string name="auto_play">Αυτόματη αναπαραγωγή</string>
+    <string name="auto_play_desc">Έναρξη αναπαραγωγής αμέσως μετά τη σύνδεση ακουστικών</string>
+    <string name="shuffle_mode">Λειτουργία τυχαίας σειράς</string>
+    <string name="shuffle_mode_desc">Η λειτουργία τυχαίας σειράς θα απενεργοποιηθεί κατά την αναπαραγωγή νέας λίστας τραγουδιών</string>
+
+    <string name="personalize">Εξατομίκευση</string>
+    <string name="artist_grid">Πλέγμα καλλιτεχνών</string>
+    <string name="album_grid">Πλέγμα άλμπουμ</string>
+    <string name="artist_grid_title">Πλέγμα καλλιτεχνών</string>
+    <string name="album_grid_title">Πλέγμα άλμπουμ</string>
+    <string name="library_categories">Κατηγορίες βιβλιοθήκης</string>
+    <string name="library_categories_title">Κατηγορίες βιβλιοθήκης</string>
+    <string name="library_categories_desc">Ρυθμίστε την ορατότητα και τη σειρά των κατηγοριών της βιβλιοθήκης.</string>
+    <string name="library_categories_home">Η Αρχική παραμένει ορατή για να μπορείτε να μεταβείτε στις Ρυθμίσεις</string>
+
+    <string name="nav_radio">Ραδιόφωνο</string>
+    <string name="nav_import">Εισαγωγή</string>
+    <string name="radio_live">Ζωντανό ραδιόφωνο</string>
+    <string name="radio_unfavourite">Αφαίρεση από αγαπημένα</string>
+    <string name="import_title">Εισαγωγή μουσικής</string>
+    <string name="import_desc">Αντιγράψτε αρχεία ήχου από το τηλέφωνό σας στη μουσική βιβλιοθήκη σας.</string>
+    <string name="import_choose">Επιλογή αρχείων ήχου</string>
+    <string name="import_empty">Δεν έχουν εισαχθεί τραγούδια ακόμα</string>
+
+    <string name="notification_channel">Αναπαραγωγή μουσικής</string>
+    <string name="notification_channel_desc">Εμφανίζει το τρέχον τραγούδι και τα στοιχεία ελέγχου αναπαραγωγής</string>
+
+    <string name="no_internet_title">Δεν υπάρχει σύνδεση στο Internet</string>
+    <string name="no_internet_message">Ελέγξτε το Wi-Fi ή τα δεδομένα κινητής τηλεφωνίας και δοκιμάστε ξανά.</string>
+    <string name="no_internet_retry">Δοκιμάστε ξανά</string>
+    <string name="no_internet_settings">Άνοιγμα Ρυθμίσεων</string>
+    <string name="no_internet_still">Ακόμα δεν υπάρχει σύνδεση στο Internet</string>
+</resources>

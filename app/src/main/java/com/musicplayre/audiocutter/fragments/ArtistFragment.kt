@@ -104,7 +104,7 @@ class ArtistFragment : Fragment(R.layout.fragment_artist), PlaybackListener {
 
         search = view.findViewById(R.id.artists_search)
         search.doAfterTextChanged { if (artists != null) showArtists() }
-        nativeAd = NativeAds.show(view.findViewById<FrameLayout>(R.id.artists_ad), NativeAdSize.MEDIUM)
+        nativeAd = NativeAds.bind(nativeAd, view.findViewById(R.id.artists_ad), NativeAdSize.MEDIUM, false)
 
         messageContainer = view.findViewById(R.id.artists_message_container)
         message = view.findViewById(R.id.artists_message)
@@ -273,6 +273,7 @@ class ArtistFragment : Fragment(R.layout.fragment_artist), PlaybackListener {
             showMessage(if (all.isEmpty()) R.string.artists_empty else R.string.home_no_results, false)
             return
         }
+        nativeAd = NativeAds.bind(nativeAd, view?.findViewById(R.id.artists_ad), NativeAdSize.MEDIUM, true)
         messageContainer.isVisible = false
         list.isVisible = true
         if (!shuffleButton.isVisible) {
@@ -294,6 +295,7 @@ class ArtistFragment : Fragment(R.layout.fragment_artist), PlaybackListener {
     }
 
     private fun showMessage(@StringRes text: Int, showButton: Boolean) {
+        nativeAd = NativeAds.bind(nativeAd, view?.findViewById(R.id.artists_ad), NativeAdSize.MEDIUM, false)
         list.isVisible = false
         shuffleButton.isVisible = false
         if (!messageContainer.isVisible) Animations.fadeIn(messageContainer)

@@ -1,0 +1,331 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="splash_tagline">Musik til at mærke din sjæl</string>
+
+    <string name="intro_title_1">Velkommen til musikkens\nverden</string>
+    <string name="intro_desc_1">Lyt til de lykkeligste lyde\n efter dine ønsker i øjeblikket.</string>
+    <string name="intro_title_2">Det bedste lyd</string>
+    <string name="intro_desc_2">Vi håber, du finder smukke og inspirerende\nord, der vil nære din sjæl. Nyd det!\nMusik og forandrer verden</string>
+    <string name="intro_title_3">Alle radiostationer</string>
+    <string name="intro_desc_3">Med Radio Station kan du lytte til de\nbedste FM-radiostationer og følge dine\nyndlingsprogrammer og podcasts gratis</string>
+
+    <string name="intro_next">Næste</string>
+    <string name="intro_skip">Spring over</string>
+
+    <string name="onboard_continue">Fortsæt</string>
+    <string name="language_title">Vælg sprog</string>
+    <string name="language_desc">Vælg det sprog, du vil bruge i appen.</string>
+    <string name="permission_title">Tillad musikadgang</string>
+    <string name="permission_desc">Music Player har brug for adgang til sangene på denne telefon for at vise og afspille dit bibliotek.</string>
+    <string name="permission_allow">Tillad adgang</string>
+    <string name="permission_later">Ikke nu</string>
+    <string name="permission_benefit_library">Dit fulde bibliotek</string>
+    <string name="permission_benefit_library_desc">Se hver sang, album og kunstner på denne telefon</string>
+    <string name="permission_benefit_play">Afspil uden grænser</string>
+    <string name="permission_benefit_play_desc">Start musik, playlister og mini-afspilleren med det samme</string>
+    <string name="permission_benefit_privacy">Bliver på denne telefon</string>
+    <string name="permission_benefit_privacy_desc">Sange læses kun for at vise og afspille din musik</string>
+    <string name="theme_setup_title">Vælg dit udseende</string>
+    <string name="theme_setup_desc">Vælg et tema og en accentfarve. Du kan ændre det senere i Indstillinger.</string>
+    <string name="theme_preview_label">FORHÅNDSVISNING</string>
+    <string name="theme_preview_hint">Sådan vil appen se ud</string>
+    <string name="settings_language">Sprog</string>
+    <string name="settings_language_desc">Skift app-sprog</string>
+
+    <string name="home_greeting">Hej!</string>
+    <string name="home_title_line_1">Musik til at</string>
+    <string name="home_title_line_2">mærke din sjæl</string>
+    <string name="home_search">Søg</string>
+    <string name="home_menu">Menu</string>
+    <string name="home_settings">Indstillinger</string>
+    <string name="home_top_artists">Topkunstnere</string>
+    <string name="home_top_album">Topalbum</string>
+    <string name="home_favourites">Favoritter</string>
+    <string name="home_play">Afspil</string>
+    <string name="home_recently_added">For nylig tilføjet</string>
+    <string name="home_all_songs">Alle sange</string>
+    <string name="home_search_results">Søgeresultater</string>
+    <string name="home_see_all">Se alle</string>
+    <string name="home_search_clear">Ryd søgning</string>
+    <string name="home_import">Importer sange</string>
+    <string name="home_permission_message">Tillad adgang til din musik for at se sangene på denne telefon.</string>
+    <string name="home_permission_allow">Tillad adgang</string>
+    <string name="home_no_songs">Ingen sange fundet på denne telefon.</string>
+    <string name="home_no_results">Ingen sange matcher din søgning.</string>
+
+    <string name="songs_more">Flere muligheder</string>
+    <string name="songs_sort">Sangvisningsmuligheder</string>
+    <string name="songs_shuffle">Bland sange</string>
+    <string name="sort_title">Titel (A–Z)</string>
+    <string name="sort_artist">Kunstner (A–Z)</string>
+    <string name="sort_recent">For nylig tilføjet</string>
+    <string name="song_details">Detaljer</string>
+    <string name="song_share">Del</string>
+    <string name="song_details_format">Kunstner: %1$s\nAlbum: %2$s\nVarighed: %3$s</string>
+    <string name="close">Luk</string>
+
+    <string name="song_add_queue">Føj til afspilningskø</string>
+    <string name="song_add_playlist">Føj til playliste</string>
+    <string name="song_go_album">Gå til album</string>
+    <string name="song_go_artist">Gå til kunstner</string>
+    <string name="song_add_favourite">Føj til favoritter</string>
+    <string name="song_remove_favourite">Fjern fra favoritter</string>
+    <string name="dismiss">Afvis</string>
+    <string name="song_queued">Føjet til afspilningskø</string>
+    <string name="song_favourited">Føjet til favoritter</string>
+    <string name="song_unfavourited">Fjernet fra favoritter</string>
+    <string name="song_play_error">Kan ikke afspille denne sang</string>
+    <string name="filter_clear">Ryd filter</string>
+
+    <string name="playlist_add_title">Tilføj playliste</string>
+    <string name="playlist_create_new">Opret ny playliste</string>
+    <string name="playlist_create_title">Opret playliste</string>
+    <string name="playlist_name_hint">Indtast playlistenavn</string>
+    <string name="playlist_create">Opret</string>
+    <string name="playlist_cancel">Annuller</string>
+    <string name="playlist_added">Føjet til %1$s</string>
+    <string name="playlist_exists">En playliste med dette navn findes allerede</string>
+    <string name="playlist_already">Allerede i %1$s</string>
+
+    <string name="menu_grid_size">Gitterstørrelse</string>
+    <string name="menu_grid_style">Gitterstil</string>
+    <string name="menu_sort_order">Sorteringsrækkefølge</string>
+    <string name="menu_setting">Indstilling</string>
+    <string name="style_normal">Normal</string>
+    <string name="style_card">Kort</string>
+    <string name="style_colored_card">Farvet kort</string>
+    <string name="style_circular">Cirkulær</string>
+    <string name="style_gradient">Gradientbillede</string>
+
+    <string name="setting_waveform">Animeret bølgeform</string>
+    <string name="setting_repeat">Gentag kø</string>
+    <string name="setting_reset">Nulstil visning</string>
+
+    <string name="player_play">Afspil</string>
+    <string name="player_pause">Pause</string>
+    <string name="player_previous">Forrige sang</string>
+    <string name="player_next">Næste sang</string>
+    <string name="player_favourite">Favorit</string>
+
+    <string name="action_favourite">Favorit</string>
+    <string name="action_add_playlist">Tilføj playliste</string>
+    <string name="action_equalizer">Equalizer</string>
+    <string name="action_timer">Timer</string>
+    <string name="action_queue">Kø</string>
+    <string name="player_shuffle">Bland</string>
+    <string name="player_repeat">Gentag</string>
+    <string name="shuffle_on">Bland til</string>
+    <string name="shuffle_off">Bland fra</string>
+    <string name="repeat_off">Gentag fra</string>
+    <string name="repeat_all">Gentag alle</string>
+    <string name="repeat_one">Gentag én</string>
+    <string name="tab_now_playing">Afspiller nu</string>
+    <string name="tab_lyrics">Sangtekster</string>
+    <string name="volume_down">Skru ned for lyden</string>
+    <string name="volume_up">Skru op for lyden</string>
+    <string name="setting_circular_player">Cirkulær afspiller</string>
+
+    <string name="equalizer_enable">Aktivér equalizer</string>
+    <string name="equalizer_unavailable">Equalizer understøttes ikke på denne enhed</string>
+    <string name="equalizer_reset">Nulstil</string>
+    <string name="timer_off">Fra</string>
+    <string name="timer_minutes">%1$d minutter</string>
+    <string name="timer_end_of_song">Slutning af sang</string>
+    <string name="timer_set">Musikken stopper om %1$d minutter</string>
+    <string name="timer_set_song">Musikken stopper efter denne sang</string>
+    <string name="timer_cleared">Søvntimer slået fra</string>
+    <string name="timer_remaining">%1$dm tilbage</string>
+    <string name="queue_remove">Fjern fra kø</string>
+    <string name="queue_empty">Ingen sange i køen</string>
+
+    <string name="lyrics_empty">Ingen sangtekster fundet til denne sang</string>
+    <string name="lyrics_add">Tilføj sangtekster</string>
+    <string name="lyrics_edit">Rediger sangtekster</string>
+    <string name="lyrics_hint">Indsæt sangtekster eller LRC-tekst</string>
+    <string name="lyrics_save">Gem</string>
+    <string name="lyrics_language">Sprog</string>
+    <string name="lyrics_translate_error">Kunne ikke oversætte sangtekster</string>
+    <string name="lyrics_loading">Indlæser sangtekster…</string>
+
+    <string name="import_done">Importerede %1$d sange</string>
+    <string name="import_failed">Kunne ikke importere de valgte filer</string>
+    <string name="no_favourites">Ingen yndlingssange endnu</string>
+    <string name="cutter_title">Mp3-klipper</string>
+    <string name="cutter_saving">Gemmer…</string>
+    <string name="cutter_saved">Gemt i Music/Music Player/Creations</string>
+    <string name="cutter_failed">Denne sang kunne ikke klippes</string>
+    <string name="cutter_too_short">Vælg mindst 1 sekund</string>
+    <string name="menu_now_playing">Afspiller nu</string>
+    <string name="drawer_cutter">Mp3-klipper</string>
+    <string name="drawer_remove_ads">Fjern annoncer</string>
+    <string name="drawer_no_ads">Denne app har ingen annoncer</string>
+    <string name="drawer_privacy">Privatlivspolitik</string>
+    <string name="drawer_rate">Bedøm os</string>
+    <string name="drawer_share">Del app</string>
+    <string name="drawer_share_text">Lyt til din musik med %1$s: %2$s</string>
+    <string name="drawer_store_unavailable">Kunne ikke åbne butikken</string>
+    <string name="drawer_nothing_playing">Intet afspilles</string>
+    <string name="drawer_tap_to_play">Tryk for at afspille</string>
+    <string name="privacy_body">Music Player læser lydfilerne på denne telefon kun for at vise og afspille dem.\n\nDine favoritter, playlister og indstillinger gemmes på denne enhed.\n\nNår du oversætter sangtekster, sendes sangteksten til en online oversættelsestjeneste.\n\nDenne app viser annoncer. I lande, hvor samtykke er påkrævet, spørger en privatlivsformular på startskærmen, før annoncer bruger enheds- eller annonceidentifikatorer.</string>
+    <string name="settings_title">Indstillinger</string>
+
+    <string name="settings_look">Udseende og følelse</string>
+    <string name="settings_look_desc">Skift tema og farver i appen</string>
+    <string name="settings_now_playing_desc">Tilpas afspilningsskærmen</string>
+    <string name="settings_audio">Lyd</string>
+    <string name="settings_audio_desc">Skift lydindstillinger og juster equalizer</string>
+    <string name="settings_personalizer">Personliggører</string>
+    <string name="settings_personalizer_desc">Tilpas afspilning og UI-knapper</string>
+    <string name="settings_images">Billeder</string>
+    <string name="settings_images_desc">Skift downloadindstillinger for kunstnerbilleder</string>
+    <string name="settings_notification">Notifikation</string>
+    <string name="settings_notification_desc">Tilpas notifikationsstil</string>
+    <string name="settings_backup">Sikkerhedskopi &amp; gendan</string>
+    <string name="settings_backup_desc">Sikkerhedskopier og gendan dine indstillinger, playlister</string>
+    <string name="settings_about">Om</string>
+    <string name="settings_about_desc">Sociale links</string>
+    <string name="settings_show_artwork">Vis cover</string>
+    <string name="settings_backup_create">Opret sikkerhedskopi</string>
+    <string name="settings_backup_restore">Gendan sikkerhedskopi</string>
+    <string name="settings_backup_saved">Sikkerhedskopi gemt</string>
+    <string name="settings_backup_failed">Kunne ikke gemme sikkerhedskopien</string>
+    <string name="settings_restored">Sikkerhedskopi gendannet</string>
+    <string name="settings_restore_failed">Dette er ikke en gyldig sikkerhedskopifil</string>
+
+    <string name="albums_empty">Ingen albummer fundet på denne enhed</string>
+    <string name="albums_shuffle">Bland albummer</string>
+    <string name="album_back">Tilbage</string>
+    <string name="album_shuffle">Bland</string>
+    <string name="album_play_all">Afspil alle</string>
+    <string name="album_play_next">Afspil næste</string>
+    <string name="album_add_queue">Føj til afspilningskø</string>
+    <string name="album_add_playlist">Føj til playliste</string>
+    <string name="album_next_added">Albummet afspilles næste</string>
+    <string name="album_songs_count">%1$d sange</string>
+    <string name="album_song_count">1 sang</string>
+    <string name="album_time">Tid %1$s</string>
+    <string name="album_track_number">%1$d.</string>
+
+    <string name="sort_name">Navn (A–Z)</string>
+    <string name="sort_song_count">Antal sange</string>
+    <string name="playlist_new">Ny playliste</string>
+    <string name="playlist_settings">Indstillinger</string>
+    <string name="playlist_empty">Opret din første playliste</string>
+    <string name="playlist_created">%1$s oprettet</string>
+    <string name="playlist_add_songs">Tilføj sange</string>
+    <string name="playlist_rename">Omdøb</string>
+    <string name="playlist_rename_title">Omdøb playliste</string>
+    <string name="playlist_save">Gem</string>
+    <string name="playlist_delete">Slet playliste</string>
+    <string name="playlist_delete_confirm">Slet %1$s?</string>
+    <string name="playlist_delete_action">Slet</string>
+    <string name="playlist_deleted">Playliste slettet</string>
+    <string name="playlist_no_songs">Ingen sange i denne playliste</string>
+    <string name="playlist_remove_song">Fjern fra playliste</string>
+    <string name="playlist_song_removed">Fjernet fra playliste</string>
+    <string name="playlist_songs_added">%1$d sange tilføjet</string>
+    <string name="playlist_add_count">Tilføj (%1$d)</string>
+    <string name="playlist_all_added">Alle sange er allerede i denne playliste</string>
+    <string name="playlist_reorder">Omarranger sang</string>
+
+    <string name="artists_empty">Ingen kunstnere fundet på denne enhed</string>
+    <string name="artists_shuffle">Bland kunstnere</string>
+    <string name="artist_next_added">Kunstnerens sange afspilles næste</string>
+
+    <string name="nav_home">Hjem</string>
+    <string name="nav_songs">Sange</string>
+    <string name="nav_album">Albummer</string>
+    <string name="nav_playlist">Playliste</string>
+    <string name="nav_artist">Kunstnere</string>
+
+    <string name="ok">OK</string>
+    <string name="cancel">Annuller</string>
+    <string name="reset">Nulstil</string>
+    <string name="set">Indstil</string>
+    <string name="done">Færdig</string>
+    <string name="save">Gem</string>
+    <string name="delete">Slet</string>
+
+    <string name="eq_classical">Klassisk</string>
+    <string name="eq_dance">Dance</string>
+    <string name="eq_pop">Pop</string>
+    <string name="eq_flat">Flad</string>
+    <string name="eq_rock">Rock</string>
+    <string name="eq_jazz">Jazz</string>
+    <string name="eq_custom">Brugerdefineret</string>
+    <string name="eq_bass">Bas</string>
+    <string name="eq_virtualizer">Virtualizer</string>
+
+    <string name="cutter_my_creation">Gå til mine kreationer</string>
+    <string name="cutter_creations">Mine kreationer</string>
+    <string name="cutter_select_song">Vælg sang</string>
+    <string name="cutter_select_album">Vælg album</string>
+    <string name="cutter_select_playlist">Vælg playliste</string>
+    <string name="cutter_select_artist">Vælg kunstner</string>
+    <string name="cutter_subtitle">%1$s, %2$s</string>
+    <string name="cutter_start_label">Start</string>
+    <string name="cutter_end_label">Slut</string>
+    <string name="cutter_decrease">Formindsk</string>
+    <string name="cutter_increase">Forøg</string>
+    <string name="cutter_music">Musik</string>
+    <string name="cutter_ringtone">Ringetone</string>
+    <string name="cutter_save_file">Gem fil</string>
+    <string name="cutter_file_name">Indtast filnavn</string>
+    <string name="cutter_saved_ringtone">Gemt i Ringtones/Music Player</string>
+    <string name="cutter_no_creations">Du har ikke oprettet nogen klip endnu</string>
+    <string name="cutter_no_playlists">Ingen playlister med sange</string>
+    <string name="cutter_deleted">Klip slettet</string>
+    <string name="cutter_delete_failed">Kunne ikke slette dette klip</string>
+
+    <string name="section_theme">TEMA</string>
+    <string name="section_colors">FARVER</string>
+    <string name="section_home">HJEM</string>
+    <string name="section_library">BIBLIOTEK</string>
+    <string name="app_theme">App-tema</string>
+    <string name="theme_light">Klart hvid</string>
+    <string name="theme_dark">Ret mørk</string>
+    <string name="theme_system">Følg systemet</string>
+    <string name="accent_color">Accentfarve</string>
+    <string name="accent_color_desc">Temaets accentfarve, standard er lyserød</string>
+
+    <string name="player_theme">Afspilningstema</string>
+    <string name="player_theme_normal">Normal</string>
+    <string name="player_theme_circular">Cirkulær</string>
+    <string name="player_theme_full">Fuld</string>
+    <string name="player_theme_blur">Slør</string>
+    <string name="player_theme_card">Kort</string>
+    <string name="player_volume">Lydstyrke</string>
+
+    <string name="auto_play">Automatisk afspilning</string>
+    <string name="auto_play_desc">Begynd at afspille straks efter tilslutning af hovedtelefoner</string>
+    <string name="shuffle_mode">Blandingstilstand</string>
+    <string name="shuffle_mode_desc">Blandingstilstand slås fra, når du afspiller en ny sangliste</string>
+
+    <string name="personalize">Personliggør</string>
+    <string name="artist_grid">Kunstnergitter</string>
+    <string name="album_grid">Albumgitter</string>
+    <string name="artist_grid_title">Kunstnergitter</string>
+    <string name="album_grid_title">Albumgitter</string>
+    <string name="library_categories">Bibliotekskategorier</string>
+    <string name="library_categories_title">Bibliotekskategorier</string>
+    <string name="library_categories_desc">Konfigurer synlighed og rækkefølge for bibliotekskategorier.</string>
+    <string name="library_categories_home">Hjem forbliver synlig, så du kan nå Indstillinger</string>
+
+    <string name="nav_radio">Radio</string>
+    <string name="nav_import">Importer</string>
+    <string name="radio_live">Live radio</string>
+    <string name="radio_unfavourite">Fjern favorit</string>
+    <string name="import_title">Importer musik</string>
+    <string name="import_desc">Kopier lydfiler fra din telefon til dit musikbibliotek.</string>
+    <string name="import_choose">Vælg lydfiler</string>
+    <string name="import_empty">Ingen importerede sange endnu</string>
+
+    <string name="notification_channel">Musikafspilning</string>
+    <string name="notification_channel_desc">Viser den aktuelle sang og afspilningsknapper</string>
+
+    <string name="no_internet_title">Ingen internetforbindelse</string>
+    <string name="no_internet_message">Tjek venligst din Wi-Fi eller mobildata og prøv igen.</string>
+    <string name="no_internet_retry">Prøv igen</string>
+    <string name="no_internet_settings">Åbn Indstillinger</string>
+    <string name="no_internet_still">Stadig ingen internetforbindelse</string>
+</resources>

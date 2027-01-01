@@ -50,7 +50,7 @@ class PlaylistDetailScreen(
     private val observer = library.observePlaylists { if (!saving) reload() }
     private var saving = false
     private var closed = false
-    private val nativeAd: NativeAdSlot? = NativeAds.show(root.findViewById(R.id.playlist_ad), NativeAdSize.SMALL)
+    private var nativeAd: NativeAdSlot? = NativeAds.bind(null, root.findViewById(R.id.playlist_ad), NativeAdSize.SMALL, false)
 
     private val back = object : OnBackPressedCallback(true) {
         override fun handleOnBackPressed() = close()
@@ -121,6 +121,7 @@ class PlaylistDetailScreen(
         actions.isVisible = songs.isNotEmpty()
         list.isVisible = songs.isNotEmpty()
         empty.isVisible = songs.isEmpty()
+        nativeAd = NativeAds.bind(nativeAd, root.findViewById(R.id.playlist_ad), NativeAdSize.SMALL, songs.isNotEmpty())
     }
 
     private fun playSong(song: Song) {

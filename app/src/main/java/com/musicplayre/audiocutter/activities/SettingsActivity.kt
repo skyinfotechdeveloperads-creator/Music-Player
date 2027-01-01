@@ -53,6 +53,7 @@ class SettingsActivity : BaseActivity() {
     private lateinit var items: LinearLayout
     private lateinit var title: TextView
     private lateinit var scroll: ScrollView
+    private lateinit var adContainer: FrameLayout
     private var page = Page.MAIN
     private var needsReload = false
     private var animateRows = true
@@ -81,6 +82,7 @@ class SettingsActivity : BaseActivity() {
         items = findViewById(R.id.settings_items)
         title = findViewById(R.id.toolbar_title)
         scroll = findViewById(R.id.settings_scroll)
+        adContainer = findViewById(R.id.settings_ad)
         onBackPressedDispatcher.addCallback(this, backToMain)
         findViewById<View>(R.id.toolbar_back).setOnClickListener { onBackPressedDispatcher.onBackPressed() }
 
@@ -125,6 +127,7 @@ class SettingsActivity : BaseActivity() {
         animateRows = animate
         settingsAd?.destroy()
         settingsAd = null
+        adContainer.visibility = View.GONE
         items.removeAllViews()
         when (page) {
             Page.MAIN -> showMain()
@@ -160,17 +163,7 @@ class SettingsActivity : BaseActivity() {
         add(R.drawable.ic_setting_notification, R.string.settings_notification, R.string.settings_notification_desc, ::openNotifications)
         add(R.drawable.ic_setting_backup, R.string.settings_backup, R.string.settings_backup_desc, ::showBackup)
         add(R.drawable.ic_setting_about, R.string.settings_about, R.string.settings_about_desc, ::showAbout)
-        val ad = FrameLayout(this).apply {
-            layoutParams = LinearLayout.LayoutParams(
-                ViewGroup.LayoutParams.MATCH_PARENT,
-                ViewGroup.LayoutParams.WRAP_CONTENT
-            ).apply {
-                val margin = (12 * resources.displayMetrics.density).toInt()
-                setMargins(margin, margin, margin, margin)
-            }
-        }
-        items.addView(ad)
-        settingsAd = NativeAds.show(ad, NativeAdSize.MEDIUM)
+        settingsAd = NativeAds.show(adContainer, NativeAdSize.MEDIUM)
     }
 
     private fun showLook() {

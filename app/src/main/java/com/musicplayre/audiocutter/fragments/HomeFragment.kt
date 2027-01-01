@@ -301,7 +301,7 @@ class HomeFragment : Fragment(R.layout.fragment_home), PlaybackListener {
         setupList(header, R.id.favourites_list, horizontal(), featuredAdapter)
 
         homeAdWrap = header.findViewById(R.id.home_ad_wrap)
-        homeAd = NativeAds.show(header.findViewById<FrameLayout>(R.id.home_ad), NativeAdSize.MEDIUM)
+        homeAd = NativeAds.bind(homeAd, header.findViewById(R.id.home_ad), NativeAdSize.MEDIUM, false)
 
         setPlayerVisible(MusicPlayer.current != null)
         setLoading(true)
@@ -572,7 +572,9 @@ class HomeFragment : Fragment(R.layout.fragment_home), PlaybackListener {
         val query = search.text.toString().trim()
         val result = HomeData.build(all, query, library.sort)
         actionsList.isVisible = query.isEmpty()
-        homeAdWrap.isVisible = query.isEmpty()
+        val showAd = query.isEmpty() && result.songs.isNotEmpty()
+        homeAdWrap.isVisible = showAd
+        homeAd = NativeAds.bind(homeAd, homeAdWrap.findViewById(R.id.home_ad), NativeAdSize.MEDIUM, showAd)
         content = result
         if (result.songs.isEmpty()) {
             if (all.isEmpty()) showMessage(R.string.home_no_songs)
@@ -598,6 +600,8 @@ class HomeFragment : Fragment(R.layout.fragment_home), PlaybackListener {
     }
 
     private fun showMessage(@StringRes text: Int, @StringRes action: Int? = null, onAction: () -> Unit = {}) {
+        homeAdWrap.isVisible = false
+        homeAd = NativeAds.bind(homeAd, homeAdWrap.findViewById(R.id.home_ad), NativeAdSize.MEDIUM, false)
         sections.isVisible = false
         allSongsAdapter.replace(emptyList())
         if (!messageContainer.isVisible) Animations.fadeIn(messageContainer)
@@ -635,6 +639,10 @@ class HomeFragment : Fragment(R.layout.fragment_home), PlaybackListener {
     }
 
     private fun setLoading(loading: Boolean) {
+        if (loading && ::homeAdWrap.isInitialized) {
+            homeAdWrap.isVisible = false
+            homeAd = NativeAds.bind(homeAd, homeAdWrap.findViewById(R.id.home_ad), NativeAdSize.MEDIUM, false)
+        }
         loadingPairs.forEach { (content, shimmer) ->
             content.isInvisible = loading
             shimmer.isVisible = loading

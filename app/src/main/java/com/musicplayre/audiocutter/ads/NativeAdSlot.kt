@@ -21,6 +21,10 @@ class NativeAdSlot(private val container: FrameLayout, private val size: NativeA
     private var current = 0
     private var shown: View? = null
     private var destroyed = false
+    private var hasContent = true
+    private val consentListener = {
+        if (!destroyed && ConsentManager.canRequestAds && current !in ads) load(current)
+    }
 
     private val placeholder = ShimmerLayout(context).apply {
         addView(View(context).apply { setBackgroundResource(R.drawable.bg_shimmer_block) })
@@ -30,8 +34,12 @@ class NativeAdSlot(private val container: FrameLayout, private val size: NativeA
         )
     }
 
+    init {
+        ConsentManager.addListener(consentListener)
+    }
+
     fun load(key: Int) {
-        if (destroyed || !AdsConfig.ENABLED || key in ads || !loading.add(key)) return
+        if (destroyed || !hasContent || !AdsConfig.ENABLED || key in ads || !loading.add(key)) return
         NativeAdManager.load(context) { ad ->
             loading -= key
             if (destroyed) {
@@ -49,8 +57,17 @@ class NativeAdSlot(private val container: FrameLayout, private val size: NativeA
         render()
     }
 
+    /** Ads stay hidden until the screen actually has data to show. */
+    fun setHasContent(value: Boolean) {
+        if (destroyed || hasContent == value) return
+        hasContent = value
+        if (value) load(current)
+        render()
+    }
+
     fun destroy() {
         destroyed = true
+        ConsentManager.removeListener(consentListener)
         container.removeAllViews()
         views.values.forEach { it.destroy() }
         ads.values.forEach { it.destroy() }
@@ -60,6 +77,12 @@ class NativeAdSlot(private val container: FrameLayout, private val size: NativeA
     }
 
     private fun render() {
+        if (!hasContent) {
+            shown?.let(container::removeView)
+            shown = null
+            container.visibility = View.GONE
+            return
+        }
         // Reuse another loaded ad while this one is missing, so the layout stays steady.
         val key = if (current in ads) current else ads.keys.minOrNull()
         val next: View? = when {

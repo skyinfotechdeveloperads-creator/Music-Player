@@ -16,33 +16,40 @@ object AdsManager {
 
     /** Calls [onReady] on the main thread with whether the SDK is available. */
     fun initialize(context: Context, onReady: (Boolean) -> Unit = {}) {
-        ready?.let { return onReady(it) }
-        waiting += onReady
-        if (started) return
-        started = true
-        val app = context.applicationContext
-        AppRemoteConfig.whenReady {
-            if (!AdsConfig.ENABLED) {
-                ready = false
-                val callbacks = waiting.toList()
-                waiting.clear()
-                callbacks.forEach { it(false) }
-                return@whenReady
+        ConsentManager.whenGathered {
+            if (!ConsentManager.canRequestAds || !AdsConfig.ENABLED) {
+                onReady(false)
+                return@whenGathered
             }
-            Thread {
-                val ok = try {
-                    MobileAds.initialize(app) {}
-                    true
-                } catch (e: RuntimeException) {
-                    false
-                }
-                handler.post {
-                    ready = ok
+            ready?.let { return@whenGathered onReady(it) }
+            waiting += onReady
+            if (started) return@whenGathered
+            started = true
+            val app = context.applicationContext
+            AppRemoteConfig.whenReady {
+                if (!AdsConfig.ENABLED || !ConsentManager.canRequestAds) {
+                    started = false
+                    ready = null
                     val callbacks = waiting.toList()
                     waiting.clear()
-                    callbacks.forEach { it(ok) }
+                    callbacks.forEach { it(false) }
+                    return@whenReady
                 }
-            }.start()
+                Thread {
+                    val ok = try {
+                        MobileAds.initialize(app) {}
+                        true
+                    } catch (e: RuntimeException) {
+                        false
+                    }
+                    handler.post {
+                        ready = ok
+                        val callbacks = waiting.toList()
+                        waiting.clear()
+                        callbacks.forEach { it(ok) }
+                    }
+                }.start()
+            }
         }
     }
 }

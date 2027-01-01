@@ -1,0 +1,331 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="splash_tagline">ดนตรีเพื่อสัมผัสจิตวิญญาณของคุณ</string>
+
+    <string name="intro_title_1">ยินดีต้อนรับสู่โลก\nแห่งดนตรี</string>
+    <string name="intro_desc_1">ฟังเสียงที่มีความสุขที่สุด\nตามความต้องการของคุณในขณะนั้น</string>
+    <string name="intro_title_2">เสียงที่ดีที่สุด</string>
+    <string name="intro_desc_2">หวังว่าคุณจะพบคำที่สวยงามและสร้างแรงบันดาลใจ\nที่จะเติมเต็มจิตวิญญาณของคุณ สนุกไปกับมัน!\nดนตรีและเปลี่ยนแปลงโลก</string>
+    <string name="intro_title_3">ทุกสถานีวิทยุ</string>
+    <string name="intro_desc_3">กับ Radio Station คุณสามารถฟัง\nสถานีวิทยุ FM ที่ดีที่สุดและติดตาม\nรายการและพอดแคสต์โปรดของคุณได้ฟรี</string>
+
+    <string name="intro_next">ถัดไป</string>
+    <string name="intro_skip">ข้าม</string>
+
+    <string name="onboard_continue">ดำเนินการต่อ</string>
+    <string name="language_title">เลือกภาษา</string>
+    <string name="language_desc">เลือกภาษาที่คุณต้องการใช้ในแอป</string>
+    <string name="permission_title">อนุญาตการเข้าถึงเพลง</string>
+    <string name="permission_desc">Music Player ต้องเข้าถึงเพลงในโทรศัพท์นี้เพื่อแสดงและเล่นไลบรารีของคุณ</string>
+    <string name="permission_allow">อนุญาตการเข้าถึง</string>
+    <string name="permission_later">ไม่ใช่ตอนนี้</string>
+    <string name="permission_benefit_library">ไลบรารีทั้งหมดของคุณ</string>
+    <string name="permission_benefit_library_desc">ดูทุกเพลง อัลบั้ม และศิลปินในโทรศัพท์นี้</string>
+    <string name="permission_benefit_play">เล่นได้ไม่จำกัด</string>
+    <string name="permission_benefit_play_desc">เริ่มเพลง เพลย์ลิสต์ และมินิเพลเยอร์ได้ทันที</string>
+    <string name="permission_benefit_privacy">เก็บไว้ในโทรศัพท์นี้เท่านั้น</string>
+    <string name="permission_benefit_privacy_desc">เพลงจะถูกอ่านเพื่อแสดงและเล่นเพลงของคุณเท่านั้น</string>
+    <string name="theme_setup_title">เลือกรูปลักษณ์ของคุณ</string>
+    <string name="theme_setup_desc">เลือกธีมและสีเน้น คุณสามารถเปลี่ยนแปลงได้ภายหลังในการตั้งค่า</string>
+    <string name="theme_preview_label">ตัวอย่าง</string>
+    <string name="theme_preview_hint">แอปจะมีลักษณะเช่นนี้</string>
+    <string name="settings_language">ภาษา</string>
+    <string name="settings_language_desc">เปลี่ยนภาษาของแอป</string>
+
+    <string name="home_greeting">สวัสดี!</string>
+    <string name="home_title_line_1">ดนตรีเพื่อ</string>
+    <string name="home_title_line_2">สัมผัสจิตวิญญาณ</string>
+    <string name="home_search">ค้นหา</string>
+    <string name="home_menu">เมนู</string>
+    <string name="home_settings">การตั้งค่า</string>
+    <string name="home_top_artists">ศิลปินยอดนิยม</string>
+    <string name="home_top_album">อัลบั้มยอดนิยม</string>
+    <string name="home_favourites">รายการโปรด</string>
+    <string name="home_play">เล่น</string>
+    <string name="home_recently_added">เพิ่มเมื่อเร็วๆ นี้</string>
+    <string name="home_all_songs">เพลงทั้งหมด</string>
+    <string name="home_search_results">ผลการค้นหา</string>
+    <string name="home_see_all">ดูทั้งหมด</string>
+    <string name="home_search_clear">ล้างการค้นหา</string>
+    <string name="home_import">นำเข้าเพลง</string>
+    <string name="home_permission_message">อนุญาตการเข้าถึงเพลงของคุณเพื่อดูเพลงในโทรศัพท์นี้</string>
+    <string name="home_permission_allow">อนุญาตการเข้าถึง</string>
+    <string name="home_no_songs">ไม่พบเพลงในโทรศัพท์นี้</string>
+    <string name="home_no_results">ไม่มีเพลงที่ตรงกับการค้นหาของคุณ</string>
+
+    <string name="songs_more">ตัวเลือกเพิ่มเติม</string>
+    <string name="songs_sort">ตัวเลือกมุมมองเพลง</string>
+    <string name="songs_shuffle">สุ่มเพลง</string>
+    <string name="sort_title">ชื่อเพลง (A–Z)</string>
+    <string name="sort_artist">ศิลปิน (A–Z)</string>
+    <string name="sort_recent">เพิ่มเมื่อเร็วๆ นี้</string>
+    <string name="song_details">รายละเอียด</string>
+    <string name="song_share">แชร์</string>
+    <string name="song_details_format">ศิลปิน: %1$s\nอัลบั้ม: %2$s\nระยะเวลา: %3$s</string>
+    <string name="close">ปิด</string>
+
+    <string name="song_add_queue">เพิ่มไปยังคิวเล่น</string>
+    <string name="song_add_playlist">เพิ่มไปยังเพลย์ลิสต์</string>
+    <string name="song_go_album">ไปที่อัลบั้ม</string>
+    <string name="song_go_artist">ไปที่ศิลปิน</string>
+    <string name="song_add_favourite">เพิ่มในรายการโปรด</string>
+    <string name="song_remove_favourite">ลบออกจากรายการโปรด</string>
+    <string name="dismiss">ปิด</string>
+    <string name="song_queued">เพิ่มไปยังคิวเล่นแล้ว</string>
+    <string name="song_favourited">เพิ่มในรายการโปรดแล้ว</string>
+    <string name="song_unfavourited">ลบออกจากรายการโปรดแล้ว</string>
+    <string name="song_play_error">ไม่สามารถเล่นเพลงนี้ได้</string>
+    <string name="filter_clear">ล้างตัวกรอง</string>
+
+    <string name="playlist_add_title">เพิ่มเพลย์ลิสต์</string>
+    <string name="playlist_create_new">สร้างเพลย์ลิสต์ใหม่</string>
+    <string name="playlist_create_title">สร้างเพลย์ลิสต์</string>
+    <string name="playlist_name_hint">ป้อนชื่อเพลย์ลิสต์</string>
+    <string name="playlist_create">สร้าง</string>
+    <string name="playlist_cancel">ยกเลิก</string>
+    <string name="playlist_added">เพิ่มไปยัง %1$s แล้ว</string>
+    <string name="playlist_exists">มีเพลย์ลิสต์ชื่อนี้อยู่แล้ว</string>
+    <string name="playlist_already">อยู่ใน %1$s แล้ว</string>
+
+    <string name="menu_grid_size">ขนาดตาราง</string>
+    <string name="menu_grid_style">รูปแบบตาราง</string>
+    <string name="menu_sort_order">ลำดับการเรียง</string>
+    <string name="menu_setting">การตั้งค่า</string>
+    <string name="style_normal">ปกติ</string>
+    <string name="style_card">การ์ด</string>
+    <string name="style_colored_card">การ์ดสี</string>
+    <string name="style_circular">วงกลม</string>
+    <string name="style_gradient">ภาพไล่ระดับสี</string>
+
+    <string name="setting_waveform">รูปคลื่นเคลื่อนไหว</string>
+    <string name="setting_repeat">เล่นคิวซ้ำ</string>
+    <string name="setting_reset">รีเซ็ตมุมมอง</string>
+
+    <string name="player_play">เล่น</string>
+    <string name="player_pause">หยุดชั่วคราว</string>
+    <string name="player_previous">เพลงก่อนหน้า</string>
+    <string name="player_next">เพลงถัดไป</string>
+    <string name="player_favourite">รายการโปรด</string>
+
+    <string name="action_favourite">รายการโปรด</string>
+    <string name="action_add_playlist">เพิ่มเพลย์ลิสต์</string>
+    <string name="action_equalizer">อีควอไลเซอร์</string>
+    <string name="action_timer">ตัวจับเวลา</string>
+    <string name="action_queue">คิว</string>
+    <string name="player_shuffle">สุ่ม</string>
+    <string name="player_repeat">เล่นซ้ำ</string>
+    <string name="shuffle_on">สุ่มเปิด</string>
+    <string name="shuffle_off">สุ่มปิด</string>
+    <string name="repeat_off">เล่นซ้ำปิด</string>
+    <string name="repeat_all">เล่นซ้ำทั้งหมด</string>
+    <string name="repeat_one">เล่นซ้ำเพลงเดียว</string>
+    <string name="tab_now_playing">กำลังเล่น</string>
+    <string name="tab_lyrics">เนื้อเพลง</string>
+    <string name="volume_down">ลดเสียง</string>
+    <string name="volume_up">เพิ่มเสียง</string>
+    <string name="setting_circular_player">เครื่องเล่นวงกลม</string>
+
+    <string name="equalizer_enable">เปิดใช้งานอีควอไลเซอร์</string>
+    <string name="equalizer_unavailable">อุปกรณ์นี้ไม่รองรับอีควอไลเซอร์</string>
+    <string name="equalizer_reset">รีเซ็ต</string>
+    <string name="timer_off">ปิด</string>
+    <string name="timer_minutes">%1$d นาที</string>
+    <string name="timer_end_of_song">สิ้นสุดเพลง</string>
+    <string name="timer_set">เพลงจะหยุดใน %1$d นาที</string>
+    <string name="timer_set_song">เพลงจะหยุดหลังจากเพลงนี้</string>
+    <string name="timer_cleared">ปิดตัวจับเวลาการนอนแล้ว</string>
+    <string name="timer_remaining">เหลือ %1$d นาที</string>
+    <string name="queue_remove">ลบออกจากคิว</string>
+    <string name="queue_empty">ไม่มีเพลงในคิว</string>
+
+    <string name="lyrics_empty">ไม่พบเนื้อเพลงสำหรับเพลงนี้</string>
+    <string name="lyrics_add">เพิ่มเนื้อเพลง</string>
+    <string name="lyrics_edit">แก้ไขเนื้อเพลง</string>
+    <string name="lyrics_hint">วางเนื้อเพลงหรือข้อความ LRC</string>
+    <string name="lyrics_save">บันทึก</string>
+    <string name="lyrics_language">ภาษา</string>
+    <string name="lyrics_translate_error">ไม่สามารถแปลเนื้อเพลงได้</string>
+    <string name="lyrics_loading">กำลังโหลดเนื้อเพลง…</string>
+
+    <string name="import_done">นำเข้า %1$d เพลงแล้ว</string>
+    <string name="import_failed">ไม่สามารถนำเข้าไฟล์ที่เลือกได้</string>
+    <string name="no_favourites">ยังไม่มีเพลงโปรด</string>
+    <string name="cutter_title">เครื่องตัด Mp3</string>
+    <string name="cutter_saving">กำลังบันทึก…</string>
+    <string name="cutter_saved">บันทึกไปที่ Music/Music Player/Creations แล้ว</string>
+    <string name="cutter_failed">ไม่สามารถตัดเพลงนี้ได้</string>
+    <string name="cutter_too_short">เลือกอย่างน้อย 1 วินาที</string>
+    <string name="menu_now_playing">กำลังเล่น</string>
+    <string name="drawer_cutter">เครื่องตัด Mp3</string>
+    <string name="drawer_remove_ads">ลบโฆษณา</string>
+    <string name="drawer_no_ads">แอปนี้ไม่มีโฆษณา</string>
+    <string name="drawer_privacy">นโยบายความเป็นส่วนตัว</string>
+    <string name="drawer_rate">ให้คะแนนเรา</string>
+    <string name="drawer_share">แชร์แอป</string>
+    <string name="drawer_share_text">ฟังเพลงของคุณด้วย %1$s: %2$s</string>
+    <string name="drawer_store_unavailable">ไม่สามารถเปิดร้านค้าได้</string>
+    <string name="drawer_nothing_playing">ไม่มีอะไรกำลังเล่น</string>
+    <string name="drawer_tap_to_play">แตะเพื่อเล่น</string>
+    <string name="privacy_body">Music Player อ่านไฟล์เสียงในโทรศัพท์นี้เพื่อแสดงและเล่นเท่านั้น\n\nรายการโปรด เพลย์ลิสต์ และการตั้งค่าของคุณถูกเก็บไว้ในอุปกรณ์นี้\n\nเมื่อคุณแปลเนื้อเพลง ข้อความเนื้อเพลงจะถูกส่งไปยังบริการแปลออนไลน์\n\nแอปนี้แสดงโฆษณา ในประเทศที่ต้องการความยินยอม แบบฟอร์มความเป็นส่วนตัวจะถามบนหน้าจอเริ่มต้นก่อนที่โฆษณาจะใช้ตัวระบุอุปกรณ์หรือโฆษณา</string>
+    <string name="settings_title">การตั้งค่า</string>
+
+    <string name="settings_look">รูปลักษณ์และความรู้สึก</string>
+    <string name="settings_look_desc">เปลี่ยนธีมและสีของแอป</string>
+    <string name="settings_now_playing_desc">ปรับแต่งหน้าจอกำลังเล่น</string>
+    <string name="settings_audio">เสียง</string>
+    <string name="settings_audio_desc">เปลี่ยนการตั้งค่าเสียงและปรับการควบคุมอีควอไลเซอร์</string>
+    <string name="settings_personalizer">การปรับแต่งส่วนบุคคล</string>
+    <string name="settings_personalizer_desc">ปรับแต่งหน้าจอกำลังเล่นและการควบคุม UI</string>
+    <string name="settings_images">รูปภาพ</string>
+    <string name="settings_images_desc">เปลี่ยนการตั้งค่าการดาวน์โหลดรูปศิลปิน</string>
+    <string name="settings_notification">การแจ้งเตือน</string>
+    <string name="settings_notification_desc">ปรับแต่งรูปแบบการแจ้งเตือน</string>
+    <string name="settings_backup">สำรองและกู้คืน</string>
+    <string name="settings_backup_desc">สำรองและกู้คืนการตั้งค่า เพลย์ลิสต์ของคุณ</string>
+    <string name="settings_about">เกี่ยวกับ</string>
+    <string name="settings_about_desc">ลิงก์โซเชียล</string>
+    <string name="settings_show_artwork">แสดงภาพปก</string>
+    <string name="settings_backup_create">สร้างข้อมูลสำรอง</string>
+    <string name="settings_backup_restore">กู้คืนข้อมูลสำรอง</string>
+    <string name="settings_backup_saved">บันทึกข้อมูลสำรองแล้ว</string>
+    <string name="settings_backup_failed">ไม่สามารถบันทึกข้อมูลสำรองได้</string>
+    <string name="settings_restored">กู้คืนข้อมูลสำรองแล้ว</string>
+    <string name="settings_restore_failed">นี่ไม่ใช่ไฟล์สำรองที่ถูกต้อง</string>
+
+    <string name="albums_empty">ไม่พบอัลบั้มในอุปกรณ์นี้</string>
+    <string name="albums_shuffle">สุ่มอัลบั้ม</string>
+    <string name="album_back">ย้อนกลับ</string>
+    <string name="album_shuffle">สุ่ม</string>
+    <string name="album_play_all">เล่นทั้งหมด</string>
+    <string name="album_play_next">เล่นถัดไป</string>
+    <string name="album_add_queue">เพิ่มไปยังคิวเล่น</string>
+    <string name="album_add_playlist">เพิ่มไปยังเพลย์ลิสต์</string>
+    <string name="album_next_added">อัลบั้มจะเล่นถัดไป</string>
+    <string name="album_songs_count">%1$d เพลง</string>
+    <string name="album_song_count">1 เพลง</string>
+    <string name="album_time">เวลา %1$s</string>
+    <string name="album_track_number">%1$d.</string>
+
+    <string name="sort_name">ชื่อ (A–Z)</string>
+    <string name="sort_song_count">จำนวนเพลง</string>
+    <string name="playlist_new">เพลย์ลิสต์ใหม่</string>
+    <string name="playlist_settings">การตั้งค่า</string>
+    <string name="playlist_empty">สร้างเพลย์ลิสต์แรกของคุณ</string>
+    <string name="playlist_created">สร้าง %1$s แล้ว</string>
+    <string name="playlist_add_songs">เพิ่มเพลง</string>
+    <string name="playlist_rename">เปลี่ยนชื่อ</string>
+    <string name="playlist_rename_title">เปลี่ยนชื่อเพลย์ลิสต์</string>
+    <string name="playlist_save">บันทึก</string>
+    <string name="playlist_delete">ลบเพลย์ลิสต์</string>
+    <string name="playlist_delete_confirm">ลบ %1$s?</string>
+    <string name="playlist_delete_action">ลบ</string>
+    <string name="playlist_deleted">ลบเพลย์ลิสต์แล้ว</string>
+    <string name="playlist_no_songs">ไม่มีเพลงในเพลย์ลิสต์นี้</string>
+    <string name="playlist_remove_song">ลบออกจากเพลย์ลิสต์</string>
+    <string name="playlist_song_removed">ลบออกจากเพลย์ลิสต์แล้ว</string>
+    <string name="playlist_songs_added">เพิ่ม %1$d เพลงแล้ว</string>
+    <string name="playlist_add_count">เพิ่ม (%1$d)</string>
+    <string name="playlist_all_added">เพลงทั้งหมดอยู่ในเพลย์ลิสต์นี้แล้ว</string>
+    <string name="playlist_reorder">จัดลำดับเพลงใหม่</string>
+
+    <string name="artists_empty">ไม่พบศิลปินในอุปกรณ์นี้</string>
+    <string name="artists_shuffle">สุ่มศิลปิน</string>
+    <string name="artist_next_added">เพลงของศิลปินจะเล่นถัดไป</string>
+
+    <string name="nav_home">หน้าแรก</string>
+    <string name="nav_songs">เพลง</string>
+    <string name="nav_album">อัลบั้ม</string>
+    <string name="nav_playlist">เพลย์ลิสต์</string>
+    <string name="nav_artist">ศิลปิน</string>
+
+    <string name="ok">ตกลง</string>
+    <string name="cancel">ยกเลิก</string>
+    <string name="reset">รีเซ็ต</string>
+    <string name="set">ตั้งค่า</string>
+    <string name="done">เสร็จสิ้น</string>
+    <string name="save">บันทึก</string>
+    <string name="delete">ลบ</string>
+
+    <string name="eq_classical">คลาสสิก</string>
+    <string name="eq_dance">แดนซ์</string>
+    <string name="eq_pop">ป็อป</string>
+    <string name="eq_flat">แฟลต</string>
+    <string name="eq_rock">ร็อก</string>
+    <string name="eq_jazz">แจ๊ส</string>
+    <string name="eq_custom">กำหนดเอง</string>
+    <string name="eq_bass">เบส</string>
+    <string name="eq_virtualizer">เวอร์ชวลไลเซอร์</string>
+
+    <string name="cutter_my_creation">ไปที่ผลงานของฉัน</string>
+    <string name="cutter_creations">ผลงานของฉัน</string>
+    <string name="cutter_select_song">เลือกเพลง</string>
+    <string name="cutter_select_album">เลือกอัลบั้ม</string>
+    <string name="cutter_select_playlist">เลือกเพลย์ลิสต์</string>
+    <string name="cutter_select_artist">เลือกศิลปิน</string>
+    <string name="cutter_subtitle">%1$s, %2$s</string>
+    <string name="cutter_start_label">เริ่ม</string>
+    <string name="cutter_end_label">สิ้นสุด</string>
+    <string name="cutter_decrease">ลดลง</string>
+    <string name="cutter_increase">เพิ่มขึ้น</string>
+    <string name="cutter_music">เพลง</string>
+    <string name="cutter_ringtone">เสียงเรียกเข้า</string>
+    <string name="cutter_save_file">บันทึกไฟล์</string>
+    <string name="cutter_file_name">ป้อนชื่อไฟล์</string>
+    <string name="cutter_saved_ringtone">บันทึกไปที่ Ringtones/Music Player แล้ว</string>
+    <string name="cutter_no_creations">คุณยังไม่ได้สร้างคลิปใดๆ</string>
+    <string name="cutter_no_playlists">ไม่มีเพลย์ลิสต์ที่มีเพลง</string>
+    <string name="cutter_deleted">ลบคลิปแล้ว</string>
+    <string name="cutter_delete_failed">ไม่สามารถลบคลิปนี้ได้</string>
+
+    <string name="section_theme">ธีม</string>
+    <string name="section_colors">สี</string>
+    <string name="section_home">หน้าแรก</string>
+    <string name="section_library">ไลบรารี</string>
+    <string name="app_theme">ธีมแอป</string>
+    <string name="theme_light">ขาวสว่าง</string>
+    <string name="theme_dark">มืดเล็กน้อย</string>
+    <string name="theme_system">ตามระบบ</string>
+    <string name="accent_color">สีเน้น</string>
+    <string name="accent_color_desc">สีเน้นของธีม ค่าเริ่มต้นคือสีชมพู</string>
+
+    <string name="player_theme">ธีมกำลังเล่น</string>
+    <string name="player_theme_normal">ปกติ</string>
+    <string name="player_theme_circular">วงกลม</string>
+    <string name="player_theme_full">เต็ม</string>
+    <string name="player_theme_blur">เบลอ</string>
+    <string name="player_theme_card">การ์ด</string>
+    <string name="player_volume">ระดับเสียง</string>
+
+    <string name="auto_play">เล่นอัตโนมัติ</string>
+    <string name="auto_play_desc">เริ่มเล่นทันทีหลังจากเชื่อมหูฟัง</string>
+    <string name="shuffle_mode">โหมดสุ่ม</string>
+    <string name="shuffle_mode_desc">โหมดสุ่มจะปิดเมื่อเล่นรายการเพลงใหม่</string>
+
+    <string name="personalize">ปรับแต่ง</string>
+    <string name="artist_grid">ตารางศิลปิน</string>
+    <string name="album_grid">ตารางอัลบั้ม</string>
+    <string name="artist_grid_title">ตารางศิลปิน</string>
+    <string name="album_grid_title">ตารางอัลบั้ม</string>
+    <string name="library_categories">หมวดหมู่ไลบรารี</string>
+    <string name="library_categories_title">หมวดหมู่ไลบรารี</string>
+    <string name="library_categories_desc">กำหนดการมองเห็นและลำดับของหมวดหมู่ไลบรารี</string>
+    <string name="library_categories_home">หน้าแรกยังคงมองเห็นได้เพื่อให้คุณเข้าถึงการตั้งค่าได้</string>
+
+    <string name="nav_radio">วิทยุ</string>
+    <string name="nav_import">นำเข้า</string>
+    <string name="radio_live">วิทยุสด</string>
+    <string name="radio_unfavourite">ลบออกจากรายการโปรด</string>
+    <string name="import_title">นำเข้าดนตรี</string>
+    <string name="import_desc">คัดลอกไฟล์เสียงจากโทรศัพท์ของคุณไปยังไลบรารีเพลง</string>
+    <string name="import_choose">เลือกไฟล์เสียง</string>
+    <string name="import_empty">ยังไม่มีเพลงที่นำเข้า</string>
+
+    <string name="notification_channel">การเล่นเพลง</string>
+    <string name="notification_channel_desc">แสดงเพลงปัจจุบันและการควบคุมการเล่น</string>
+
+    <string name="no_internet_title">ไม่มีการเชื่อมต่ออินเทอร์เน็ต</string>
+    <string name="no_internet_message">โปรดตรวจสอบ Wi-Fi หรือข้อมูลมือถือของคุณแล้วลองอีกครั้ง</string>
+    <string name="no_internet_retry">ลองอีกครั้ง</string>
+    <string name="no_internet_settings">เปิดการตั้งค่า</string>
+    <string name="no_internet_still">ยังไม่มีการเชื่อมต่ออินเทอร์เน็ต</string>
+</resources>

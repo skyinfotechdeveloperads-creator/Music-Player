@@ -112,7 +112,7 @@ class SongsFragment : Fragment(R.layout.fragment_songs), PlaybackListener {
         shuffleButton = view.findViewById(R.id.songs_shuffle)
         Animations.pressable(shuffleButton)
         shuffleButton.setOnClickListener { shuffle() }
-        nativeAd = NativeAds.show(view.findViewById<FrameLayout>(R.id.songs_ad), NativeAdSize.SMALL)
+        nativeAd = NativeAds.bind(nativeAd, view.findViewById(R.id.songs_ad), NativeAdSize.SMALL, false)
 
         val searchBar = view.findViewById<View>(R.id.songs_search_bar)
         searchBar.setOnClickListener { focusSearch(search) }
@@ -284,6 +284,7 @@ class SongsFragment : Fragment(R.layout.fragment_songs), PlaybackListener {
             showMessage(if (all.isEmpty()) R.string.home_no_songs else R.string.home_no_results, false)
             return
         }
+        nativeAd = NativeAds.bind(nativeAd, view?.findViewById(R.id.songs_ad), NativeAdSize.SMALL, true)
         messageContainer.isVisible = false
         list.isVisible = true
         if (!shuffleButton.isVisible) {
@@ -300,6 +301,7 @@ class SongsFragment : Fragment(R.layout.fragment_songs), PlaybackListener {
     }
 
     private fun showMessage(@StringRes text: Int, showButton: Boolean) {
+        nativeAd = NativeAds.bind(nativeAd, view?.findViewById(R.id.songs_ad), NativeAdSize.SMALL, false)
         list.isVisible = false
         shuffleButton.isVisible = false
         if (!messageContainer.isVisible) Animations.fadeIn(messageContainer)

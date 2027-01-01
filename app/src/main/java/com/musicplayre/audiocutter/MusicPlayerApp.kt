@@ -4,7 +4,9 @@ import android.app.Activity
 import android.app.Application
 import android.content.Context
 import android.os.Bundle
+import com.musicplayre.audiocutter.activities.SplashActivity
 import com.musicplayre.audiocutter.ads.AdsManager
+import com.musicplayre.audiocutter.ads.ConsentManager
 import com.musicplayre.audiocutter.ads.InterstitialAdManager
 import com.musicplayre.audiocutter.firebase.FirebaseServices
 import com.musicplayre.audiocutter.network.NetworkMonitor
@@ -23,10 +25,24 @@ class MusicPlayerApp : Application(), Application.ActivityLifecycleCallbacks {
     override fun onCreate() {
         super.onCreate()
         FirebaseServices.initialize(this)
+        ConsentManager.init(this)
         NetworkMonitor.start(this)
-        NetworkMonitor.addListener { current?.let(::sync) }
+        NetworkMonitor.addListener { online ->
+            current?.let(::sync)
+            if (online) retryConsentAndAds()
+        }
         registerActivityLifecycleCallbacks(this)
-        AdsManager.initialize(this) { InterstitialAdManager.preload(this) }
+    }
+
+    /** If splash could not finish consent while offline, try again when the internet returns. */
+    private fun retryConsentAndAds() {
+        val activity = current ?: return
+        if (activity is SplashActivity) return
+        ConsentManager.gather(activity) {
+            if (ConsentManager.canRequestAds) {
+                AdsManager.initialize(this) { InterstitialAdManager.preload(this) }
+            }
+        }
     }
 
     private fun sync(activity: Activity) {
@@ -43,6 +59,8 @@ class MusicPlayerApp : Application(), Application.ActivityLifecycleCallbacks {
         current = activity
         NetworkMonitor.refresh()
         sync(activity)
+        // Splash gathers consent itself. Other screens retry if this launch has not finished yet.
+        if (activity !is SplashActivity) retryConsentAndAds()
     }
 
     override fun onActivityPaused(activity: Activity) {

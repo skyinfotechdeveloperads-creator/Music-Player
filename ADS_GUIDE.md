@@ -24,7 +24,8 @@ Ads currently use **Google test IDs**. Replace them with your own IDs before Pla
 4. App Open and Interstitial are not shown one after another on the same launch. Leaving Intro does not show an interstitial.
 5. While music is playing, browse screens use **Native**. Full-screen ads appear only after a finished task (cutter save, equalizer close).
 6. Test with Google test IDs. Replace them before Play Store upload.
-7. Show ads only after consent (UMP / GDPR) if you publish in the EEA, UK, or Switzerland.
+7. Show ads only after consent (UMP / GDPR) if you publish in the EEA, UK, Switzerland, or any other region whose AdMob message requires it.
+8. Show a screen ad only when that screen has data. Empty, permission, and no-result states stay without an ad.
 
 ---
 
@@ -35,7 +36,8 @@ Ads currently use **Google test IDs**. Replace them with your own IDs before Pla
 | `app/src/main/res/values/ads.xml` | AdMob IDs |
 | `app/src/main/AndroidManifest.xml` | AdMob App ID meta-data |
 | `ads/AdsConfig.kt` | Timeouts, intro native size, 3-minute interstitial gap |
-| `ads/AdsManager.kt` | Starts the AdMob SDK |
+| `ads/ConsentManager.kt` | Gathers GDPR / regional consent with Google UMP |
+| `ads/AdsManager.kt` | Starts the AdMob SDK after consent allows ads |
 | `ads/AppOpenAdManager.kt` | Loads and shows App Open ads |
 | `ads/NativeAdManager.kt` | Loads native ads |
 | `ads/NativeAdSlot.kt` | Places a native ad in a layout |
@@ -76,7 +78,7 @@ Status:
 
 | Screen | File | Ad | Size / type | When | Status |
 |---|---|---|---|---|---|
-| Splash | `SplashActivity` | **App Open** | Full screen | After splash, wait until the ad is ready (max 10 s). If it fails, go next. | **Done** |
+| Splash | `SplashActivity` | **GDPR / UMP**, then **App Open** | Consent form if required, then full-screen ad | Consent is gathered first. The form appears only in regions that require it. With internet off, splash waits and uses the saved choice when the update cannot run. App Open loads only when ads are allowed. If consent or the ad fails, go next. | **Done** |
 | Language | `LanguageActivity` | **Native** | Big | Bottom of the language screen | **Done** |
 | Permission | `PermissionActivity` | **Native** | Medium | Bottom of the first-run screen | **Done** |
 | Theme | `ThemeSetupActivity` | **Native** | Medium | Bottom of the first-run screen | **Done** |
@@ -97,12 +99,12 @@ Native ads sit in the browse content. They do not cover Play / Next or the tab i
 
 | Screen | File | Ad | Status |
 |---|---|---|---|
-| Home | `HomeFragment` | **Native Medium** after the action row | **Done** |
+| Home | `HomeFragment` | **Native Medium** after the action row, only when songs are listed | **Done** |
 | Home search results | `HomeFragment` search | **None** while searching | **Done** |
-| Songs | `SongsFragment` | **Native Small** under search | **Done** |
-| Album list | `AlbumFragment` | **Native Medium** under search | **Done** |
-| Playlist list | `PlaylistFragment` | **Native Small** under search | **Done** |
-| Artist list | `ArtistFragment` | **Native Medium** under search | **Done** |
+| Songs | `SongsFragment` | **Native Small** under search, only when songs are listed | **Done** |
+| Album list | `AlbumFragment` | **Native Medium** under search, only when albums are listed | **Done** |
+| Playlist list | `PlaylistFragment` | **Native Small** under search, only when playlists are listed | **Done** |
+| Artist list | `ArtistFragment` | **Native Medium** under search, only when artists are listed | **Done** |
 | Radio (optional tab) | `RadioFragment` | **Native Medium** under the title | **Done** |
 | Import (optional tab) | `ImportFragment` | **Native Small** under the import card | **Done** |
 | Banner above bottom panel | `MainActivity` | **None** | **Skipped** — too close to mini player and tabs |
@@ -113,9 +115,9 @@ Native ads sit in the browse content. They do not cover Play / Next or the tab i
 
 | Screen | File | Ad | Status |
 |---|---|---|---|
-| Album detail | `AlbumDetailScreen` | **Native Medium** between Play All and the song list | **Done** |
+| Album detail | `AlbumDetailScreen` | **Native Medium** between Play All and the song list, only when songs are listed | **Done** |
 | Artist detail | `AlbumDetailScreen` (artist mode) | Same as Album detail | **Done** |
-| Playlist detail | `PlaylistDetailScreen` | **Native Small** under the header | **Done** |
+| Playlist detail | `PlaylistDetailScreen` | **Native Small** under the header, only when the playlist has songs | **Done** |
 | Queue dialog | `PlayerDialogs.showQueue()` | **None** | **Do not** |
 | Song options sheet | `SongDialogs` | **None** | **Do not** |
 | Add to playlist dialog | `SongDialogs.showAddToPlaylist` | **None** | **Do not** |
@@ -143,13 +145,13 @@ Rewarded ads are not added. Basic play stays free.
 |---|---|---|---|
 | Side drawer | `DrawerScreen` | **Native Drawer** under the logo, above Home | **Done** |
 | Mp3 cutter menu | `CutterActivity` menu | **Native Medium** under Songs / Album / Playlist / Artist | **Done** |
-| Cutter song / album / playlist / artist lists | `CutterActivity` lists | **Native Small** at the top | **Done** |
+| Cutter song / album / playlist / artist lists | `CutterActivity` lists | **Native Small** at the top, only when the list has items | **Done** |
 | Cutter editor (waveform) | `CutterActivity` editor | **None** | **Do not** |
 | Save File dialog | cutter save dialog | **None** | **Do not** |
-| My Creation list | `CutterActivity` creations | **Native Small** at the top | **Done** |
+| My Creation list | `CutterActivity` creations | **Native Small** at the top, only when clips are listed | **Done** |
 | After Done → clip saved | after save succeeds | **Interstitial**, then My Creation | **Done** (wired; same manager as Equalizer) |
 | Equalizer | `EqualizerActivity` | **None** on the screen. **Interstitial when leaving** | **Done** |
-| Settings main | `SettingsActivity` MAIN | **Native Medium** at the bottom of the scroll | **Done** |
+| Settings main | `SettingsActivity` MAIN | **Native Medium** fixed at the bottom, outside the scroll | **Done** |
 | Look and feel | LOOK | **None** | **Do not** |
 | Now playing settings | NOW_PLAYING | **None** | **Do not** |
 | Audio | AUDIO | **None** | **Do not** |
@@ -230,7 +232,8 @@ Not used. Add it only for an extra optional feature. Keep normal Music / Rington
 
 - [ ] Real AdMob App ID and unit IDs in `ads.xml` (not test IDs)
 - [ ] `AndroidManifest.xml` still points to `@string/admob_app_id`
-- [ ] Consent form (UMP) if required in your countries
+- [x] Consent form (UMP) on splash
+- [ ] Publish a GDPR / privacy message in AdMob for the real app ID before release
 - [ ] Privacy policy URL mentions AdMob
 - [ ] Play Console Data safety: ads / device IDs
 - [x] Test on a real phone: Splash → App Open → Intro native → Home
@@ -250,6 +253,7 @@ Not used. Add it only for an extra optional feature. Keep normal Music / Rington
 | Songs / Playlist / Import / Playlist detail / Cutter lists / My Creation | Native Small |
 | Drawer | Native Drawer |
 | Home search | No ad while searching |
+| Empty / no-data / no-result lists | No ad until that screen has data |
 | Leaving Equalizer or saving a cutter clip | Interstitial, with a 3-minute gap |
 | Leaving Intro | No interstitial |
 | Listening: Now Playing, Lyrics, Mini player | No ads |

@@ -1,0 +1,331 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="splash_tagline">영혼을 느끼는 음악</string>
+
+    <string name="intro_title_1">음악의 세계에\n오신 것을 환영합니다</string>
+    <string name="intro_desc_1">가장 행복한 소리를 들어보세요\n지금 이 순간의 원하는 대로.</string>
+    <string name="intro_title_2">최고의 오디오</string>
+    <string name="intro_desc_2">아름답고 영감을 주는\n말을 찾으시길 바랍니다. 영혼을 채워줄 것입니다. 즐기세요!\n음악으로 세상을 바꾸세요</string>
+    <string name="intro_title_3">모든 라디오 방송국</string>
+    <string name="intro_desc_3">Radio Station으로 최고의 FM 라디오\n방송국을 듣고 좋아하는\n프로그램과 팟캐스트를 무료로 팔로우하세요</string>
+
+    <string name="intro_next">다음</string>
+    <string name="intro_skip">건너뛰기</string>
+
+    <string name="onboard_continue">계속</string>
+    <string name="language_title">언어 선택</string>
+    <string name="language_desc">앱에서 사용할 언어를 선택하세요.</string>
+    <string name="permission_title">음악 접근 허용</string>
+    <string name="permission_desc">Music Player가 이 휴대폰의 노래를 표시하고 재생하려면 접근 권한이 필요합니다.</string>
+    <string name="permission_allow">접근 허용</string>
+    <string name="permission_later">나중에</string>
+    <string name="permission_benefit_library">전체 라이브러리</string>
+    <string name="permission_benefit_library_desc">이 휴대폰의 모든 노래, 앨범, 아티스트 보기</string>
+    <string name="permission_benefit_play">제한 없이 재생</string>
+    <string name="permission_benefit_play_desc">음악, 재생목록, 미니 플레이어를 즉시 시작</string>
+    <string name="permission_benefit_privacy">이 휴대폰에만 유지</string>
+    <string name="permission_benefit_privacy_desc">노래는 음악을 표시하고 재생하기 위해서만 읽힙니다</string>
+    <string name="theme_setup_title">외관 선택</string>
+    <string name="theme_setup_desc">테마와 강조 색상을 선택하세요. 나중에 설정에서 변경할 수 있습니다.</string>
+    <string name="theme_preview_label">미리보기</string>
+    <string name="theme_preview_hint">앱이 이렇게 보입니다</string>
+    <string name="settings_language">언어</string>
+    <string name="settings_language_desc">앱 언어 변경</string>
+
+    <string name="home_greeting">안녕하세요!</string>
+    <string name="home_title_line_1">영혼을 느끼는</string>
+    <string name="home_title_line_2">음악</string>
+    <string name="home_search">검색</string>
+    <string name="home_menu">메뉴</string>
+    <string name="home_settings">설정</string>
+    <string name="home_top_artists">인기 아티스트</string>
+    <string name="home_top_album">인기 앨범</string>
+    <string name="home_favourites">즐겨찾기</string>
+    <string name="home_play">재생</string>
+    <string name="home_recently_added">최근 추가됨</string>
+    <string name="home_all_songs">모든 노래</string>
+    <string name="home_search_results">검색 결과</string>
+    <string name="home_see_all">모두 보기</string>
+    <string name="home_search_clear">검색 지우기</string>
+    <string name="home_import">노래 가져오기</string>
+    <string name="home_permission_message">이 휴대폰의 노래를 보려면 음악 접근을 허용하세요.</string>
+    <string name="home_permission_allow">접근 허용</string>
+    <string name="home_no_songs">이 휴대폰에서 노래를 찾을 수 없습니다.</string>
+    <string name="home_no_results">검색과 일치하는 노래가 없습니다.</string>
+
+    <string name="songs_more">추가 옵션</string>
+    <string name="songs_sort">노래 보기 옵션</string>
+    <string name="songs_shuffle">노래 섞기</string>
+    <string name="sort_title">제목 (A–Z)</string>
+    <string name="sort_artist">아티스트 (A–Z)</string>
+    <string name="sort_recent">최근 추가됨</string>
+    <string name="song_details">세부정보</string>
+    <string name="song_share">공유</string>
+    <string name="song_details_format">아티스트: %1$s\n앨범: %2$s\n재생시간: %3$s</string>
+    <string name="close">닫기</string>
+
+    <string name="song_add_queue">재생 대기열에 추가</string>
+    <string name="song_add_playlist">재생목록에 추가</string>
+    <string name="song_go_album">앨범으로 이동</string>
+    <string name="song_go_artist">아티스트로 이동</string>
+    <string name="song_add_favourite">즐겨찾기에 추가</string>
+    <string name="song_remove_favourite">즐겨찾기에서 제거</string>
+    <string name="dismiss">닫기</string>
+    <string name="song_queued">재생 대기열에 추가됨</string>
+    <string name="song_favourited">즐겨찾기에 추가됨</string>
+    <string name="song_unfavourited">즐겨찾기에서 제거됨</string>
+    <string name="song_play_error">이 노래를 재생할 수 없습니다</string>
+    <string name="filter_clear">필터 지우기</string>
+
+    <string name="playlist_add_title">재생목록 추가</string>
+    <string name="playlist_create_new">새 재생목록 만들기</string>
+    <string name="playlist_create_title">재생목록 만들기</string>
+    <string name="playlist_name_hint">재생목록 이름 입력</string>
+    <string name="playlist_create">만들기</string>
+    <string name="playlist_cancel">취소</string>
+    <string name="playlist_added">%1$s에 추가됨</string>
+    <string name="playlist_exists">이 이름의 재생목록이 이미 있습니다</string>
+    <string name="playlist_already">이미 %1$s에 있음</string>
+
+    <string name="menu_grid_size">그리드 크기</string>
+    <string name="menu_grid_style">그리드 스타일</string>
+    <string name="menu_sort_order">정렬 순서</string>
+    <string name="menu_setting">설정</string>
+    <string name="style_normal">보통</string>
+    <string name="style_card">카드</string>
+    <string name="style_colored_card">컬러 카드</string>
+    <string name="style_circular">원형</string>
+    <string name="style_gradient">그라데이션 이미지</string>
+
+    <string name="setting_waveform">애니메이션 파형</string>
+    <string name="setting_repeat">대기열 반복</string>
+    <string name="setting_reset">보기 초기화</string>
+
+    <string name="player_play">재생</string>
+    <string name="player_pause">일시정지</string>
+    <string name="player_previous">이전 노래</string>
+    <string name="player_next">다음 노래</string>
+    <string name="player_favourite">즐겨찾기</string>
+
+    <string name="action_favourite">즐겨찾기</string>
+    <string name="action_add_playlist">재생목록 추가</string>
+    <string name="action_equalizer">이퀄라이저</string>
+    <string name="action_timer">타이머</string>
+    <string name="action_queue">대기열</string>
+    <string name="player_shuffle">셔플</string>
+    <string name="player_repeat">반복</string>
+    <string name="shuffle_on">셔플 켜짐</string>
+    <string name="shuffle_off">셔플 꺼짐</string>
+    <string name="repeat_off">반복 꺼짐</string>
+    <string name="repeat_all">전체 반복</string>
+    <string name="repeat_one">하나 반복</string>
+    <string name="tab_now_playing">지금 재생 중</string>
+    <string name="tab_lyrics">가사</string>
+    <string name="volume_down">볼륨 낮추기</string>
+    <string name="volume_up">볼륨 높이기</string>
+    <string name="setting_circular_player">원형 플레이어</string>
+
+    <string name="equalizer_enable">이퀄라이저 활성화</string>
+    <string name="equalizer_unavailable">이 기기는 이퀄라이저를 지원하지 않습니다</string>
+    <string name="equalizer_reset">초기화</string>
+    <string name="timer_off">끄기</string>
+    <string name="timer_minutes">%1$d분</string>
+    <string name="timer_end_of_song">노래 끝</string>
+    <string name="timer_set">%1$d분 후 음악이 멈춥니다</string>
+    <string name="timer_set_song">이 노래가 끝나면 음악이 멈춥니다</string>
+    <string name="timer_cleared">수면 타이머 꺼짐</string>
+    <string name="timer_remaining">%1$d분 남음</string>
+    <string name="queue_remove">대기열에서 제거</string>
+    <string name="queue_empty">대기열에 노래 없음</string>
+
+    <string name="lyrics_empty">이 노래의 가사를 찾을 수 없습니다</string>
+    <string name="lyrics_add">가사 추가</string>
+    <string name="lyrics_edit">가사 편집</string>
+    <string name="lyrics_hint">가사 또는 LRC 텍스트 붙여넣기</string>
+    <string name="lyrics_save">저장</string>
+    <string name="lyrics_language">언어</string>
+    <string name="lyrics_translate_error">가사를 번역할 수 없습니다</string>
+    <string name="lyrics_loading">가사 로딩 중…</string>
+
+    <string name="import_done">%1$d곡 가져옴</string>
+    <string name="import_failed">선택한 파일을 가져올 수 없습니다</string>
+    <string name="no_favourites">아직 즐겨찾기한 노래가 없습니다</string>
+    <string name="cutter_title">Mp3 자르기</string>
+    <string name="cutter_saving">저장 중…</string>
+    <string name="cutter_saved">Music/Music Player/Creations에 저장됨</string>
+    <string name="cutter_failed">이 노래를 자를 수 없습니다</string>
+    <string name="cutter_too_short">최소 1초 선택</string>
+    <string name="menu_now_playing">지금 재생 중</string>
+    <string name="drawer_cutter">Mp3 자르기</string>
+    <string name="drawer_remove_ads">광고 제거</string>
+    <string name="drawer_no_ads">이 앱에는 광고가 없습니다</string>
+    <string name="drawer_privacy">개인정보 처리방침</string>
+    <string name="drawer_rate">평가하기</string>
+    <string name="drawer_share">앱 공유</string>
+    <string name="drawer_share_text">%1$s로 음악을 들어보세요: %2$s</string>
+    <string name="drawer_store_unavailable">스토어를 열 수 없습니다</string>
+    <string name="drawer_nothing_playing">재생 중인 항목 없음</string>
+    <string name="drawer_tap_to_play">탭하여 재생</string>
+    <string name="privacy_body">Music Player는 이 휴대폰의 오디오 파일을 표시하고 재생하기 위해서만 읽습니다.\n\n즐겨찾기, 재생목록, 설정은 이 기기에 저장됩니다.\n\n가사를 번역하면 가사 텍스트가 온라인 번역 서비스로 전송됩니다.\n\n이 앱은 광고를 표시합니다. 동의가 필요한 국가에서는 광고가 기기 또는 광고 식별자를 사용하기 전에 스플래시 화면에서 개인정보 양식을 묻습니다.</string>
+    <string name="settings_title">설정</string>
+
+    <string name="settings_look">외관 및 테마</string>
+    <string name="settings_look_desc">앱의 테마와 색상 변경</string>
+    <string name="settings_now_playing_desc">지금 재생 화면 사용자 지정</string>
+    <string name="settings_audio">오디오</string>
+    <string name="settings_audio_desc">사운드 설정 변경 및 이퀄라이저 조정</string>
+    <string name="settings_personalizer">개인화</string>
+    <string name="settings_personalizer_desc">지금 재생 및 UI 컨트롤 사용자 지정</string>
+    <string name="settings_images">이미지</string>
+    <string name="settings_images_desc">아티스트 이미지 다운로드 설정 변경</string>
+    <string name="settings_notification">알림</string>
+    <string name="settings_notification_desc">알림 스타일 사용자 지정</string>
+    <string name="settings_backup">백업 &amp; 복원</string>
+    <string name="settings_backup_desc">설정, 재생목록 백업 및 복원</string>
+    <string name="settings_about">정보</string>
+    <string name="settings_about_desc">소셜 링크</string>
+    <string name="settings_show_artwork">앨범 아트 표시</string>
+    <string name="settings_backup_create">백업 만들기</string>
+    <string name="settings_backup_restore">백업 복원</string>
+    <string name="settings_backup_saved">백업 저장됨</string>
+    <string name="settings_backup_failed">백업을 저장할 수 없습니다</string>
+    <string name="settings_restored">백업 복원됨</string>
+    <string name="settings_restore_failed">유효한 백업 파일이 아닙니다</string>
+
+    <string name="albums_empty">이 기기에서 앨범을 찾을 수 없습니다</string>
+    <string name="albums_shuffle">앨범 섞기</string>
+    <string name="album_back">뒤로</string>
+    <string name="album_shuffle">섞기</string>
+    <string name="album_play_all">모두 재생</string>
+    <string name="album_play_next">다음에 재생</string>
+    <string name="album_add_queue">재생 대기열에 추가</string>
+    <string name="album_add_playlist">재생목록에 추가</string>
+    <string name="album_next_added">앨범이 다음에 재생됩니다</string>
+    <string name="album_songs_count">%1$d곡</string>
+    <string name="album_song_count">1곡</string>
+    <string name="album_time">시간 %1$s</string>
+    <string name="album_track_number">%1$d.</string>
+
+    <string name="sort_name">이름 (A–Z)</string>
+    <string name="sort_song_count">노래 수</string>
+    <string name="playlist_new">새 재생목록</string>
+    <string name="playlist_settings">설정</string>
+    <string name="playlist_empty">첫 재생목록 만들기</string>
+    <string name="playlist_created">%1$s 생성됨</string>
+    <string name="playlist_add_songs">노래 추가</string>
+    <string name="playlist_rename">이름 변경</string>
+    <string name="playlist_rename_title">재생목록 이름 변경</string>
+    <string name="playlist_save">저장</string>
+    <string name="playlist_delete">재생목록 삭제</string>
+    <string name="playlist_delete_confirm">%1$s 삭제?</string>
+    <string name="playlist_delete_action">삭제</string>
+    <string name="playlist_deleted">재생목록 삭제됨</string>
+    <string name="playlist_no_songs">이 재생목록에 노래 없음</string>
+    <string name="playlist_remove_song">재생목록에서 제거</string>
+    <string name="playlist_song_removed">재생목록에서 제거됨</string>
+    <string name="playlist_songs_added">%1$d곡 추가됨</string>
+    <string name="playlist_add_count">추가 (%1$d)</string>
+    <string name="playlist_all_added">모든 노래가 이미 이 재생목록에 있습니다</string>
+    <string name="playlist_reorder">노래 순서 변경</string>
+
+    <string name="artists_empty">이 기기에서 아티스트를 찾을 수 없습니다</string>
+    <string name="artists_shuffle">아티스트 섞기</string>
+    <string name="artist_next_added">아티스트의 노래가 다음에 재생됩니다</string>
+
+    <string name="nav_home">홈</string>
+    <string name="nav_songs">노래</string>
+    <string name="nav_album">앨범</string>
+    <string name="nav_playlist">재생목록</string>
+    <string name="nav_artist">아티스트</string>
+
+    <string name="ok">확인</string>
+    <string name="cancel">취소</string>
+    <string name="reset">초기화</string>
+    <string name="set">설정</string>
+    <string name="done">완료</string>
+    <string name="save">저장</string>
+    <string name="delete">삭제</string>
+
+    <string name="eq_classical">클래식</string>
+    <string name="eq_dance">댄스</string>
+    <string name="eq_pop">팝</string>
+    <string name="eq_flat">플랫</string>
+    <string name="eq_rock">록</string>
+    <string name="eq_jazz">재즈</string>
+    <string name="eq_custom">사용자 지정</string>
+    <string name="eq_bass">베이스</string>
+    <string name="eq_virtualizer">버추얼라이저</string>
+
+    <string name="cutter_my_creation">내 창작물로 이동</string>
+    <string name="cutter_creations">내 창작물</string>
+    <string name="cutter_select_song">노래 선택</string>
+    <string name="cutter_select_album">앨범 선택</string>
+    <string name="cutter_select_playlist">재생목록 선택</string>
+    <string name="cutter_select_artist">아티스트 선택</string>
+    <string name="cutter_subtitle">%1$s, %2$s</string>
+    <string name="cutter_start_label">시작</string>
+    <string name="cutter_end_label">끝</string>
+    <string name="cutter_decrease">감소</string>
+    <string name="cutter_increase">증가</string>
+    <string name="cutter_music">음악</string>
+    <string name="cutter_ringtone">벨소리</string>
+    <string name="cutter_save_file">파일 저장</string>
+    <string name="cutter_file_name">파일 이름 입력</string>
+    <string name="cutter_saved_ringtone">Ringtones/Music Player에 저장됨</string>
+    <string name="cutter_no_creations">아직 클립을 만들지 않았습니다</string>
+    <string name="cutter_no_playlists">노래가 있는 재생목록이 없습니다</string>
+    <string name="cutter_deleted">클립 삭제됨</string>
+    <string name="cutter_delete_failed">이 클립을 삭제할 수 없습니다</string>
+
+    <string name="section_theme">테마</string>
+    <string name="section_colors">색상</string>
+    <string name="section_home">홈</string>
+    <string name="section_library">라이브러리</string>
+    <string name="app_theme">앱 테마</string>
+    <string name="theme_light">밝은 흰색</string>
+    <string name="theme_dark">어두운 색</string>
+    <string name="theme_system">시스템 따르기</string>
+    <string name="accent_color">강조 색상</string>
+    <string name="accent_color_desc">테마 강조 색상, 기본값은 분홍색</string>
+
+    <string name="player_theme">재생 테마</string>
+    <string name="player_theme_normal">보통</string>
+    <string name="player_theme_circular">원형</string>
+    <string name="player_theme_full">전체</string>
+    <string name="player_theme_blur">흐림</string>
+    <string name="player_theme_card">카드</string>
+    <string name="player_volume">볼륨</string>
+
+    <string name="auto_play">자동 재생</string>
+    <string name="auto_play_desc">헤드폰을 연결하면 즉시 재생 시작</string>
+    <string name="shuffle_mode">셔플 모드</string>
+    <string name="shuffle_mode_desc">새 노래 목록을 재생하면 셔플 모드가 꺼집니다</string>
+
+    <string name="personalize">개인화</string>
+    <string name="artist_grid">아티스트 그리드</string>
+    <string name="album_grid">앨범 그리드</string>
+    <string name="artist_grid_title">아티스트 그리드</string>
+    <string name="album_grid_title">앨범 그리드</string>
+    <string name="library_categories">라이브러리 카테고리</string>
+    <string name="library_categories_title">라이브러리 카테고리</string>
+    <string name="library_categories_desc">라이브러리 카테고리의 표시 여부와 순서를 구성합니다.</string>
+    <string name="library_categories_home">설정에 접근할 수 있도록 홈이 계속 표시됩니다</string>
+
+    <string name="nav_radio">라디오</string>
+    <string name="nav_import">가져오기</string>
+    <string name="radio_live">라이브 라디오</string>
+    <string name="radio_unfavourite">즐겨찾기 제거</string>
+    <string name="import_title">음악 가져오기</string>
+    <string name="import_desc">휴대폰에서 오디오 파일을 음악 라이브러리로 복사합니다.</string>
+    <string name="import_choose">오디오 파일 선택</string>
+    <string name="import_empty">아직 가져온 노래 없음</string>
+
+    <string name="notification_channel">음악 재생</string>
+    <string name="notification_channel_desc">현재 노래와 재생 컨트롤을 표시합니다</string>
+
+    <string name="no_internet_title">인터넷 연결 없음</string>
+    <string name="no_internet_message">Wi-Fi 또는 모바일 데이터를 확인하고 다시 시도하세요.</string>
+    <string name="no_internet_retry">다시 시도</string>
+    <string name="no_internet_settings">설정 열기</string>
+    <string name="no_internet_still">아직 인터넷 연결이 없습니다</string>
+</resources>

@@ -1,0 +1,331 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="splash_tagline">Музыка, чтобы почувствовать свою душу</string>
+
+    <string name="intro_title_1">Добро пожаловать в мир\nмузыки</string>
+    <string name="intro_desc_1">Слушайте самые счастливые звуки\nв соответствии с вашими желаниями момента.</string>
+    <string name="intro_title_2">Лучшее аудио</string>
+    <string name="intro_desc_2">Надеемся, вы найдёте красивые и вдохновляющие\nслова, которые наполнят вашу душу. Наслаждайтесь!\nМузыка меняет мир</string>
+    <string name="intro_title_3">Все радиостанции</string>
+    <string name="intro_desc_3">С Radio Station вы можете слушать\nлучшие FM-радиостанции и бесплатно следить\nза любимыми шоу и подкастами</string>
+
+    <string name="intro_next">Далее</string>
+    <string name="intro_skip">Пропустить</string>
+
+    <string name="onboard_continue">Продолжить</string>
+    <string name="language_title">Выбрать язык</string>
+    <string name="language_desc">Выберите язык, который хотите использовать в приложении.</string>
+    <string name="permission_title">Разрешить доступ к музыке</string>
+    <string name="permission_desc">Music Player нужен доступ к песням на этом телефоне, чтобы показывать и воспроизводить вашу библиотеку.</string>
+    <string name="permission_allow">Разрешить доступ</string>
+    <string name="permission_later">Не сейчас</string>
+    <string name="permission_benefit_library">Вся ваша библиотека</string>
+    <string name="permission_benefit_library_desc">Просматривайте каждую песню, альбом и исполнителя на этом телефоне</string>
+    <string name="permission_benefit_play">Воспроизведение без ограничений</string>
+    <string name="permission_benefit_play_desc">Запускайте музыку, плейлисты и мини-плеер сразу</string>
+    <string name="permission_benefit_privacy">Остаётся на этом телефоне</string>
+    <string name="permission_benefit_privacy_desc">Песни читаются только для показа и воспроизведения вашей музыки</string>
+    <string name="theme_setup_title">Выберите свой стиль</string>
+    <string name="theme_setup_desc">Выберите тему и акцентный цвет. Вы можете изменить это позже в Настройках.</string>
+    <string name="theme_preview_label">ПРЕДПРОСМОТР</string>
+    <string name="theme_preview_hint">Так будет выглядеть приложение</string>
+    <string name="settings_language">Язык</string>
+    <string name="settings_language_desc">Изменить язык приложения</string>
+
+    <string name="home_greeting">Привет!</string>
+    <string name="home_title_line_1">Музыка, чтобы</string>
+    <string name="home_title_line_2">почувствовать душу</string>
+    <string name="home_search">Поиск</string>
+    <string name="home_menu">Меню</string>
+    <string name="home_settings">Настройки</string>
+    <string name="home_top_artists">Топ исполнителей</string>
+    <string name="home_top_album">Топ альбом</string>
+    <string name="home_favourites">Избранное</string>
+    <string name="home_play">Воспроизвести</string>
+    <string name="home_recently_added">Недавно добавленные</string>
+    <string name="home_all_songs">Все песни</string>
+    <string name="home_search_results">Результаты поиска</string>
+    <string name="home_see_all">Смотреть все</string>
+    <string name="home_search_clear">Очистить поиск</string>
+    <string name="home_import">Импортировать песни</string>
+    <string name="home_permission_message">Разрешите доступ к вашей музыке, чтобы увидеть песни на этом телефоне.</string>
+    <string name="home_permission_allow">Разрешить доступ</string>
+    <string name="home_no_songs">На этом телефоне не найдено песен.</string>
+    <string name="home_no_results">Нет песен, соответствующих вашему запросу.</string>
+
+    <string name="songs_more">Дополнительные параметры</string>
+    <string name="songs_sort">Параметры просмотра песен</string>
+    <string name="songs_shuffle">Перемешать песни</string>
+    <string name="sort_title">Название (A–Z)</string>
+    <string name="sort_artist">Исполнитель (A–Z)</string>
+    <string name="sort_recent">Недавно добавленные</string>
+    <string name="song_details">Подробности</string>
+    <string name="song_share">Поделиться</string>
+    <string name="song_details_format">Исполнитель: %1$s\nАльбом: %2$s\nДлительность: %3$s</string>
+    <string name="close">Закрыть</string>
+
+    <string name="song_add_queue">Добавить в очередь воспроизведения</string>
+    <string name="song_add_playlist">Добавить в плейлист</string>
+    <string name="song_go_album">Перейти к альбому</string>
+    <string name="song_go_artist">Перейти к исполнителю</string>
+    <string name="song_add_favourite">Добавить в избранное</string>
+    <string name="song_remove_favourite">Удалить из избранного</string>
+    <string name="dismiss">Скрыть</string>
+    <string name="song_queued">Добавлено в очередь воспроизведения</string>
+    <string name="song_favourited">Добавлено в избранное</string>
+    <string name="song_unfavourited">Удалено из избранного</string>
+    <string name="song_play_error">Невозможно воспроизвести эту песню</string>
+    <string name="filter_clear">Очистить фильтр</string>
+
+    <string name="playlist_add_title">Добавить плейлист</string>
+    <string name="playlist_create_new">Создать новый плейлист</string>
+    <string name="playlist_create_title">Создать плейлист</string>
+    <string name="playlist_name_hint">Введите название плейлиста</string>
+    <string name="playlist_create">Создать</string>
+    <string name="playlist_cancel">Отмена</string>
+    <string name="playlist_added">Добавлено в %1$s</string>
+    <string name="playlist_exists">Плейлист с таким названием уже существует</string>
+    <string name="playlist_already">Уже в %1$s</string>
+
+    <string name="menu_grid_size">Размер сетки</string>
+    <string name="menu_grid_style">Стиль сетки</string>
+    <string name="menu_sort_order">Порядок сортировки</string>
+    <string name="menu_setting">Настройка</string>
+    <string name="style_normal">Обычный</string>
+    <string name="style_card">Карточка</string>
+    <string name="style_colored_card">Цветная карточка</string>
+    <string name="style_circular">Круглый</string>
+    <string name="style_gradient">Градиентное изображение</string>
+
+    <string name="setting_waveform">Анимированная форма волны</string>
+    <string name="setting_repeat">Повтор очереди</string>
+    <string name="setting_reset">Сбросить вид</string>
+
+    <string name="player_play">Воспроизвести</string>
+    <string name="player_pause">Пауза</string>
+    <string name="player_previous">Предыдущая песня</string>
+    <string name="player_next">Следующая песня</string>
+    <string name="player_favourite">Избранное</string>
+
+    <string name="action_favourite">Избранное</string>
+    <string name="action_add_playlist">Добавить плейлист</string>
+    <string name="action_equalizer">Эквалайзер</string>
+    <string name="action_timer">Таймер</string>
+    <string name="action_queue">Очередь</string>
+    <string name="player_shuffle">Перемешивание</string>
+    <string name="player_repeat">Повтор</string>
+    <string name="shuffle_on">Перемешивание вкл.</string>
+    <string name="shuffle_off">Перемешивание выкл.</string>
+    <string name="repeat_off">Повтор выкл.</string>
+    <string name="repeat_all">Повторять все</string>
+    <string name="repeat_one">Повторять одну</string>
+    <string name="tab_now_playing">Сейчас играет</string>
+    <string name="tab_lyrics">Текст песни</string>
+    <string name="volume_down">Уменьшить громкость</string>
+    <string name="volume_up">Увеличить громкость</string>
+    <string name="setting_circular_player">Круглый плеер</string>
+
+    <string name="equalizer_enable">Включить эквалайзер</string>
+    <string name="equalizer_unavailable">Эквалайзер не поддерживается на этом устройстве</string>
+    <string name="equalizer_reset">Сбросить</string>
+    <string name="timer_off">Выкл.</string>
+    <string name="timer_minutes">%1$d минут</string>
+    <string name="timer_end_of_song">Конец песни</string>
+    <string name="timer_set">Музыка остановится через %1$d минут</string>
+    <string name="timer_set_song">Музыка остановится после этой песни</string>
+    <string name="timer_cleared">Таймер сна выключен</string>
+    <string name="timer_remaining">Осталось %1$d мин</string>
+    <string name="queue_remove">Удалить из очереди</string>
+    <string name="queue_empty">В очереди нет песен</string>
+
+    <string name="lyrics_empty">Текст для этой песни не найден</string>
+    <string name="lyrics_add">Добавить текст</string>
+    <string name="lyrics_edit">Редактировать текст</string>
+    <string name="lyrics_hint">Вставьте текст или LRC</string>
+    <string name="lyrics_save">Сохранить</string>
+    <string name="lyrics_language">Язык</string>
+    <string name="lyrics_translate_error">Не удалось перевести текст</string>
+    <string name="lyrics_loading">Загрузка текста…</string>
+
+    <string name="import_done">Импортировано %1$d песен</string>
+    <string name="import_failed">Не удалось импортировать выбранные файлы</string>
+    <string name="no_favourites">Пока нет избранных песен</string>
+    <string name="cutter_title">Mp3-резак</string>
+    <string name="cutter_saving">Сохранение…</string>
+    <string name="cutter_saved">Сохранено в Music/Music Player/Creations</string>
+    <string name="cutter_failed">Не удалось обрезать эту песню</string>
+    <string name="cutter_too_short">Выберите минимум 1 секунду</string>
+    <string name="menu_now_playing">Сейчас играет</string>
+    <string name="drawer_cutter">Mp3-резак</string>
+    <string name="drawer_remove_ads">Убрать рекламу</string>
+    <string name="drawer_no_ads">В этом приложении нет рекламы</string>
+    <string name="drawer_privacy">Политика конфиденциальности</string>
+    <string name="drawer_rate">Оцените нас</string>
+    <string name="drawer_share">Поделиться приложением</string>
+    <string name="drawer_share_text">Слушайте свою музыку с %1$s: %2$s</string>
+    <string name="drawer_store_unavailable">Не удалось открыть магазин</string>
+    <string name="drawer_nothing_playing">Ничего не воспроизводится</string>
+    <string name="drawer_tap_to_play">Нажмите, чтобы воспроизвести</string>
+    <string name="privacy_body">Music Player читает аудиофайлы на этом телефоне только для их отображения и воспроизведения.\n\nВаши избранные песни, плейлисты и настройки хранятся на этом устройстве.\n\nПри переводе текста песни текст отправляется в онлайн-сервис перевода.\n\nЭто приложение показывает рекламу. В странах, где требуется согласие, на экране запуска появляется форма конфиденциальности, прежде чем реклама будет использовать идентификаторы устройства или рекламы.</string>
+    <string name="settings_title">Настройки</string>
+
+    <string name="settings_look">Внешний вид и оформление</string>
+    <string name="settings_look_desc">Изменить тему и цвета приложения</string>
+    <string name="settings_now_playing_desc">Настроить экран воспроизведения</string>
+    <string name="settings_audio">Аудио</string>
+    <string name="settings_audio_desc">Изменить настройки звука и отрегулировать эквалайзер</string>
+    <string name="settings_personalizer">Персонализация</string>
+    <string name="settings_personalizer_desc">Настройте экран воспроизведения и элементы управления интерфейса</string>
+    <string name="settings_images">Изображения</string>
+    <string name="settings_images_desc">Изменить настройки загрузки изображений исполнителей</string>
+    <string name="settings_notification">Уведомления</string>
+    <string name="settings_notification_desc">Настроить стиль уведомлений</string>
+    <string name="settings_backup">Резервное копирование и восстановление</string>
+    <string name="settings_backup_desc">Создавайте резервные копии и восстанавливайте настройки, плейлисты</string>
+    <string name="settings_about">О приложении</string>
+    <string name="settings_about_desc">Социальные ссылки</string>
+    <string name="settings_show_artwork">Показывать обложку</string>
+    <string name="settings_backup_create">Создать резервную копию</string>
+    <string name="settings_backup_restore">Восстановить из копии</string>
+    <string name="settings_backup_saved">Резервная копия сохранена</string>
+    <string name="settings_backup_failed">Не удалось сохранить резервную копию</string>
+    <string name="settings_restored">Резервная копия восстановлена</string>
+    <string name="settings_restore_failed">Это недействительный файл резервной копии</string>
+
+    <string name="albums_empty">На этом устройстве не найдено альбомов</string>
+    <string name="albums_shuffle">Перемешать альбомы</string>
+    <string name="album_back">Назад</string>
+    <string name="album_shuffle">Перемешать</string>
+    <string name="album_play_all">Воспроизвести всё</string>
+    <string name="album_play_next">Воспроизвести следующим</string>
+    <string name="album_add_queue">Добавить в очередь воспроизведения</string>
+    <string name="album_add_playlist">Добавить в плейлист</string>
+    <string name="album_next_added">Альбом будет воспроизведён следующим</string>
+    <string name="album_songs_count">%1$d песен</string>
+    <string name="album_song_count">1 песня</string>
+    <string name="album_time">Время %1$s</string>
+    <string name="album_track_number">%1$d.</string>
+
+    <string name="sort_name">Название (A–Z)</string>
+    <string name="sort_song_count">Количество песен</string>
+    <string name="playlist_new">Новый плейлист</string>
+    <string name="playlist_settings">Настройки</string>
+    <string name="playlist_empty">Создайте свой первый плейлист</string>
+    <string name="playlist_created">%1$s создан</string>
+    <string name="playlist_add_songs">Добавить песни</string>
+    <string name="playlist_rename">Переименовать</string>
+    <string name="playlist_rename_title">Переименовать плейлист</string>
+    <string name="playlist_save">Сохранить</string>
+    <string name="playlist_delete">Удалить плейлист</string>
+    <string name="playlist_delete_confirm">Удалить %1$s?</string>
+    <string name="playlist_delete_action">Удалить</string>
+    <string name="playlist_deleted">Плейлист удалён</string>
+    <string name="playlist_no_songs">В этом плейлисте нет песен</string>
+    <string name="playlist_remove_song">Удалить из плейлиста</string>
+    <string name="playlist_song_removed">Удалено из плейлиста</string>
+    <string name="playlist_songs_added">Добавлено %1$d песен</string>
+    <string name="playlist_add_count">Добавить (%1$d)</string>
+    <string name="playlist_all_added">Все песни уже в этом плейлисте</string>
+    <string name="playlist_reorder">Изменить порядок песни</string>
+
+    <string name="artists_empty">На этом устройстве не найдено исполнителей</string>
+    <string name="artists_shuffle">Перемешать исполнителей</string>
+    <string name="artist_next_added">Песни исполнителя будут воспроизведены следующими</string>
+
+    <string name="nav_home">Главная</string>
+    <string name="nav_songs">Песни</string>
+    <string name="nav_album">Альбомы</string>
+    <string name="nav_playlist">Плейлист</string>
+    <string name="nav_artist">Исполнители</string>
+
+    <string name="ok">ОК</string>
+    <string name="cancel">Отмена</string>
+    <string name="reset">Сбросить</string>
+    <string name="set">Установить</string>
+    <string name="done">Готово</string>
+    <string name="save">Сохранить</string>
+    <string name="delete">Удалить</string>
+
+    <string name="eq_classical">Классика</string>
+    <string name="eq_dance">Танцевальная</string>
+    <string name="eq_pop">Поп</string>
+    <string name="eq_flat">Плоский</string>
+    <string name="eq_rock">Рок</string>
+    <string name="eq_jazz">Джаз</string>
+    <string name="eq_custom">Пользовательский</string>
+    <string name="eq_bass">Бас</string>
+    <string name="eq_virtualizer">Виртуализатор</string>
+
+    <string name="cutter_my_creation">Перейти к моим творениям</string>
+    <string name="cutter_creations">Мои творения</string>
+    <string name="cutter_select_song">Выбрать песню</string>
+    <string name="cutter_select_album">Выбрать альбом</string>
+    <string name="cutter_select_playlist">Выбрать плейлист</string>
+    <string name="cutter_select_artist">Выбрать исполнителя</string>
+    <string name="cutter_subtitle">%1$s, %2$s</string>
+    <string name="cutter_start_label">Начало</string>
+    <string name="cutter_end_label">Конец</string>
+    <string name="cutter_decrease">Уменьшить</string>
+    <string name="cutter_increase">Увеличить</string>
+    <string name="cutter_music">Музыка</string>
+    <string name="cutter_ringtone">Рингтон</string>
+    <string name="cutter_save_file">Сохранить файл</string>
+    <string name="cutter_file_name">Введите имя файла</string>
+    <string name="cutter_saved_ringtone">Сохранено в Ringtones/Music Player</string>
+    <string name="cutter_no_creations">Вы ещё не создали ни одного клипа</string>
+    <string name="cutter_no_playlists">Нет плейлистов с песнями</string>
+    <string name="cutter_deleted">Клип удалён</string>
+    <string name="cutter_delete_failed">Не удалось удалить этот клип</string>
+
+    <string name="section_theme">ТЕМА</string>
+    <string name="section_colors">ЦВЕТА</string>
+    <string name="section_home">ГЛАВНАЯ</string>
+    <string name="section_library">БИБЛИОТЕКА</string>
+    <string name="app_theme">Тема приложения</string>
+    <string name="theme_light">Ярко-белая</string>
+    <string name="theme_dark">Тёмная</string>
+    <string name="theme_system">Как в системе</string>
+    <string name="accent_color">Акцентный цвет</string>
+    <string name="accent_color_desc">Акцентный цвет темы, по умолчанию розовый</string>
+
+    <string name="player_theme">Тема воспроизведения</string>
+    <string name="player_theme_normal">Обычная</string>
+    <string name="player_theme_circular">Круглая</string>
+    <string name="player_theme_full">Полная</string>
+    <string name="player_theme_blur">Размытие</string>
+    <string name="player_theme_card">Карточка</string>
+    <string name="player_volume">Громкость</string>
+
+    <string name="auto_play">Автовоспроизведение</string>
+    <string name="auto_play_desc">Начинать воспроизведение сразу после подключения наушников</string>
+    <string name="shuffle_mode">Режим перемешивания</string>
+    <string name="shuffle_mode_desc">Режим перемешивания отключится при воспроизведении нового списка песен</string>
+
+    <string name="personalize">Персонализировать</string>
+    <string name="artist_grid">Сетка исполнителей</string>
+    <string name="album_grid">Сетка альбомов</string>
+    <string name="artist_grid_title">Сетка исполнителей</string>
+    <string name="album_grid_title">Сетка альбомов</string>
+    <string name="library_categories">Категории библиотеки</string>
+    <string name="library_categories_title">Категории библиотеки</string>
+    <string name="library_categories_desc">Настройте видимость и порядок категорий библиотеки.</string>
+    <string name="library_categories_home">Главная остаётся видимой, чтобы вы могли перейти в Настройки</string>
+
+    <string name="nav_radio">Радио</string>
+    <string name="nav_import">Импорт</string>
+    <string name="radio_live">Прямой эфир</string>
+    <string name="radio_unfavourite">Удалить из избранного</string>
+    <string name="import_title">Импорт музыки</string>
+    <string name="import_desc">Копируйте аудиофайлы с телефона в музыкальную библиотеку.</string>
+    <string name="import_choose">Выбрать аудиофайлы</string>
+    <string name="import_empty">Пока нет импортированных песен</string>
+
+    <string name="notification_channel">Воспроизведение музыки</string>
+    <string name="notification_channel_desc">Показывает текущую песню и элементы управления воспроизведением</string>
+
+    <string name="no_internet_title">Нет подключения к Интернету</string>
+    <string name="no_internet_message">Проверьте Wi-Fi или мобильные данные и повторите попытку.</string>
+    <string name="no_internet_retry">Повторить</string>
+    <string name="no_internet_settings">Открыть настройки</string>
+    <string name="no_internet_still">Всё ещё нет подключения к Интернету</string>
+</resources>

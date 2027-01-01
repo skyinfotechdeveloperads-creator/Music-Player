@@ -55,7 +55,8 @@ class AlbumDetailScreen(
     private val adapter = AlbumSongAdapter(album.songs, ::playSong, activity::showSongOptions)
     private var shownPlaying: Boolean? = null
     private var closed = false
-    private val nativeAd: NativeAdSlot? = NativeAds.show(root.findViewById(R.id.album_ad), NativeAdSize.MEDIUM)
+    private val nativeAd: NativeAdSlot? =
+        NativeAds.bind(null, root.findViewById(R.id.album_ad), NativeAdSize.MEDIUM, album.songs.isNotEmpty())
 
     private val back = object : OnBackPressedCallback(true) {
         override fun handleOnBackPressed() = close()

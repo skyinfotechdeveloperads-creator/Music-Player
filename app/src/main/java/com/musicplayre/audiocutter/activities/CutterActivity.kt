@@ -32,6 +32,7 @@ import androidx.recyclerview.widget.LinearLayoutManager
 import androidx.recyclerview.widget.RecyclerView
 import com.musicplayre.audiocutter.ads.InterstitialAdManager
 import com.musicplayre.audiocutter.ads.NativeAdSize
+import com.musicplayre.audiocutter.ads.NativeAdSlot
 import com.musicplayre.audiocutter.ads.NativeAds
 import com.musicplayre.audiocutter.adapters.CutterAdapter
 import com.musicplayre.audiocutter.adapters.CutterAdapter.Entry
@@ -77,6 +78,7 @@ class CutterActivity : com.musicplayre.audiocutter.activities.BaseActivity(),
     private val pages = mutableListOf<Page>()
     private var songs: List<com.musicplayre.audiocutter.models.Song>? = null
     private var creationsAdapter: com.musicplayre.audiocutter.adapters.CutterAdapter? = null
+    private var creationsAd: NativeAdSlot? = null
     private var creations: List<com.musicplayre.audiocutter.models.Song> = emptyList()
     private var editor: Editor? = null
 
@@ -217,7 +219,7 @@ class CutterActivity : com.musicplayre.audiocutter.activities.BaseActivity(),
             setText(empty)
             isVisible = entries.isEmpty()
         }
-        val ad = NativeAds.show(view.findViewById(R.id.cutter_ad), NativeAdSize.SMALL)
+        val ad = NativeAds.bind(null, view.findViewById(R.id.cutter_ad), NativeAdSize.SMALL, entries.isNotEmpty())
         push(Page(title, view) {
             ad?.destroy()
             onLeave()
@@ -272,8 +274,11 @@ class CutterActivity : com.musicplayre.audiocutter.activities.BaseActivity(),
         creations = emptyList()
         val view = listPage(getString(R.string.cutter_creations), adapter, emptyList(), R.string.cutter_no_creations) {
             creationsAdapter = null
+            creationsAd?.destroy()
+            creationsAd = null
         }
         view.findViewById<View>(R.id.cutter_empty).isVisible = false
+        view.findViewById<View>(R.id.cutter_ad).isVisible = false
         loadCreations()
     }
 
@@ -285,7 +290,14 @@ class CutterActivity : com.musicplayre.audiocutter.activities.BaseActivity(),
                 if (creationsAdapter !== adapter) return@post
                 creations = loaded
                 adapter.submit(loaded.map { Entry(it.title, null, listOf(it.id)) })
-                pages.lastOrNull()?.view?.findViewById<View>(R.id.cutter_empty)?.isVisible = loaded.isEmpty()
+                val page = pages.lastOrNull()?.view
+                page?.findViewById<View>(R.id.cutter_empty)?.isVisible = loaded.isEmpty()
+                creationsAd = NativeAds.bind(
+                    creationsAd,
+                    page?.findViewById(R.id.cutter_ad),
+                    NativeAdSize.SMALL,
+                    loaded.isNotEmpty()
+                )
                 onPlaybackChanged()
             }
         }

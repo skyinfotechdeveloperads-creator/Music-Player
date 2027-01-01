@@ -1,0 +1,331 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="splash_tagline">魂で感じる音楽</string>
+
+    <string name="intro_title_1">音楽の世界へ\nようこそ</string>
+    <string name="intro_desc_1">最も幸せなサウンドを聴く\nその瞬間のあなたの願いに合わせて。</string>
+    <string name="intro_title_2">最高のオーディオ</string>
+    <string name="intro_desc_2">美しく感動的な言葉に出会えることを\n願っています。魂を満たしてくれるでしょう。お楽しみください！\n音楽で世界を変える</string>
+    <string name="intro_title_3">すべてのラジオ局</string>
+    <string name="intro_desc_3">Radio Station なら最高の FM ラジオ局を\n聴くことができ、お気に入りの番組や\nポッドキャストを無料でフォローできます</string>
+
+    <string name="intro_next">次へ</string>
+    <string name="intro_skip">スキップ</string>
+
+    <string name="onboard_continue">続行</string>
+    <string name="language_title">言語を選択</string>
+    <string name="language_desc">アプリで使用する言語を選択してください。</string>
+    <string name="permission_title">音楽へのアクセスを許可</string>
+    <string name="permission_desc">Music Player はこのスマートフォンの曲を表示・再生するためにアクセスが必要です。</string>
+    <string name="permission_allow">アクセスを許可</string>
+    <string name="permission_later">後で</string>
+    <string name="permission_benefit_library">ライブラリ全体</string>
+    <string name="permission_benefit_library_desc">このスマートフォンのすべての曲、アルバム、アーティストを表示</string>
+    <string name="permission_benefit_play">制限なく再生</string>
+    <string name="permission_benefit_play_desc">音楽、プレイリスト、ミニプレーヤーをすぐに開始</string>
+    <string name="permission_benefit_privacy">このスマートフォン内に保持</string>
+    <string name="permission_benefit_privacy_desc">曲は音楽を表示・再生するためだけに読み取られます</string>
+    <string name="theme_setup_title">見た目を選択</string>
+    <string name="theme_setup_desc">テーマとアクセントカラーを選んでください。後で設定で変更できます。</string>
+    <string name="theme_preview_label">プレビュー</string>
+    <string name="theme_preview_hint">アプリはこのように表示されます</string>
+    <string name="settings_language">言語</string>
+    <string name="settings_language_desc">アプリの言語を変更</string>
+
+    <string name="home_greeting">こんにちは！</string>
+    <string name="home_title_line_1">魂で感じる</string>
+    <string name="home_title_line_2">音楽</string>
+    <string name="home_search">検索</string>
+    <string name="home_menu">メニュー</string>
+    <string name="home_settings">設定</string>
+    <string name="home_top_artists">トップアーティスト</string>
+    <string name="home_top_album">トップアルバム</string>
+    <string name="home_favourites">お気に入り</string>
+    <string name="home_play">再生</string>
+    <string name="home_recently_added">最近追加</string>
+    <string name="home_all_songs">すべての曲</string>
+    <string name="home_search_results">検索結果</string>
+    <string name="home_see_all">すべて表示</string>
+    <string name="home_search_clear">検索をクリア</string>
+    <string name="home_import">曲をインポート</string>
+    <string name="home_permission_message">このスマートフォンの曲を表示するには、音楽へのアクセスを許可してください。</string>
+    <string name="home_permission_allow">アクセスを許可</string>
+    <string name="home_no_songs">このスマートフォンに曲が見つかりません。</string>
+    <string name="home_no_results">検索に一致する曲がありません。</string>
+
+    <string name="songs_more">その他のオプション</string>
+    <string name="songs_sort">曲の表示オプション</string>
+    <string name="songs_shuffle">曲をシャッフル</string>
+    <string name="sort_title">タイトル (A–Z)</string>
+    <string name="sort_artist">アーティスト (A–Z)</string>
+    <string name="sort_recent">最近追加</string>
+    <string name="song_details">詳細</string>
+    <string name="song_share">共有</string>
+    <string name="song_details_format">アーティスト: %1$s\nアルバム: %2$s\n再生時間: %3$s</string>
+    <string name="close">閉じる</string>
+
+    <string name="song_add_queue">再生キューに追加</string>
+    <string name="song_add_playlist">プレイリストに追加</string>
+    <string name="song_go_album">アルバムへ移動</string>
+    <string name="song_go_artist">アーティストへ移動</string>
+    <string name="song_add_favourite">お気に入りに追加</string>
+    <string name="song_remove_favourite">お気に入りから削除</string>
+    <string name="dismiss">閉じる</string>
+    <string name="song_queued">再生キューに追加しました</string>
+    <string name="song_favourited">お気に入りに追加しました</string>
+    <string name="song_unfavourited">お気に入りから削除しました</string>
+    <string name="song_play_error">この曲を再生できません</string>
+    <string name="filter_clear">フィルターをクリア</string>
+
+    <string name="playlist_add_title">プレイリストを追加</string>
+    <string name="playlist_create_new">新しいプレイリストを作成</string>
+    <string name="playlist_create_title">プレイリストを作成</string>
+    <string name="playlist_name_hint">プレイリスト名を入力</string>
+    <string name="playlist_create">作成</string>
+    <string name="playlist_cancel">キャンセル</string>
+    <string name="playlist_added">%1$s に追加しました</string>
+    <string name="playlist_exists">この名前のプレイリストは既に存在します</string>
+    <string name="playlist_already">既に %1$s にあります</string>
+
+    <string name="menu_grid_size">グリッドサイズ</string>
+    <string name="menu_grid_style">グリッドスタイル</string>
+    <string name="menu_sort_order">並び順</string>
+    <string name="menu_setting">設定</string>
+    <string name="style_normal">通常</string>
+    <string name="style_card">カード</string>
+    <string name="style_colored_card">カラーカード</string>
+    <string name="style_circular">円形</string>
+    <string name="style_gradient">グラデーション画像</string>
+
+    <string name="setting_waveform">アニメーション波形</string>
+    <string name="setting_repeat">キューをリピート</string>
+    <string name="setting_reset">表示をリセット</string>
+
+    <string name="player_play">再生</string>
+    <string name="player_pause">一時停止</string>
+    <string name="player_previous">前の曲</string>
+    <string name="player_next">次の曲</string>
+    <string name="player_favourite">お気に入り</string>
+
+    <string name="action_favourite">お気に入り</string>
+    <string name="action_add_playlist">プレイリストに追加</string>
+    <string name="action_equalizer">イコライザー</string>
+    <string name="action_timer">タイマー</string>
+    <string name="action_queue">キュー</string>
+    <string name="player_shuffle">シャッフル</string>
+    <string name="player_repeat">リピート</string>
+    <string name="shuffle_on">シャッフルオン</string>
+    <string name="shuffle_off">シャッフルオフ</string>
+    <string name="repeat_off">リピートオフ</string>
+    <string name="repeat_all">すべてリピート</string>
+    <string name="repeat_one">1曲リピート</string>
+    <string name="tab_now_playing">再生中</string>
+    <string name="tab_lyrics">歌詞</string>
+    <string name="volume_down">音量を下げる</string>
+    <string name="volume_up">音量を上げる</string>
+    <string name="setting_circular_player">円形プレーヤー</string>
+
+    <string name="equalizer_enable">イコライザーを有効にする</string>
+    <string name="equalizer_unavailable">このデバイスはイコライザーをサポートしていません</string>
+    <string name="equalizer_reset">リセット</string>
+    <string name="timer_off">オフ</string>
+    <string name="timer_minutes">%1$d 分</string>
+    <string name="timer_end_of_song">曲の終了時</string>
+    <string name="timer_set">%1$d 分後に音楽が停止します</string>
+    <string name="timer_set_song">この曲の後に音楽が停止します</string>
+    <string name="timer_cleared">スリープタイマーがオフになりました</string>
+    <string name="timer_remaining">残り %1$d 分</string>
+    <string name="queue_remove">キューから削除</string>
+    <string name="queue_empty">キューに曲がありません</string>
+
+    <string name="lyrics_empty">この曲の歌詞が見つかりません</string>
+    <string name="lyrics_add">歌詞を追加</string>
+    <string name="lyrics_edit">歌詞を編集</string>
+    <string name="lyrics_hint">歌詞または LRC テキストを貼り付け</string>
+    <string name="lyrics_save">保存</string>
+    <string name="lyrics_language">言語</string>
+    <string name="lyrics_translate_error">歌詞を翻訳できませんでした</string>
+    <string name="lyrics_loading">歌詞を読み込み中…</string>
+
+    <string name="import_done">%1$d 曲をインポートしました</string>
+    <string name="import_failed">選択したファイルをインポートできませんでした</string>
+    <string name="no_favourites">お気に入りの曲はまだありません</string>
+    <string name="cutter_title">Mp3 カッター</string>
+    <string name="cutter_saving">保存中…</string>
+    <string name="cutter_saved">Music/Music Player/Creations に保存しました</string>
+    <string name="cutter_failed">この曲をカットできませんでした</string>
+    <string name="cutter_too_short">少なくとも 1 秒選択してください</string>
+    <string name="menu_now_playing">再生中</string>
+    <string name="drawer_cutter">Mp3 カッター</string>
+    <string name="drawer_remove_ads">広告を削除</string>
+    <string name="drawer_no_ads">このアプリには広告がありません</string>
+    <string name="drawer_privacy">プライバシーポリシー</string>
+    <string name="drawer_rate">評価する</string>
+    <string name="drawer_share">アプリを共有</string>
+    <string name="drawer_share_text">%1$s で音楽を聴こう: %2$s</string>
+    <string name="drawer_store_unavailable">ストアを開けませんでした</string>
+    <string name="drawer_nothing_playing">再生中のものはありません</string>
+    <string name="drawer_tap_to_play">タップして再生</string>
+    <string name="privacy_body">Music Player はこのスマートフォンのオーディオファイルを表示・再生するためだけに読み取ります。\n\nお気に入り、プレイリスト、設定はこのデバイスに保存されます。\n\n歌詞を翻訳すると、歌詞テキストがオンライン翻訳サービスに送信されます。\n\nこのアプリは広告を表示します。同意が必要な国では、広告がデバイスまたは広告識別子を使用する前に、スプラッシュ画面でプライバシーフォームが表示されます。</string>
+    <string name="settings_title">設定</string>
+
+    <string name="settings_look">外観と操作感</string>
+    <string name="settings_look_desc">アプリのテーマと色を変更</string>
+    <string name="settings_now_playing_desc">再生画面をカスタマイズ</string>
+    <string name="settings_audio">オーディオ</string>
+    <string name="settings_audio_desc">サウンド設定を変更し、イコライザーを調整</string>
+    <string name="settings_personalizer">パーソナライザー</string>
+    <string name="settings_personalizer_desc">再生画面と UI コントロールをカスタマイズ</string>
+    <string name="settings_images">画像</string>
+    <string name="settings_images_desc">アーティスト画像のダウンロード設定を変更</string>
+    <string name="settings_notification">通知</string>
+    <string name="settings_notification_desc">通知スタイルをカスタマイズ</string>
+    <string name="settings_backup">バックアップと復元</string>
+    <string name="settings_backup_desc">設定やプレイリストをバックアップ・復元</string>
+    <string name="settings_about">アプリについて</string>
+    <string name="settings_about_desc">ソーシャルリンク</string>
+    <string name="settings_show_artwork">アートワークを表示</string>
+    <string name="settings_backup_create">バックアップを作成</string>
+    <string name="settings_backup_restore">バックアップを復元</string>
+    <string name="settings_backup_saved">バックアップを保存しました</string>
+    <string name="settings_backup_failed">バックアップを保存できませんでした</string>
+    <string name="settings_restored">バックアップを復元しました</string>
+    <string name="settings_restore_failed">有効なバックアップファイルではありません</string>
+
+    <string name="albums_empty">このデバイスにアルバムが見つかりません</string>
+    <string name="albums_shuffle">アルバムをシャッフル</string>
+    <string name="album_back">戻る</string>
+    <string name="album_shuffle">シャッフル</string>
+    <string name="album_play_all">すべて再生</string>
+    <string name="album_play_next">次に再生</string>
+    <string name="album_add_queue">再生キューに追加</string>
+    <string name="album_add_playlist">プレイリストに追加</string>
+    <string name="album_next_added">アルバムが次に再生されます</string>
+    <string name="album_songs_count">%1$d 曲</string>
+    <string name="album_song_count">1 曲</string>
+    <string name="album_time">時間 %1$s</string>
+    <string name="album_track_number">%1$d.</string>
+
+    <string name="sort_name">名前 (A–Z)</string>
+    <string name="sort_song_count">曲数</string>
+    <string name="playlist_new">新しいプレイリスト</string>
+    <string name="playlist_settings">設定</string>
+    <string name="playlist_empty">最初のプレイリストを作成</string>
+    <string name="playlist_created">%1$s を作成しました</string>
+    <string name="playlist_add_songs">曲を追加</string>
+    <string name="playlist_rename">名前を変更</string>
+    <string name="playlist_rename_title">プレイリストの名前を変更</string>
+    <string name="playlist_save">保存</string>
+    <string name="playlist_delete">プレイリストを削除</string>
+    <string name="playlist_delete_confirm">%1$s を削除しますか？</string>
+    <string name="playlist_delete_action">削除</string>
+    <string name="playlist_deleted">プレイリストを削除しました</string>
+    <string name="playlist_no_songs">このプレイリストに曲がありません</string>
+    <string name="playlist_remove_song">プレイリストから削除</string>
+    <string name="playlist_song_removed">プレイリストから削除しました</string>
+    <string name="playlist_songs_added">%1$d 曲を追加しました</string>
+    <string name="playlist_add_count">追加 (%1$d)</string>
+    <string name="playlist_all_added">すべての曲は既にこのプレイリストにあります</string>
+    <string name="playlist_reorder">曲を並べ替え</string>
+
+    <string name="artists_empty">このデバイスにアーティストが見つかりません</string>
+    <string name="artists_shuffle">アーティストをシャッフル</string>
+    <string name="artist_next_added">アーティストの曲が次に再生されます</string>
+
+    <string name="nav_home">ホーム</string>
+    <string name="nav_songs">曲</string>
+    <string name="nav_album">アルバム</string>
+    <string name="nav_playlist">プレイリスト</string>
+    <string name="nav_artist">アーティスト</string>
+
+    <string name="ok">OK</string>
+    <string name="cancel">キャンセル</string>
+    <string name="reset">リセット</string>
+    <string name="set">設定</string>
+    <string name="done">完了</string>
+    <string name="save">保存</string>
+    <string name="delete">削除</string>
+
+    <string name="eq_classical">クラシック</string>
+    <string name="eq_dance">ダンス</string>
+    <string name="eq_pop">ポップ</string>
+    <string name="eq_flat">フラット</string>
+    <string name="eq_rock">ロック</string>
+    <string name="eq_jazz">ジャズ</string>
+    <string name="eq_custom">カスタム</string>
+    <string name="eq_bass">ベース</string>
+    <string name="eq_virtualizer">バーチャライザー</string>
+
+    <string name="cutter_my_creation">マイクリエーションへ</string>
+    <string name="cutter_creations">マイクリエーション</string>
+    <string name="cutter_select_song">曲を選択</string>
+    <string name="cutter_select_album">アルバムを選択</string>
+    <string name="cutter_select_playlist">プレイリストを選択</string>
+    <string name="cutter_select_artist">アーティストを選択</string>
+    <string name="cutter_subtitle">%1$s, %2$s</string>
+    <string name="cutter_start_label">開始</string>
+    <string name="cutter_end_label">終了</string>
+    <string name="cutter_decrease">減少</string>
+    <string name="cutter_increase">増加</string>
+    <string name="cutter_music">音楽</string>
+    <string name="cutter_ringtone">着信音</string>
+    <string name="cutter_save_file">ファイルを保存</string>
+    <string name="cutter_file_name">ファイル名を入力</string>
+    <string name="cutter_saved_ringtone">Ringtones/Music Player に保存しました</string>
+    <string name="cutter_no_creations">まだクリップを作成していません</string>
+    <string name="cutter_no_playlists">曲のあるプレイリストがありません</string>
+    <string name="cutter_deleted">クリップを削除しました</string>
+    <string name="cutter_delete_failed">このクリップを削除できませんでした</string>
+
+    <string name="section_theme">テーマ</string>
+    <string name="section_colors">色</string>
+    <string name="section_home">ホーム</string>
+    <string name="section_library">ライブラリ</string>
+    <string name="app_theme">アプリテーマ</string>
+    <string name="theme_light">明るい白</string>
+    <string name="theme_dark">やや暗い</string>
+    <string name="theme_system">システムに従う</string>
+    <string name="accent_color">アクセントカラー</string>
+    <string name="accent_color_desc">テーマのアクセントカラー、デフォルトはピンク</string>
+
+    <string name="player_theme">再生テーマ</string>
+    <string name="player_theme_normal">通常</string>
+    <string name="player_theme_circular">円形</string>
+    <string name="player_theme_full">フル</string>
+    <string name="player_theme_blur">ぼかし</string>
+    <string name="player_theme_card">カード</string>
+    <string name="player_volume">音量</string>
+
+    <string name="auto_play">自動再生</string>
+    <string name="auto_play_desc">ヘッドフォンを接続したらすぐに再生を開始</string>
+    <string name="shuffle_mode">シャッフルモード</string>
+    <string name="shuffle_mode_desc">新しい曲リストを再生するとシャッフルモードがオフになります</string>
+
+    <string name="personalize">パーソナライズ</string>
+    <string name="artist_grid">アーティストグリッド</string>
+    <string name="album_grid">アルバムグリッド</string>
+    <string name="artist_grid_title">アーティストグリッド</string>
+    <string name="album_grid_title">アルバムグリッド</string>
+    <string name="library_categories">ライブラリカテゴリ</string>
+    <string name="library_categories_title">ライブラリカテゴリ</string>
+    <string name="library_categories_desc">ライブラリカテゴリの表示と順序を設定します。</string>
+    <string name="library_categories_home">設定にアクセスできるよう、ホームは表示されたままです</string>
+
+    <string name="nav_radio">ラジオ</string>
+    <string name="nav_import">インポート</string>
+    <string name="radio_live">ライブラジオ</string>
+    <string name="radio_unfavourite">お気に入りから削除</string>
+    <string name="import_title">音楽をインポート</string>
+    <string name="import_desc">スマートフォンからオーディオファイルを音楽ライブラリにコピーします。</string>
+    <string name="import_choose">オーディオファイルを選択</string>
+    <string name="import_empty">インポートされた曲はまだありません</string>
+
+    <string name="notification_channel">音楽再生</string>
+    <string name="notification_channel_desc">現在の曲と再生コントロールを表示します</string>
+
+    <string name="no_internet_title">インターネット接続なし</string>
+    <string name="no_internet_message">Wi-Fi またはモバイルデータを確認して、もう一度お試しください。</string>
+    <string name="no_internet_retry">再試行</string>
+    <string name="no_internet_settings">設定を開く</string>
+    <string name="no_internet_still">まだインターネット接続がありません</string>
+</resources>

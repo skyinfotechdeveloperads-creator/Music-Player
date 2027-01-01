@@ -104,7 +104,7 @@ class PlaylistFragment : Fragment(R.layout.fragment_playlist), PlaybackListener 
 
         search = view.findViewById(R.id.playlists_search)
         search.doAfterTextChanged { showPlaylists() }
-        nativeAd = NativeAds.show(view.findViewById<FrameLayout>(R.id.playlists_ad), NativeAdSize.SMALL)
+        nativeAd = NativeAds.bind(nativeAd, view.findViewById(R.id.playlists_ad), NativeAdSize.SMALL, false)
 
         messageContainer = view.findViewById(R.id.playlists_message_container)
         message = view.findViewById(R.id.playlists_message)
@@ -264,6 +264,7 @@ class PlaylistFragment : Fragment(R.layout.fragment_playlist), PlaybackListener 
             showMessage(R.string.home_no_results)
             return
         }
+        nativeAd = NativeAds.bind(nativeAd, view?.findViewById(R.id.playlists_ad), NativeAdSize.SMALL, true)
         messageContainer.isVisible = false
         list.isVisible = true
         adapter.submit(visible.map { entry ->
@@ -275,6 +276,7 @@ class PlaylistFragment : Fragment(R.layout.fragment_playlist), PlaybackListener 
     }
 
     private fun showMessage(@StringRes text: Int, @StringRes action: Int? = null, onAction: () -> Unit = {}) {
+        nativeAd = NativeAds.bind(nativeAd, view?.findViewById(R.id.playlists_ad), NativeAdSize.SMALL, false)
         list.isVisible = false
         if (!messageContainer.isVisible) Animations.fadeIn(messageContainer)
         messageContainer.isVisible = true

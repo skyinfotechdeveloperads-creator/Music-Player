@@ -1,0 +1,331 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="splash_tagline">Musik, um deine Seele zu spüren</string>
+
+    <string name="intro_title_1">Willkommen in der Welt\nder Musik</string>
+    <string name="intro_desc_1">Höre die glücklichsten Klänge\nje nach deinen Wünschen im Moment.</string>
+    <string name="intro_title_2">Das beste Audio</string>
+    <string name="intro_desc_2">Wir hoffen, du findest schöne und inspirierende\nWorte, die deine Seele nähren. Viel Spaß!\nMusik und verändere die Welt</string>
+    <string name="intro_title_3">Alle Radiosender</string>
+    <string name="intro_desc_3">Mit Radio Station kannst du die besten\nUKW-Radiosender hören und deinen Lieblingssendungen\nund Podcasts kostenlos folgen</string>
+
+    <string name="intro_next">Weiter</string>
+    <string name="intro_skip">Überspringen</string>
+
+    <string name="onboard_continue">Weiter</string>
+    <string name="language_title">Sprache wählen</string>
+    <string name="language_desc">Wähle die Sprache, die du in der App verwenden möchtest.</string>
+    <string name="permission_title">Musikzugriff erlauben</string>
+    <string name="permission_desc">Music Player benötigt Zugriff auf die Songs auf diesem Telefon, um deine Bibliothek anzuzeigen und abzuspielen.</string>
+    <string name="permission_allow">Zugriff erlauben</string>
+    <string name="permission_later">Nicht jetzt</string>
+    <string name="permission_benefit_library">Deine gesamte Bibliothek</string>
+    <string name="permission_benefit_library_desc">Sieh dir jeden Song, jedes Album und jeden Künstler auf diesem Telefon an</string>
+    <string name="permission_benefit_play">Uneingeschränkt abspielen</string>
+    <string name="permission_benefit_play_desc">Starte Musik, Playlists und den Mini-Player sofort</string>
+    <string name="permission_benefit_privacy">Bleibt auf diesem Telefon</string>
+    <string name="permission_benefit_privacy_desc">Songs werden nur gelesen, um deine Musik anzuzeigen und abzuspielen</string>
+    <string name="theme_setup_title">Wähle dein Aussehen</string>
+    <string name="theme_setup_desc">Wähle ein Design und eine Akzentfarbe. Du kannst dies später in den Einstellungen ändern.</string>
+    <string name="theme_preview_label">VORSCHAU</string>
+    <string name="theme_preview_hint">So wird die App aussehen</string>
+    <string name="settings_language">Sprache</string>
+    <string name="settings_language_desc">App-Sprache ändern</string>
+
+    <string name="home_greeting">Hallo!</string>
+    <string name="home_title_line_1">Musik, um</string>
+    <string name="home_title_line_2">deine Seele zu spüren</string>
+    <string name="home_search">Suchen</string>
+    <string name="home_menu">Menü</string>
+    <string name="home_settings">Einstellungen</string>
+    <string name="home_top_artists">Top-Künstler</string>
+    <string name="home_top_album">Top-Album</string>
+    <string name="home_favourites">Favoriten</string>
+    <string name="home_play">Abspielen</string>
+    <string name="home_recently_added">Kürzlich hinzugefügt</string>
+    <string name="home_all_songs">Alle Songs</string>
+    <string name="home_search_results">Suchergebnisse</string>
+    <string name="home_see_all">Alle anzeigen</string>
+    <string name="home_search_clear">Suche löschen</string>
+    <string name="home_import">Songs importieren</string>
+    <string name="home_permission_message">Erlaube den Zugriff auf deine Musik, um die Songs auf diesem Telefon zu sehen.</string>
+    <string name="home_permission_allow">Zugriff erlauben</string>
+    <string name="home_no_songs">Keine Songs auf diesem Telefon gefunden.</string>
+    <string name="home_no_results">Keine Songs entsprechen deiner Suche.</string>
+
+    <string name="songs_more">Weitere Optionen</string>
+    <string name="songs_sort">Song-Ansichtsoptionen</string>
+    <string name="songs_shuffle">Songs mischen</string>
+    <string name="sort_title">Titel (A–Z)</string>
+    <string name="sort_artist">Künstler (A–Z)</string>
+    <string name="sort_recent">Kürzlich hinzugefügt</string>
+    <string name="song_details">Details</string>
+    <string name="song_share">Teilen</string>
+    <string name="song_details_format">Künstler: %1$s\nAlbum: %2$s\nDauer: %3$s</string>
+    <string name="close">Schließen</string>
+
+    <string name="song_add_queue">Zur Warteschlange hinzufügen</string>
+    <string name="song_add_playlist">Zur Playlist hinzufügen</string>
+    <string name="song_go_album">Zum Album</string>
+    <string name="song_go_artist">Zum Künstler</string>
+    <string name="song_add_favourite">Zu Favoriten hinzufügen</string>
+    <string name="song_remove_favourite">Aus Favoriten entfernen</string>
+    <string name="dismiss">Verwerfen</string>
+    <string name="song_queued">Zur Warteschlange hinzugefügt</string>
+    <string name="song_favourited">Zu Favoriten hinzugefügt</string>
+    <string name="song_unfavourited">Aus Favoriten entfernt</string>
+    <string name="song_play_error">Dieser Song kann nicht abgespielt werden</string>
+    <string name="filter_clear">Filter löschen</string>
+
+    <string name="playlist_add_title">Playlist hinzufügen</string>
+    <string name="playlist_create_new">Neue Playlist erstellen</string>
+    <string name="playlist_create_title">Playlist erstellen</string>
+    <string name="playlist_name_hint">Playlist-Namen eingeben</string>
+    <string name="playlist_create">Erstellen</string>
+    <string name="playlist_cancel">Abbrechen</string>
+    <string name="playlist_added">Zu %1$s hinzugefügt</string>
+    <string name="playlist_exists">Eine Playlist mit diesem Namen existiert bereits</string>
+    <string name="playlist_already">Bereits in %1$s</string>
+
+    <string name="menu_grid_size">Rastergröße</string>
+    <string name="menu_grid_style">Rasterstil</string>
+    <string name="menu_sort_order">Sortierreihenfolge</string>
+    <string name="menu_setting">Einstellung</string>
+    <string name="style_normal">Normal</string>
+    <string name="style_card">Karte</string>
+    <string name="style_colored_card">Farbige Karte</string>
+    <string name="style_circular">Kreisförmig</string>
+    <string name="style_gradient">Farbverlaufsbild</string>
+
+    <string name="setting_waveform">Animierte Wellenform</string>
+    <string name="setting_repeat">Warteschlange wiederholen</string>
+    <string name="setting_reset">Ansicht zurücksetzen</string>
+
+    <string name="player_play">Abspielen</string>
+    <string name="player_pause">Pause</string>
+    <string name="player_previous">Vorheriger Song</string>
+    <string name="player_next">Nächster Song</string>
+    <string name="player_favourite">Favorit</string>
+
+    <string name="action_favourite">Favorit</string>
+    <string name="action_add_playlist">Playlist hinzufügen</string>
+    <string name="action_equalizer">Equalizer</string>
+    <string name="action_timer">Timer</string>
+    <string name="action_queue">Warteschlange</string>
+    <string name="player_shuffle">Zufall</string>
+    <string name="player_repeat">Wiederholen</string>
+    <string name="shuffle_on">Zufall an</string>
+    <string name="shuffle_off">Zufall aus</string>
+    <string name="repeat_off">Wiederholen aus</string>
+    <string name="repeat_all">Alle wiederholen</string>
+    <string name="repeat_one">Eins wiederholen</string>
+    <string name="tab_now_playing">Aktuell</string>
+    <string name="tab_lyrics">Songtext</string>
+    <string name="volume_down">Lautstärke verringern</string>
+    <string name="volume_up">Lautstärke erhöhen</string>
+    <string name="setting_circular_player">Kreisförmiger Player</string>
+
+    <string name="equalizer_enable">Equalizer aktivieren</string>
+    <string name="equalizer_unavailable">Equalizer wird auf diesem Gerät nicht unterstützt</string>
+    <string name="equalizer_reset">Zurücksetzen</string>
+    <string name="timer_off">Aus</string>
+    <string name="timer_minutes">%1$d Minuten</string>
+    <string name="timer_end_of_song">Ende des Songs</string>
+    <string name="timer_set">Musik stoppt in %1$d Minuten</string>
+    <string name="timer_set_song">Musik stoppt nach diesem Song</string>
+    <string name="timer_cleared">Sleep-Timer ausgeschaltet</string>
+    <string name="timer_remaining">Noch %1$d Min.</string>
+    <string name="queue_remove">Aus Warteschlange entfernen</string>
+    <string name="queue_empty">Keine Songs in der Warteschlange</string>
+
+    <string name="lyrics_empty">Kein Songtext für diesen Song gefunden</string>
+    <string name="lyrics_add">Songtext hinzufügen</string>
+    <string name="lyrics_edit">Songtext bearbeiten</string>
+    <string name="lyrics_hint">Songtext oder LRC-Text einfügen</string>
+    <string name="lyrics_save">Speichern</string>
+    <string name="lyrics_language">Sprache</string>
+    <string name="lyrics_translate_error">Songtext konnte nicht übersetzt werden</string>
+    <string name="lyrics_loading">Songtext wird geladen…</string>
+
+    <string name="import_done">%1$d Songs importiert</string>
+    <string name="import_failed">Die ausgewählten Dateien konnten nicht importiert werden</string>
+    <string name="no_favourites">Noch keine Lieblingssongs</string>
+    <string name="cutter_title">Mp3-Schneider</string>
+    <string name="cutter_saving">Speichern…</string>
+    <string name="cutter_saved">Gespeichert in Music/Music Player/Creations</string>
+    <string name="cutter_failed">Dieser Song konnte nicht geschnitten werden</string>
+    <string name="cutter_too_short">Mindestens 1 Sekunde auswählen</string>
+    <string name="menu_now_playing">Aktuell</string>
+    <string name="drawer_cutter">Mp3-Schneider</string>
+    <string name="drawer_remove_ads">Werbung entfernen</string>
+    <string name="drawer_no_ads">Diese App hat keine Werbung</string>
+    <string name="drawer_privacy">Datenschutzerklärung</string>
+    <string name="drawer_rate">Bewerten</string>
+    <string name="drawer_share">App teilen</string>
+    <string name="drawer_share_text">Höre deine Musik mit %1$s: %2$s</string>
+    <string name="drawer_store_unavailable">Store konnte nicht geöffnet werden</string>
+    <string name="drawer_nothing_playing">Nichts wird abgespielt</string>
+    <string name="drawer_tap_to_play">Zum Abspielen tippen</string>
+    <string name="privacy_body">Music Player liest die Audiodateien auf diesem Telefon nur, um sie anzuzeigen und abzuspielen.\n\nDeine Favoriten, Playlists und Einstellungen werden auf diesem Gerät gespeichert.\n\nWenn du Songtexte übersetzt, wird der Songtext an einen Online-Übersetzungsdienst gesendet.\n\nDiese App zeigt Werbung. In Ländern, in denen eine Einwilligung erforderlich ist, fragt ein Datenschutzformular auf dem Startbildschirm, bevor Werbung Geräte- oder Werbe-IDs verwendet.</string>
+    <string name="settings_title">Einstellungen</string>
+
+    <string name="settings_look">Aussehen und Bedienung</string>
+    <string name="settings_look_desc">Design und Farben der App ändern</string>
+    <string name="settings_now_playing_desc">Aktuellen Player-Bildschirm anpassen</string>
+    <string name="settings_audio">Audio</string>
+    <string name="settings_audio_desc">Soundeinstellungen ändern und Equalizer anpassen</string>
+    <string name="settings_personalizer">Personalisierung</string>
+    <string name="settings_personalizer_desc">Aktuellen Player und UI-Steuerelemente anpassen</string>
+    <string name="settings_images">Bilder</string>
+    <string name="settings_images_desc">Einstellungen für Künstlerbild-Downloads ändern</string>
+    <string name="settings_notification">Benachrichtigung</string>
+    <string name="settings_notification_desc">Benachrichtigungsstil anpassen</string>
+    <string name="settings_backup">Sicherung &amp; Wiederherstellung</string>
+    <string name="settings_backup_desc">Einstellungen und Playlists sichern und wiederherstellen</string>
+    <string name="settings_about">Über</string>
+    <string name="settings_about_desc">Social-Links</string>
+    <string name="settings_show_artwork">Cover anzeigen</string>
+    <string name="settings_backup_create">Sicherung erstellen</string>
+    <string name="settings_backup_restore">Sicherung wiederherstellen</string>
+    <string name="settings_backup_saved">Sicherung gespeichert</string>
+    <string name="settings_backup_failed">Sicherung konnte nicht gespeichert werden</string>
+    <string name="settings_restored">Sicherung wiederhergestellt</string>
+    <string name="settings_restore_failed">Dies ist keine gültige Sicherungsdatei</string>
+
+    <string name="albums_empty">Keine Alben auf diesem Gerät gefunden</string>
+    <string name="albums_shuffle">Alben mischen</string>
+    <string name="album_back">Zurück</string>
+    <string name="album_shuffle">Mischen</string>
+    <string name="album_play_all">Alle abspielen</string>
+    <string name="album_play_next">Als Nächstes abspielen</string>
+    <string name="album_add_queue">Zur Warteschlange hinzufügen</string>
+    <string name="album_add_playlist">Zur Playlist hinzufügen</string>
+    <string name="album_next_added">Album wird als Nächstes abgespielt</string>
+    <string name="album_songs_count">%1$d Songs</string>
+    <string name="album_song_count">1 Song</string>
+    <string name="album_time">Zeit %1$s</string>
+    <string name="album_track_number">%1$d.</string>
+
+    <string name="sort_name">Name (A–Z)</string>
+    <string name="sort_song_count">Songanzahl</string>
+    <string name="playlist_new">Neue Playlist</string>
+    <string name="playlist_settings">Einstellungen</string>
+    <string name="playlist_empty">Erstelle deine erste Playlist</string>
+    <string name="playlist_created">%1$s erstellt</string>
+    <string name="playlist_add_songs">Songs hinzufügen</string>
+    <string name="playlist_rename">Umbenennen</string>
+    <string name="playlist_rename_title">Playlist umbenennen</string>
+    <string name="playlist_save">Speichern</string>
+    <string name="playlist_delete">Playlist löschen</string>
+    <string name="playlist_delete_confirm">%1$s löschen?</string>
+    <string name="playlist_delete_action">Löschen</string>
+    <string name="playlist_deleted">Playlist gelöscht</string>
+    <string name="playlist_no_songs">Keine Songs in dieser Playlist</string>
+    <string name="playlist_remove_song">Aus Playlist entfernen</string>
+    <string name="playlist_song_removed">Aus Playlist entfernt</string>
+    <string name="playlist_songs_added">%1$d Songs hinzugefügt</string>
+    <string name="playlist_add_count">Hinzufügen (%1$d)</string>
+    <string name="playlist_all_added">Alle Songs sind bereits in dieser Playlist</string>
+    <string name="playlist_reorder">Song neu anordnen</string>
+
+    <string name="artists_empty">Keine Künstler auf diesem Gerät gefunden</string>
+    <string name="artists_shuffle">Künstler mischen</string>
+    <string name="artist_next_added">Künstlersongs werden als Nächstes abgespielt</string>
+
+    <string name="nav_home">Start</string>
+    <string name="nav_songs">Songs</string>
+    <string name="nav_album">Alben</string>
+    <string name="nav_playlist">Playlist</string>
+    <string name="nav_artist">Künstler</string>
+
+    <string name="ok">OK</string>
+    <string name="cancel">Abbrechen</string>
+    <string name="reset">Zurücksetzen</string>
+    <string name="set">Festlegen</string>
+    <string name="done">Fertig</string>
+    <string name="save">Speichern</string>
+    <string name="delete">Löschen</string>
+
+    <string name="eq_classical">Klassik</string>
+    <string name="eq_dance">Dance</string>
+    <string name="eq_pop">Pop</string>
+    <string name="eq_flat">Flach</string>
+    <string name="eq_rock">Rock</string>
+    <string name="eq_jazz">Jazz</string>
+    <string name="eq_custom">Benutzerdefiniert</string>
+    <string name="eq_bass">Bass</string>
+    <string name="eq_virtualizer">Virtualizer</string>
+
+    <string name="cutter_my_creation">Zu meinen Kreationen</string>
+    <string name="cutter_creations">Meine Kreationen</string>
+    <string name="cutter_select_song">Song auswählen</string>
+    <string name="cutter_select_album">Album auswählen</string>
+    <string name="cutter_select_playlist">Playlist auswählen</string>
+    <string name="cutter_select_artist">Künstler auswählen</string>
+    <string name="cutter_subtitle">%1$s, %2$s</string>
+    <string name="cutter_start_label">Start</string>
+    <string name="cutter_end_label">Ende</string>
+    <string name="cutter_decrease">Verringern</string>
+    <string name="cutter_increase">Erhöhen</string>
+    <string name="cutter_music">Musik</string>
+    <string name="cutter_ringtone">Klingelton</string>
+    <string name="cutter_save_file">Datei speichern</string>
+    <string name="cutter_file_name">Dateinamen eingeben</string>
+    <string name="cutter_saved_ringtone">Gespeichert in Ringtones/Music Player</string>
+    <string name="cutter_no_creations">Du hast noch keine Clips erstellt</string>
+    <string name="cutter_no_playlists">Keine Playlists mit Songs</string>
+    <string name="cutter_deleted">Clip gelöscht</string>
+    <string name="cutter_delete_failed">Dieser Clip konnte nicht gelöscht werden</string>
+
+    <string name="section_theme">DESIGN</string>
+    <string name="section_colors">FARBEN</string>
+    <string name="section_home">START</string>
+    <string name="section_library">BIBLIOTHEK</string>
+    <string name="app_theme">App-Design</string>
+    <string name="theme_light">Hellweiß</string>
+    <string name="theme_dark">Eher dunkel</string>
+    <string name="theme_system">System folgen</string>
+    <string name="accent_color">Akzentfarbe</string>
+    <string name="accent_color_desc">Die Akzentfarbe des Designs, standardmäßig Rosa</string>
+
+    <string name="player_theme">Player-Design</string>
+    <string name="player_theme_normal">Normal</string>
+    <string name="player_theme_circular">Kreisförmig</string>
+    <string name="player_theme_full">Voll</string>
+    <string name="player_theme_blur">Unschärfe</string>
+    <string name="player_theme_card">Karte</string>
+    <string name="player_volume">Lautstärke</string>
+
+    <string name="auto_play">Automatische Wiedergabe</string>
+    <string name="auto_play_desc">Sofort nach dem Anschließen von Kopfhörern mit der Wiedergabe beginnen</string>
+    <string name="shuffle_mode">Zufallsmodus</string>
+    <string name="shuffle_mode_desc">Der Zufallsmodus wird beim Abspielen einer neuen Songliste deaktiviert</string>
+
+    <string name="personalize">Personalisieren</string>
+    <string name="artist_grid">Künstlerraster</string>
+    <string name="album_grid">Albumraster</string>
+    <string name="artist_grid_title">Künstlerraster</string>
+    <string name="album_grid_title">Albumraster</string>
+    <string name="library_categories">Bibliothekskategorien</string>
+    <string name="library_categories_title">Bibliothekskategorien</string>
+    <string name="library_categories_desc">Sichtbarkeit und Reihenfolge der Bibliothekskategorien konfigurieren.</string>
+    <string name="library_categories_home">Start bleibt sichtbar, damit du die Einstellungen erreichen kannst</string>
+
+    <string name="nav_radio">Radio</string>
+    <string name="nav_import">Importieren</string>
+    <string name="radio_live">Live-Radio</string>
+    <string name="radio_unfavourite">Aus Favoriten entfernen</string>
+    <string name="import_title">Musik importieren</string>
+    <string name="import_desc">Audiodateien von deinem Telefon in deine Musikbibliothek kopieren.</string>
+    <string name="import_choose">Audiodateien auswählen</string>
+    <string name="import_empty">Noch keine importierten Songs</string>
+
+    <string name="notification_channel">Musikwiedergabe</string>
+    <string name="notification_channel_desc">Zeigt den aktuellen Song und die Wiedergabesteuerung an</string>
+
+    <string name="no_internet_title">Keine Internetverbindung</string>
+    <string name="no_internet_message">Bitte überprüfe dein WLAN oder deine mobilen Daten und versuche es erneut.</string>
+    <string name="no_internet_retry">Erneut versuchen</string>
+    <string name="no_internet_settings">Einstellungen öffnen</string>
+    <string name="no_internet_still">Noch keine Internetverbindung</string>
+</resources>

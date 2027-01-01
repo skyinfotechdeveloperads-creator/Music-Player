@@ -8,12 +8,26 @@ import android.widget.TextView
 import android.widget.Toast
 import androidx.activity.ComponentActivity
 import com.musicplayre.audiocutter.R
+import com.musicplayre.audiocutter.firebase.AppRemoteConfig
 import com.musicplayre.audiocutter.ui.dialogs.OverlayDialog
 
 /** App-wide actions shared by the drawer and settings. */
 object AppActions {
 
     fun showPrivacy(activity: ComponentActivity) {
+        AppRemoteConfig.whenReady { openPrivacy(activity) }
+    }
+
+    private fun openPrivacy(activity: ComponentActivity) {
+        val url = AppRemoteConfig.privacyPolicy
+        if (url.startsWith("https://") || url.startsWith("http://")) {
+            try {
+                activity.startActivity(Intent(Intent.ACTION_VIEW, Uri.parse(url)))
+                return
+            } catch (_: ActivityNotFoundException) {
+                // Fall through to the in-app text if no browser can open the link.
+            }
+        }
         val dialog = OverlayDialog(activity, R.layout.dialog_song_details)
         val view = dialog.content
         view.layoutParams.width = (280 * activity.resources.displayMetrics.density).toInt()

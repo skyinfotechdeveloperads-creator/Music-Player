@@ -1,5 +1,6 @@
 package com.musicplayre.audiocutter.activities
 
+import android.content.Context
 import android.content.Intent
 import android.content.res.ColorStateList
 import android.graphics.Color
@@ -24,6 +25,7 @@ import com.musicplayre.audiocutter.models.ThemeMode
 import com.musicplayre.audiocutter.repository.LibraryRepository
 import com.musicplayre.audiocutter.utils.Animations
 import com.musicplayre.audiocutter.utils.AppTheme
+import com.musicplayre.audiocutter.utils.Onboarding
 
 class ThemeSetupActivity : OnboardActivity() {
 
@@ -32,11 +34,19 @@ class ThemeSetupActivity : OnboardActivity() {
     private lateinit var library: LibraryRepository
     private lateinit var themes: LinearLayout
     private lateinit var accents: GridLayout
+    private var selectedMode = ThemeMode.SYSTEM
+    private var selectedAccent = 0
+    private val fromApp: Boolean
+        get() = intent?.getBooleanExtra(EXTRA_FROM_APP, false) == true
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         setContentView(R.layout.activity_theme_setup)
         library = LibraryRepository(this)
+        selectedMode = savedInstanceState?.getString(KEY_MODE)?.let { name ->
+            ThemeMode.entries.firstOrNull { it.name == name }
+        } ?: library.themeMode
+        selectedAccent = savedInstanceState?.getInt(KEY_ACCENT) ?: library.accent
         themes = findViewById(R.id.theme_choices)
         accents = findViewById(R.id.theme_accents)
         bindInsets(R.id.theme_root)
@@ -53,14 +63,29 @@ class ThemeSetupActivity : OnboardActivity() {
         val continueButton = findViewById<TextView>(R.id.theme_continue)
         Animations.pressable(continueButton)
         continueButton.setOnClickListener {
+            library.themeMode = selectedMode
+            library.accent = selectedAccent
             library.themeStepDone = true
-            startActivity(Intent(this, IntroActivity::class.java))
-            finish()
+            if (fromApp) {
+                setResult(SettingsActivity.RESULT_RELOAD)
+                finish()
+            } else {
+                startActivity(Onboarding.nextIntent(this, Onboarding.Step.THEME))
+                finish()
+            }
         }
 
         onBackPressedDispatcher.addCallback(this, object : OnBackPressedCallback(true) {
-            override fun handleOnBackPressed() = finishAffinity()
+            override fun handleOnBackPressed() {
+                if (fromApp) finish() else finishAffinity()
+            }
         })
+    }
+
+    override fun onSaveInstanceState(outState: Bundle) {
+        super.onSaveInstanceState(outState)
+        outState.putString(KEY_MODE, selectedMode.name)
+        outState.putInt(KEY_ACCENT, selectedAccent)
     }
 
 //    private fun bindLivePreview() {
@@ -77,10 +102,10 @@ class ThemeSetupActivity : OnboardActivity() {
     private fun renderThemes() {
         themes.removeAllViews()
         val inflater = LayoutInflater.from(this)
-        val accent = AppTheme.accent(this)
+        val accent = selectedAccentColor()
         ThemeMode.entries.forEach { mode ->
             val card = inflater.inflate(R.layout.item_theme_choice, themes, false)
-            val selected = library.themeMode == mode
+            val selected = selectedMode == mode
             card.layoutParams = LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1f).apply {
                 marginStart = if (mode.ordinal == 0) 0 else dp(8)
             }
@@ -94,9 +119,9 @@ class ThemeSetupActivity : OnboardActivity() {
                 if (selected) R.drawable.bg_theme_choice_selected else R.drawable.bg_theme_choice
             )
             card.setOnClickListener {
-                if (library.themeMode == mode) return@setOnClickListener
-                library.themeMode = mode
-                recreate()
+                if (selectedMode == mode) return@setOnClickListener
+                selectedMode = mode
+                renderThemes()
             }
             Animations.pressable(card, 0.96f)
             themes.addView(card)
@@ -114,8 +139,8 @@ class ThemeSetupActivity : OnboardActivity() {
         accents.removeAllViews()
         val palette = AppTheme.palette(this)
         val white = ContextCompat.getColor(this, R.color.on_accent)
-        val accent = AppTheme.accent(this)
-        val chosenFamily = library.accent / SHADES
+        val accent = selectedAccentColor()
+        val chosenFamily = selectedAccent / SHADES
         (0 until FAMILIES).forEach { family ->
             val selected = family == chosenFamily
             val swatch = FrameLayout(this).apply {
@@ -123,9 +148,11 @@ class ThemeSetupActivity : OnboardActivity() {
                 isClickable = true
                 isFocusable = true
                 setOnClickListener {
-                    val shade = library.accent % SHADES
-                    library.accent = family * SHADES + shade
-                    recreate()
+                    if (family == chosenFamily) return@setOnClickListener
+                    val shade = selectedAccent % SHADES
+                    selectedAccent = family * SHADES + shade
+                    renderThemes()
+                    renderAccents()
                 }
                 addView(
                     ImageView(this@ThemeSetupActivity).apply {
@@ -169,10 +196,19 @@ class ThemeSetupActivity : OnboardActivity() {
         }
     }
 
+    private fun selectedAccentColor(): Int =
+        AppTheme.palette(this).getOrElse(selectedAccent) { AppTheme.accent(this) }
+
     private fun dp(value: Int) = (value * resources.displayMetrics.density).toInt()
 
-    private companion object {
+    companion object {
         const val FAMILIES = 8
         const val SHADES = 4
+        const val KEY_MODE = "selected_theme"
+        const val KEY_ACCENT = "selected_accent"
+        const val EXTRA_FROM_APP = "from_app"
+
+        fun fromSettings(context: Context) =
+            Intent(context, ThemeSetupActivity::class.java).putExtra(EXTRA_FROM_APP, true)
     }
 }

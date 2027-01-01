@@ -4,6 +4,7 @@ import android.content.Context
 import android.content.Intent
 import android.os.Bundle
 import android.view.LayoutInflater
+import android.view.View
 import android.widget.ImageView
 import android.widget.LinearLayout
 import android.widget.TextView
@@ -14,6 +15,7 @@ import com.musicplayre.audiocutter.ads.NativeAdSize
 import com.musicplayre.audiocutter.repository.LibraryRepository
 import com.musicplayre.audiocutter.utils.Animations
 import com.musicplayre.audiocutter.utils.AppLocale
+import com.musicplayre.audiocutter.utils.Onboarding
 
 class LanguageActivity : OnboardActivity() {
 
@@ -48,12 +50,7 @@ class LanguageActivity : OnboardActivity() {
 
         onBackPressedDispatcher.addCallback(this, object : OnBackPressedCallback(true) {
             override fun handleOnBackPressed() {
-                if (fromApp) {
-                    if (selected != original) library.appLanguage = original
-                    finish()
-                } else {
-                    finishAffinity()
-                }
+                if (fromApp) finish() else finishAffinity()
             }
         })
     }
@@ -64,7 +61,7 @@ class LanguageActivity : OnboardActivity() {
         outState.putString(KEY_ORIGINAL, original)
     }
 
-    private fun renderLanguages() {
+    private fun renderLanguages(animate: Boolean = true) {
         list.removeAllViews()
         val inflater = LayoutInflater.from(this)
         AppLocale.languages.forEachIndexed { index, language ->
@@ -77,27 +74,31 @@ class LanguageActivity : OnboardActivity() {
             englishName.text = language.englishName
             englishName.isVisible = language.nativeName != language.englishName
             badge.text = language.code.uppercase()
-            val chosen = language.code == selected
-            row.setBackgroundResource(
-                if (chosen) R.drawable.bg_onboard_row_selected else R.drawable.bg_onboard_row
-            )
-            badge.setBackgroundResource(
-                if (chosen) R.drawable.bg_onboard_badge_selected else R.drawable.bg_onboard_badge
-            )
-            badge.setTextColor(
-                if (chosen) getColor(R.color.on_accent) else getColor(R.color.white)
-            )
-            check.isVisible = chosen
+            bindLanguageRow(row, language.code == selected)
             row.setOnClickListener {
                 if (selected == language.code) return@setOnClickListener
                 selected = language.code
-                library.appLanguage = selected
-                recreate()
+                renderLanguages(animate = false)
             }
             Animations.pressable(row, 0.98f)
             list.addView(row)
-            Animations.fadeIn(row, delay = index * 20L)
+            if (animate) Animations.fadeIn(row, delay = index * 20L)
         }
+    }
+
+    private fun bindLanguageRow(row: View, chosen: Boolean) {
+        val badge = row.findViewById<TextView>(R.id.language_badge)
+        val check = row.findViewById<ImageView>(R.id.language_check)
+        row.setBackgroundResource(
+            if (chosen) R.drawable.bg_onboard_row_selected else R.drawable.bg_onboard_row
+        )
+        badge.setBackgroundResource(
+            if (chosen) R.drawable.bg_onboard_badge_selected else R.drawable.bg_onboard_badge
+        )
+        badge.setTextColor(
+            if (chosen) getColor(R.color.on_accent) else getColor(R.color.white)
+        )
+        check.isVisible = chosen
     }
 
     private fun confirm() {
@@ -110,7 +111,7 @@ class LanguageActivity : OnboardActivity() {
             )
             finish()
         } else {
-            startActivity(Intent(this, PermissionActivity::class.java))
+            startActivity(Onboarding.nextIntent(this, Onboarding.Step.LANGUAGE))
             finish()
         }
     }

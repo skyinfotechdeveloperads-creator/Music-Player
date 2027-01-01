@@ -65,6 +65,9 @@ class SettingsActivity : BaseActivity() {
     private val restoreLauncher = registerForActivityResult(ActivityResultContracts.OpenDocument()) {
         it?.let(::readBackup)
     }
+    private val themeLauncher = registerForActivityResult(ActivityResultContracts.StartActivityForResult()) {
+        if (it.resultCode == RESULT_RELOAD) applyThemeChange()
+    }
 
     private val backToMain = object : OnBackPressedCallback(false) {
         override fun handleOnBackPressed() = open(Page.MAIN)
@@ -155,7 +158,9 @@ class SettingsActivity : BaseActivity() {
         add(R.drawable.ic_language, R.string.settings_language, R.string.settings_language_desc) {
             startActivity(LanguageActivity.fromSettings(this))
         }
-        add(R.drawable.ic_setting_look, R.string.settings_look, R.string.settings_look_desc) { open(Page.LOOK) }
+        add(R.drawable.ic_setting_look, R.string.settings_look, R.string.settings_look_desc) {
+            themeLauncher.launch(ThemeSetupActivity.fromSettings(this))
+        }
         add(R.drawable.ic_setting_now_playing, R.string.tab_now_playing, R.string.settings_now_playing_desc) { open(Page.NOW_PLAYING) }
         add(R.drawable.ic_setting_audio, R.string.settings_audio, R.string.settings_audio_desc) { open(Page.AUDIO) }
         add(R.drawable.ic_setting_personalizer, R.string.settings_personalizer, R.string.settings_personalizer_desc) { open(Page.PERSONALIZE) }

@@ -8,5 +8,12 @@
   "admob_app_open_id": "ca-app-pub-3940256099942544/9257395921",
   "admob_native_id": "ca-app-pub-3940256099942544/2247696110",
   "admob_banner_id": "ca-app-pub-3940256099942544/6300978111",
-  "admob_interstitial_id": "ca-app-pub-3940256099942544/1033173712"
+  "admob_interstitial_id": "ca-app-pub-3940256099942544/1033173712",
+  "isLanguageShow": true,
+  "isThemeShow": true,
+  "isPermissionShow": true,
+  "Intro1Show": true,
+  "Intro2Show": true,
+  "Intro3Show": true,
+  "privacy_policy": ""
 }

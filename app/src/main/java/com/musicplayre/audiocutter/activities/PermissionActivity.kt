@@ -1,6 +1,5 @@
 package com.musicplayre.audiocutter.activities
 
-import android.content.Intent
 import android.os.Bundle
 import android.view.View
 import android.widget.ImageView
@@ -12,6 +11,7 @@ import com.musicplayre.audiocutter.R
 import com.musicplayre.audiocutter.repository.LibraryRepository
 import com.musicplayre.audiocutter.utils.Animations
 import com.musicplayre.audiocutter.utils.AudioPermission
+import com.musicplayre.audiocutter.utils.Onboarding
 
 class PermissionActivity : OnboardActivity() {
 
@@ -70,7 +70,7 @@ class PermissionActivity : OnboardActivity() {
 
     private fun openTheme() {
         LibraryRepository(this).permissionStepDone = true
-        startActivity(Intent(this, ThemeSetupActivity::class.java))
+        startActivity(Onboarding.nextIntent(this, Onboarding.Step.PERMISSION))
         finish()
     }
 }

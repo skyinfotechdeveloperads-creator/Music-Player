@@ -13,6 +13,7 @@ import androidx.activity.SystemBarStyle
 import androidx.appcompat.app.AppCompatActivity
 import androidx.appcompat.app.AppCompatDelegate
 import androidx.core.view.children
+import androidx.core.view.isVisible
 import androidx.core.view.ViewCompat
 import androidx.core.view.WindowInsetsCompat
 import androidx.viewpager2.widget.ViewPager2
@@ -23,6 +24,7 @@ import com.musicplayre.audiocutter.models.IntroPage
 import com.musicplayre.audiocutter.R
 import com.musicplayre.audiocutter.utils.AppLocale
 import com.musicplayre.audiocutter.utils.AppTheme
+import com.musicplayre.audiocutter.utils.Onboarding
 
 class IntroActivity : AppCompatActivity() {
     private lateinit var pager: ViewPager2
@@ -30,7 +32,7 @@ class IntroActivity : AppCompatActivity() {
     private lateinit var indicators: LinearLayout
     private lateinit var nativeAds: NativeAdSlot
 
-    private val pages = IntroPage.pages
+    private val pages = Onboarding.introPages()
 
     override fun attachBaseContext(newBase: Context) {
         delegate.localNightMode = AppCompatDelegate.MODE_NIGHT_YES
@@ -45,6 +47,10 @@ class IntroActivity : AppCompatActivity() {
             navigationBarStyle = SystemBarStyle.dark(Color.TRANSPARENT)
         )
         setContentView(R.layout.activity_intro)
+        if (pages.isEmpty()) {
+            openHome()
+            return
+        }
 
         pager = findViewById(R.id.intro_pager)
         nextButton = findViewById(R.id.intro_next)
@@ -97,6 +103,7 @@ class IntroActivity : AppCompatActivity() {
         skipButton.setTextSize(TypedValue.COMPLEX_UNIT_PX, IntroPage.scale(25f, width))
 
         indicators.children.forEachIndexed { index, indicator ->
+            indicator.isVisible = index < pages.size
             indicator.layoutParams = (indicator.layoutParams as LinearLayout.LayoutParams).apply {
                 this.width = px(5f)
                 height = px(21f)
@@ -114,7 +121,7 @@ class IntroActivity : AppCompatActivity() {
     }
 
     override fun onDestroy() {
-        nativeAds.destroy()
+        if (::nativeAds.isInitialized) nativeAds.destroy()
         super.onDestroy()
     }
 

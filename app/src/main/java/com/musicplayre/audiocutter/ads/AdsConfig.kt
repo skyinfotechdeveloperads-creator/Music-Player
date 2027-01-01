@@ -4,7 +4,7 @@ import android.content.Context
 import com.musicplayre.audiocutter.R
 import com.musicplayre.audiocutter.firebase.AppRemoteConfig
 
-/** Ad settings. The AdMob app ID stays in ads.xml; unit IDs come from the JSON config. */
+/** Ad settings. The AdMob app ID stays in ads.xml; unit IDs come from the normal_user or paid_user JSON. */
 object AdsConfig {
 
     val ENABLED: Boolean

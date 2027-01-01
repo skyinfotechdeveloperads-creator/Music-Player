@@ -16,6 +16,7 @@ import com.musicplayre.audiocutter.ads.AdsManager
 import com.musicplayre.audiocutter.ads.AppOpenAdManager
 import com.musicplayre.audiocutter.ads.ConsentManager
 import com.musicplayre.audiocutter.ads.InterstitialAdManager
+import com.musicplayre.audiocutter.firebase.AppRemoteConfig
 import com.musicplayre.audiocutter.network.NetworkMonitor
 import com.musicplayre.audiocutter.utils.AppLocale
 import com.musicplayre.audiocutter.utils.AppTheme
@@ -167,8 +168,11 @@ class SplashActivity : AppCompatActivity() {
 
     private fun openNext() {
         state = State.LEFT
-        startActivity(Intent(this, Onboarding.nextAfterSplash(this)))
-        finish()
+        AppRemoteConfig.whenReady {
+            if (isFinishing) return@whenReady
+            startActivity(Intent(this, Onboarding.nextAfterSplash(this)))
+            finish()
+        }
     }
 
     private companion object {

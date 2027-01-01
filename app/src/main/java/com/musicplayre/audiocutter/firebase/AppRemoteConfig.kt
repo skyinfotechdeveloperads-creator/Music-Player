@@ -10,10 +10,11 @@ import com.musicplayre.audiocutter.R
 import com.musicplayre.audiocutter.ads.NativeAdSize
 import org.json.JSONObject
 
-/** Reads ad IDs and flags from one Remote Config JSON value. */
+/** Loads the JSON config that matches the install type: normal_user or paid_user. */
 object AppRemoteConfig {
 
-    const val ADS_CONFIG = "ads_config"
+    const val NORMAL_USER = "normal_user"
+    const val PAID_USER = "paid_user"
 
     private const val FETCH_TIMEOUT_MS = 8_000L
 
@@ -22,26 +23,39 @@ object AppRemoteConfig {
     private val readyListeners = mutableListOf<() -> Unit>()
     private var fetching = false
     private var fetched = false
+    private var referrerReady = false
+    private var configReady = false
     private var ads = AdsJson()
+    private var normalJson = ""
+    private var paidJson = ""
 
     fun initialize(context: Context) {
         val debug = context.applicationInfo.flags and ApplicationInfo.FLAG_DEBUGGABLE != 0
-        val defaultJson = context.resources.openRawResource(R.raw.ads_config)
-            .bufferedReader()
-            .use { it.readText() }
-        ads = parse(defaultJson, ads)
+        normalJson = readRaw(context, R.raw.normal_user)
+        paidJson = readRaw(context, R.raw.paid_user)
+        ads = parse(normalJson, ads)
+        InstallReferrer.resolve(context) {
+            referrerReady = true
+            applyRemote()
+            tryMarkReady()
+        }
         remoteConfig.setConfigSettingsAsync(
             remoteConfigSettings {
                 minimumFetchIntervalInSeconds = if (debug) 0 else 3_600
             }
         )
-        remoteConfig.setDefaultsAsync(mapOf(ADS_CONFIG to defaultJson)).addOnCompleteListener {
+        remoteConfig.setDefaultsAsync(
+            mapOf(
+                NORMAL_USER to normalJson,
+                PAID_USER to paidJson
+            )
+        ).addOnCompleteListener {
             applyRemote()
             fetch()
         }
     }
 
-    /** Runs [onReady] after Remote Config is fetched, or after a short timeout. */
+    /** Runs [onReady] after the user type and Remote Config are ready, or after a short timeout. */
     fun whenReady(onReady: () -> Unit) {
         if (fetched) {
             onReady()
@@ -50,10 +64,15 @@ object AppRemoteConfig {
         readyListeners += onReady
         fetch()
         handler.postDelayed({
+            referrerReady = true
+            configReady = true
             applyRemote()
             markReady()
         }, FETCH_TIMEOUT_MS)
     }
+
+    val userType: UserType
+        get() = InstallReferrer.userType
 
     val adsEnabled: Boolean
         get() = ads.adsEnabled
@@ -82,13 +101,42 @@ object AppRemoteConfig {
 
     fun interstitialId(fallback: String): String = adId(ads.interstitialId, fallback)
 
+    val isLanguageShow: Boolean
+        get() = ads.isLanguageShow
+
+    val isThemeShow: Boolean
+        get() = ads.isThemeShow
+
+    val isPermissionShow: Boolean
+        get() = ads.isPermissionShow
+
+    val intro1Show: Boolean
+        get() = ads.intro1Show
+
+    val intro2Show: Boolean
+        get() = ads.intro2Show
+
+    val intro3Show: Boolean
+        get() = ads.intro3Show
+
+    val anyIntroShow: Boolean
+        get() = intro1Show || intro2Show || intro3Show
+
+    val privacyPolicy: String
+        get() = ads.privacyPolicy
+
     private fun fetch() {
         if (fetched || fetching) return
         fetching = true
         remoteConfig.fetchAndActivate().addOnCompleteListener {
+            configReady = true
             applyRemote()
-            markReady()
+            tryMarkReady()
         }
+    }
+
+    private fun tryMarkReady() {
+        if (referrerReady && configReady) markReady()
     }
 
     private fun markReady() {
@@ -102,7 +150,9 @@ object AppRemoteConfig {
     }
 
     private fun applyRemote() {
-        val json = runCatching { remoteConfig.getString(ADS_CONFIG) }.getOrDefault("")
+        val key = InstallReferrer.userType.key
+        val fallbackJson = if (key == PAID_USER) paidJson else normalJson
+        val json = runCatching { remoteConfig.getString(key) }.getOrDefault("").ifBlank { fallbackJson }
         if (json.isNotBlank()) ads = parse(json, ads)
     }
 
@@ -121,7 +171,14 @@ object AppRemoteConfig {
             appOpenId = obj.optString("admob_app_open_id", fallback.appOpenId),
             nativeId = obj.optString("admob_native_id", fallback.nativeId),
             bannerId = obj.optString("admob_banner_id", fallback.bannerId),
-            interstitialId = obj.optString("admob_interstitial_id", fallback.interstitialId)
+            interstitialId = obj.optString("admob_interstitial_id", fallback.interstitialId),
+            isLanguageShow = obj.optBoolean("isLanguageShow", fallback.isLanguageShow),
+            isThemeShow = obj.optBoolean("isThemeShow", fallback.isThemeShow),
+            isPermissionShow = obj.optBoolean("isPermissionShow", fallback.isPermissionShow),
+            intro1Show = obj.optBoolean("Intro1Show", fallback.intro1Show),
+            intro2Show = obj.optBoolean("Intro2Show", fallback.intro2Show),
+            intro3Show = obj.optBoolean("Intro3Show", fallback.intro3Show),
+            privacyPolicy = obj.optString("privacy_policy", fallback.privacyPolicy).trim()
         )
     }.getOrDefault(fallback)
 
@@ -129,6 +186,9 @@ object AppRemoteConfig {
         val id = value.trim()
         return if (id.startsWith("ca-app-pub-")) id else fallback
     }
+
+    private fun readRaw(context: Context, id: Int): String =
+        context.resources.openRawResource(id).bufferedReader().use { it.readText() }
 
     private data class AdsJson(
         val adsEnabled: Boolean = true,
@@ -139,6 +199,13 @@ object AppRemoteConfig {
         val appOpenId: String = "",
         val nativeId: String = "",
         val bannerId: String = "",
-        val interstitialId: String = ""
+        val interstitialId: String = "",
+        val isLanguageShow: Boolean = true,
+        val isThemeShow: Boolean = true,
+        val isPermissionShow: Boolean = true,
+        val intro1Show: Boolean = true,
+        val intro2Show: Boolean = true,
+        val intro3Show: Boolean = true,
+        val privacyPolicy: String = ""
     )
 }

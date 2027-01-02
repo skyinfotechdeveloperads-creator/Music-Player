@@ -328,4 +328,9 @@
     <string name="no_internet_retry">Tekrar dene</string>
     <string name="no_internet_settings">Ayarları aç</string>
     <string name="no_internet_still">Hâlâ internet bağlantısı yok</string>
+
+    <string name="exit_title">Uygulamadan çıkılsın mı?</string>
+    <string name="exit_message">Music Player\'dan çıkmak istediğinize emin misiniz?</string>
+    <string name="exit_stay">Kal</string>
+    <string name="exit_leave">Çık</string>
 </resources>

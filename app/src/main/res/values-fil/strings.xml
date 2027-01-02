@@ -328,4 +328,9 @@
     <string name="no_internet_retry">Subukang muli</string>
     <string name="no_internet_settings">Buksan ang Settings</string>
     <string name="no_internet_still">Wala pa ring koneksyon sa internet</string>
+
+    <string name="exit_title">Lumabas sa app?</string>
+    <string name="exit_message">Sigurado ka bang gusto mong umalis sa Music Player?</string>
+    <string name="exit_stay">Manatili</string>
+    <string name="exit_leave">Lumabas</string>
 </resources>

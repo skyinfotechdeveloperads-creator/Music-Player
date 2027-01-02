@@ -328,4 +328,9 @@
     <string name="no_internet_retry">पुनः प्रयास करें</string>
     <string name="no_internet_settings">सेटिंग्स खोलें</string>
     <string name="no_internet_still">अभी भी इंटरनेट कनेक्शन नहीं</string>
+
+    <string name="exit_title">ऐप बंद करें?</string>
+    <string name="exit_message">क्या आप Music Player से बाहर निकलना चाहते हैं?</string>
+    <string name="exit_stay">रुकें</string>
+    <string name="exit_leave">बाहर निकलें</string>
 </resources>

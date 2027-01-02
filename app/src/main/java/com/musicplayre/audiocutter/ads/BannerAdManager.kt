@@ -24,6 +24,7 @@ object BannerAdManager {
         val adView = AdView(activity).apply {
             setAdSize(AdSize.getCurrentOrientationAnchoredAdaptiveBannerAdSize(activity, widthDp.toInt()))
             adUnitId = AdsConfig.bannerId(activity)
+            onPaidEventListener = AdImpressions.listener(activity, "banner", adUnitId) { responseInfo }
             adListener = object : AdListener() {
                 override fun onAdFailedToLoad(error: LoadAdError) {
                     Log.w(TAG, "Banner failed to load: ${error.message}")

@@ -328,4 +328,9 @@
     <string name="no_internet_retry">Prøv igen</string>
     <string name="no_internet_settings">Åbn Indstillinger</string>
     <string name="no_internet_still">Stadig ingen internetforbindelse</string>
+
+    <string name="exit_title">Afslut appen?</string>
+    <string name="exit_message">Er du sikker på, at du vil forlade Music Player?</string>
+    <string name="exit_stay">Bliv</string>
+    <string name="exit_leave">Afslut</string>
 </resources>

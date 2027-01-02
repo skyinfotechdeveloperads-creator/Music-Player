@@ -328,4 +328,9 @@
     <string name="no_internet_retry">Erneut versuchen</string>
     <string name="no_internet_settings">Einstellungen öffnen</string>
     <string name="no_internet_still">Noch keine Internetverbindung</string>
+
+    <string name="exit_title">App verlassen?</string>
+    <string name="exit_message">Möchtest du Music Player wirklich verlassen?</string>
+    <string name="exit_stay">Bleiben</string>
+    <string name="exit_leave">Verlassen</string>
 </resources>

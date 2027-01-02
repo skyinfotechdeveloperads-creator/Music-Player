@@ -43,7 +43,7 @@ object Onboarding {
         if (after < Step.THEME && AppRemoteConfig.isThemeShow && !library.themeStepDone) {
             return ThemeSetupActivity::class.java
         }
-        if (after < Step.INTRO && introPages().isNotEmpty()) {
+        if (after < Step.INTRO && !library.introStepDone && introPages().isNotEmpty()) {
             return IntroActivity::class.java
         }
         return MainActivity::class.java

@@ -24,6 +24,17 @@ object InstallReferrer {
     private const val KEY_TYPE = "user_type"
     private const val KEY_RAW = "referrer"
     private const val TIMEOUT_MS = 5_000L
+    private val MARKETING_KEYS = setOf(
+        "utm_campaign",
+        "utm_content",
+        "utm_term",
+        "gclid",
+        "gbraid",
+        "wbraid",
+        "fbclid",
+        "ttclid",
+        "msclkid"
+    )
 
     private val handler = Handler(Looper.getMainLooper())
     private val waiting = mutableListOf<() -> Unit>()
@@ -122,19 +133,40 @@ object InstallReferrer {
     private fun typeOf(key: String): UserType =
         if (key == UserType.PAID.key) UserType.PAID else UserType.NORMAL
 
-    /** Organic Play installs stay normal. Every other campaign or marketing referrer is paid. */
+    /** Organic Play installs stay normal. Campaign, click IDs, and other marketing referrers are paid. */
     internal fun classify(raw: String): UserType {
-        val decoded = Uri.decode(raw).trim().lowercase()
+        val decoded = decodeReferrer(raw)
         if (decoded.isEmpty()) return UserType.NORMAL
-        val params = decoded.split("&").mapNotNull { part ->
-            val bits = part.split("=", limit = 2)
-            if (bits.size == 2) bits[0] to bits[1] else null
-        }.toMap()
+        val params = parseParams(decoded)
+        if (MARKETING_KEYS.any { present(params[it]) }) return UserType.PAID
         val source = params["utm_source"].orEmpty()
         val medium = params["utm_medium"].orEmpty()
         val organic = medium == "organic" ||
             source == "google-play" && (medium.isEmpty() || medium == "organic") ||
-            source == "(not set)" && (medium.isEmpty() || medium == "(not set)" || medium == "organic")
+            source == "(not set)" && (medium.isEmpty() || medium == "(not set)" || medium == "organic") ||
+            source.isEmpty() && medium.isEmpty()
         return if (organic) UserType.NORMAL else UserType.PAID
+    }
+
+    private fun decodeReferrer(raw: String): String {
+        var value = raw.trim()
+        repeat(2) {
+            val next = Uri.decode(value).trim()
+            if (next == value) return@repeat
+            value = next
+        }
+        val query = value.substringAfter('?', value)
+        return query.lowercase()
+    }
+
+    private fun parseParams(decoded: String): Map<String, String> =
+        decoded.split("&").mapNotNull { part ->
+            val bits = part.split("=", limit = 2)
+            if (bits.size == 2) bits[0].trim() to bits[1].trim() else null
+        }.toMap()
+
+    private fun present(value: String?): Boolean {
+        val text = value.orEmpty().trim()
+        return text.isNotEmpty() && text != "(not set)" && text != "not set" && text != "null"
     }
 }

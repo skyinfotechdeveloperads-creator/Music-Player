@@ -36,6 +36,8 @@ object InterstitialAdManager {
                 object : InterstitialAdLoadCallback() {
                     override fun onAdLoaded(loaded: InterstitialAd) {
                         loading = false
+                        loaded.onPaidEventListener =
+                            AdImpressions.listener(app, "interstitial", loaded.adUnitId) { loaded.responseInfo }
                         ad = loaded
                     }
 

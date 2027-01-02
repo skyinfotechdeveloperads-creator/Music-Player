@@ -328,4 +328,9 @@
     <string name="no_internet_retry">重试</string>
     <string name="no_internet_settings">打开设置</string>
     <string name="no_internet_still">仍然没有互联网连接</string>
+
+    <string name="exit_title">退出应用？</string>
+    <string name="exit_message">确定要离开 Music Player 吗？</string>
+    <string name="exit_stay">留下</string>
+    <string name="exit_leave">退出</string>
 </resources>

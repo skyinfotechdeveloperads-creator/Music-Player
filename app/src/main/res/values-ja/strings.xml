@@ -328,4 +328,9 @@
     <string name="no_internet_retry">再試行</string>
     <string name="no_internet_settings">設定を開く</string>
     <string name="no_internet_still">まだインターネット接続がありません</string>
+
+    <string name="exit_title">アプリを終了しますか？</string>
+    <string name="exit_message">Music Player を終了してもよろしいですか？</string>
+    <string name="exit_stay">残る</string>
+    <string name="exit_leave">終了</string>
 </resources>

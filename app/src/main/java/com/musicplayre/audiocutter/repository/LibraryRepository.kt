@@ -255,6 +255,10 @@ class LibraryRepository(context: Context) {
         get() = prefs.getBoolean(KEY_THEME_STEP, false)
         set(value) = prefs.edit { putBoolean(KEY_THEME_STEP, value) }
 
+    var introStepDone: Boolean
+        get() = prefs.getBoolean(KEY_INTRO_STEP, false)
+        set(value) = prefs.edit { putBoolean(KEY_INTRO_STEP, value) }
+
     var artworkEnabled: Boolean
         get() = prefs.getBoolean(KEY_ARTWORK, true)
         set(value) = prefs.edit { putBoolean(KEY_ARTWORK, value) }
@@ -354,6 +358,7 @@ class LibraryRepository(context: Context) {
         const val KEY_LANGUAGE_CHOSEN = "language_chosen"
         const val KEY_PERMISSION_STEP = "permission_step"
         const val KEY_THEME_STEP = "theme_step"
+        const val KEY_INTRO_STEP = "intro_step"
         const val BACKUP_ID = "music_player_backup"
 
         fun savedLanguage(context: Context): String {

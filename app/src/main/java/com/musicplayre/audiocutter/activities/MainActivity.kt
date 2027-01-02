@@ -32,6 +32,7 @@ import com.musicplayre.audiocutter.repository.LibraryRepository
 import com.musicplayre.audiocutter.repository.SongRepository
 import com.musicplayre.audiocutter.ui.components.BottomNavTab
 import com.musicplayre.audiocutter.ui.components.MiniPlayer
+import com.musicplayre.audiocutter.ui.dialogs.ExitDialog
 import com.musicplayre.audiocutter.ui.dialogs.PlayerDialogs
 import com.musicplayre.audiocutter.ui.dialogs.SongDialogs
 import com.musicplayre.audiocutter.ui.screens.AlbumDetailScreen
@@ -70,6 +71,10 @@ class MainActivity : BaseActivity(), PlaybackListener {
     private val backToHome = object : OnBackPressedCallback(false) {
         override fun handleOnBackPressed() = selectTab(homeTab)
     }
+    private val exitOnBack = object : OnBackPressedCallback(true) {
+        override fun handleOnBackPressed() = exitDialog.show()
+    }
+    private val exitDialog by lazy { ExitDialog(this) }
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
@@ -80,6 +85,7 @@ class MainActivity : BaseActivity(), PlaybackListener {
         songDialogs = SongDialogs(this, library)
         MusicPlayer.init(this)
         onBackPressedDispatcher.addCallback(this, backToHome)
+        onBackPressedDispatcher.addCallback(this, exitOnBack)
         setupBottomNav()
 
         val restored = savedInstanceState?.getString(KEY_TAB)?.let { name ->
@@ -127,6 +133,7 @@ class MainActivity : BaseActivity(), PlaybackListener {
     override fun onDestroy() {
         MusicPlayer.removeListener(this)
         library.stopObserving(favouritesObserver)
+        exitDialog.dismiss()
         nowPlaying?.close()
         closeDetails()
         playlistDetail?.close()
@@ -343,6 +350,7 @@ class MainActivity : BaseActivity(), PlaybackListener {
         transaction.commitNow()
 
         backToHome.isEnabled = tab != homeTab
+        exitOnBack.isEnabled = tab == homeTab
         updateBottomNav(animate && changed)
     }
 

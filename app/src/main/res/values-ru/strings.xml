@@ -328,4 +328,9 @@
     <string name="no_internet_retry">Повторить</string>
     <string name="no_internet_settings">Открыть настройки</string>
     <string name="no_internet_still">Всё ещё нет подключения к Интернету</string>
+
+    <string name="exit_title">Выйти из приложения?</string>
+    <string name="exit_message">Вы действительно хотите выйти из Music Player?</string>
+    <string name="exit_stay">Остаться</string>
+    <string name="exit_leave">Выйти</string>
 </resources>

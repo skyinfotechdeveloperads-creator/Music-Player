@@ -42,7 +42,11 @@ class AppOpenAdManager(context: Context) {
             if (!available) return@initialize finish(null)
             AppOpenAd.load(app, AdsConfig.appOpenId(app), AdRequest.Builder().build(),
                 object : AppOpenAd.AppOpenAdLoadCallback() {
-                    override fun onAdLoaded(loaded: AppOpenAd) = finish(loaded)
+                    override fun onAdLoaded(loaded: AppOpenAd) {
+                        loaded.onPaidEventListener =
+                            AdImpressions.listener(app, "app_open", loaded.adUnitId) { loaded.responseInfo }
+                        finish(loaded)
+                    }
                     override fun onAdFailedToLoad(error: LoadAdError) {
                         Log.w(TAG, "App open ad failed to load: ${error.message}")
                         finish(null)

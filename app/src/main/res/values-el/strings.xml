@@ -328,4 +328,9 @@
     <string name="no_internet_retry">Δοκιμάστε ξανά</string>
     <string name="no_internet_settings">Άνοιγμα Ρυθμίσεων</string>
     <string name="no_internet_still">Ακόμα δεν υπάρχει σύνδεση στο Internet</string>
+
+    <string name="exit_title">Έξοδος από την εφαρμογή;</string>
+    <string name="exit_message">Θέλετε σίγουρα να φύγετε από το Music Player;</string>
+    <string name="exit_stay">Παραμονή</string>
+    <string name="exit_leave">Έξοδος</string>
 </resources>

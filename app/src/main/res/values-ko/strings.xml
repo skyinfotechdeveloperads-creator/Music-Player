@@ -328,4 +328,9 @@
     <string name="no_internet_retry">다시 시도</string>
     <string name="no_internet_settings">설정 열기</string>
     <string name="no_internet_still">아직 인터넷 연결이 없습니다</string>
+
+    <string name="exit_title">앱을 종료할까요?</string>
+    <string name="exit_message">Music Player를 종료하시겠습니까?</string>
+    <string name="exit_stay">머무르기</string>
+    <string name="exit_leave">종료</string>
 </resources>

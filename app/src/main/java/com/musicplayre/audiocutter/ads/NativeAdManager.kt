@@ -29,8 +29,12 @@ object NativeAdManager {
         val app = context.applicationContext
         AdsManager.initialize(app) { available ->
             if (!available) return@initialize onResult(null)
-            AdLoader.Builder(app, AdsConfig.nativeId(app))
-                .forNativeAd { onResult(it) }
+            val unitId = AdsConfig.nativeId(app)
+            AdLoader.Builder(app, unitId)
+                .forNativeAd { ad ->
+                    ad.setOnPaidEventListener(AdImpressions.listener(app, "native", unitId) { ad.responseInfo })
+                    onResult(ad)
+                }
                 .withAdListener(object : AdListener() {
                     override fun onAdFailedToLoad(error: LoadAdError) {
                         Log.w(TAG, "Native ad failed to load: ${error.message}")

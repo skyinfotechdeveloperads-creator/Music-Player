@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_name">Music Player</string>
+    <string name="app_name" translatable="false">Music Player - Audio Cutter</string>
     <string name="splash_tagline">Music to feel your soul</string>
 
     <string name="intro_title_1">Welcome to the world\nof music</string>
@@ -328,4 +328,9 @@
     <string name="no_internet_retry">Try Again</string>
     <string name="no_internet_settings">Open Settings</string>
     <string name="no_internet_still">Still no internet connection</string>
+
+    <string name="exit_title">Exit app?</string>
+    <string name="exit_message">Are you sure you want to leave Music Player?</string>
+    <string name="exit_stay">Cancel</string>
+    <string name="exit_leave">Exit</string>
 </resources>

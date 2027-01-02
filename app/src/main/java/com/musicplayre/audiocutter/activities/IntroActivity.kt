@@ -22,6 +22,7 @@ import com.musicplayre.audiocutter.ads.AdsConfig
 import com.musicplayre.audiocutter.ads.NativeAdSlot
 import com.musicplayre.audiocutter.models.IntroPage
 import com.musicplayre.audiocutter.R
+import com.musicplayre.audiocutter.repository.LibraryRepository
 import com.musicplayre.audiocutter.utils.AppLocale
 import com.musicplayre.audiocutter.utils.AppTheme
 import com.musicplayre.audiocutter.utils.Onboarding
@@ -29,6 +30,7 @@ import com.musicplayre.audiocutter.utils.Onboarding
 class IntroActivity : AppCompatActivity() {
     private lateinit var pager: ViewPager2
     private lateinit var nextButton: TextView
+    private lateinit var skipButton: TextView
     private lateinit var indicators: LinearLayout
     private lateinit var nativeAds: NativeAdSlot
 
@@ -54,6 +56,7 @@ class IntroActivity : AppCompatActivity() {
 
         pager = findViewById(R.id.intro_pager)
         nextButton = findViewById(R.id.intro_next)
+        skipButton = findViewById(R.id.intro_skip)
         indicators = findViewById(R.id.intro_indicators)
 
         pager.adapter = IntroPagerAdapter(pages)
@@ -83,13 +86,12 @@ class IntroActivity : AppCompatActivity() {
             }
         }
 
-        val skipButton = findViewById<TextView>(R.id.intro_skip)
         skipButton.setOnClickListener { openHome() }
-        applyDesignScale(skipButton)
+        applyDesignScale()
     }
 
     /** Sizes the bottom controls in proportion to the 720 px wide design. */
-    private fun applyDesignScale(skipButton: TextView) {
+    private fun applyDesignScale() {
         val width = resources.displayMetrics.widthPixels
         fun px(value: Float) = IntroPage.scale(value, width).toInt()
 
@@ -118,6 +120,7 @@ class IntroActivity : AppCompatActivity() {
             indicator.isSelected = index == position
         }
         nativeAds.show(position)
+        skipButton.isVisible = position < pages.lastIndex
     }
 
     override fun onDestroy() {
@@ -126,6 +129,7 @@ class IntroActivity : AppCompatActivity() {
     }
 
     private fun openHome() {
+        LibraryRepository(this).introStepDone = true
         startActivity(Intent(this, MainActivity::class.java))
         finish()
     }
